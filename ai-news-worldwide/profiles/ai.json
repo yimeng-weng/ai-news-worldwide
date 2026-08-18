@@ -1,0 +1,26 @@
+{
+  "industry": "AI",
+  "language": "English",
+  "keywords": ["ai","artificial intelligence","agent","agentic","llm","large language model","openai","anthropic","claude","gemini","deepseek","mistral","llama","qwen","gpt","copilot","langchain","mcp","multimodal","open source model","inference","rag","fine-tune","diffusion","transformer","machine learning","generative","foundation model","hugging face","nvidia","gpu","benchmark","reasoning model","embeddings"],
+  "categories": {
+    "AI Agent": ["agent","agents","agentic","mcp","tool calling","copilot","autonomous"],
+    "LLM": ["llm","gpt","claude","gemini","deepseek","mistral","llama","qwen","reasoning model"],
+    "Multimodal": ["multimodal","vision","audio","video","image generation","diffusion"],
+    "Open Source Model": ["open source","hugging face","weights","model release","open-weight"],
+    "AI Infra": ["inference","gpu","nvidia","vector","rag","serving","deployment"],
+    "AI Research": ["paper","benchmark","arxiv","sota","pretraining"],
+    "AI Business": ["funding","raises","valuation","acquire","ipo","revenue","startup","launches"]
+  },
+  "sources": {
+    "hackernews": true,
+    "devto_tags": ["ai","machinelearning"],
+    "reddit": ["artificial","MachineLearning","LocalLLaMA","OpenAI"],
+    "hfpapers": true,
+    "web_queries": ["AI funding round this week","new AI model release","AI agent launch","OpenAI OR Anthropic OR Google OR DeepSeek news today","China AI model release this week","EU AI startup funding"]
+  },
+  "focus_boosts": [
+    {"label":"agents & tooling","keywords":["agent","mcp","tool","copilot"],"boost":10},
+    {"label":"business & funding","keywords":["funding","raises","launch","acquire","revenue"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

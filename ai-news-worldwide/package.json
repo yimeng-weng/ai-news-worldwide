@@ -1,0 +1,15 @@
+{
+  "name": "ai-news-worldwide",
+  "version": "2.0.0",
+  "description": "A configurable Claude Code / VS Code skill that scans worldwide news for any industry, scores it, writes a trend report, and turns it into a per-platform content plan.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Yimeng Weng",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "scan": "node scripts/fetch_sources.mjs",
+    "scan:marketing": "node scripts/fetch_sources.mjs --profile marketing"
+  },
+  "keywords": ["claude-code", "ai-skill", "news", "content", "automation", "linkedin"],
+  "dependencies": {}
+}

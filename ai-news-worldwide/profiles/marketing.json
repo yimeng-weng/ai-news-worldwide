@@ -1,0 +1,25 @@
+{
+  "industry": "Marketing & Communications",
+  "language": "English",
+  "keywords": ["marketing","brand","branding","advertising","campaign","seo","content marketing","social media","pr","public relations","communications","positioning","copywriting","growth marketing","demand generation","martech","cmo","media buying","influencer","retention","conversion","ctr","email marketing","analytics"],
+  "categories": {
+    "SEO & Search": ["seo","search","google","serp","keyword","algorithm"],
+    "Paid Media": ["ads","ppc","media buying","cpc","roas","paid"],
+    "Content & Social": ["content","social media","influencer","creator","video"],
+    "Brand & PR": ["brand","pr","reputation","positioning","comms"],
+    "Martech & AI": ["martech","automation","ai","crm","personalization"],
+    "Growth": ["growth","demand gen","retention","conversion","funnel"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["marketing","DigitalMarketing","PPC","SEO","advertising","content_marketing"],
+    "hfpapers": false,
+    "web_queries": ["marketing industry news this week","new martech tool launch","Google search algorithm update","social media platform changes for marketers","advertising trends this year","AI in marketing news"]
+  },
+  "focus_boosts": [
+    {"label":"martech & AI","keywords":["ai","automation","martech","personalization"],"boost":10},
+    {"label":"platform & algorithm changes","keywords":["algorithm","update","policy","platform","ban"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

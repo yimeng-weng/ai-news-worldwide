@@ -1,0 +1,25 @@
+{
+  "industry": "Finance & Fintech",
+  "language": "English",
+  "keywords": ["finance","fintech","banking","payments","funding","ipo","valuation","venture capital","private equity","interest rate","inflation","crypto","blockchain","regulation","sec","earnings","m&a","lending","wealth management","neobank","embedded finance","stablecoin","treasury"],
+  "categories": {
+    "Payments": ["payments","stablecoin","checkout","embedded finance","card"],
+    "Banking & Lending": ["bank","lending","credit","neobank","deposit"],
+    "Markets & Macro": ["interest rate","inflation","earnings","market","fed"],
+    "Crypto & Web3": ["crypto","blockchain","stablecoin","defi","token"],
+    "Regulation": ["regulation","sec","compliance","policy","license"],
+    "Fintech Products": ["fintech","product","launch","api","platform"]
+  },
+  "sources": {
+    "hackernews": true,
+    "devto_tags": [],
+    "reddit": ["fintech","finance","investing","CryptoCurrency","FinancialCareers"],
+    "hfpapers": false,
+    "web_queries": ["fintech funding round this week","new payments product launch","central bank interest rate decision","fintech regulation news","bank earnings this week","stablecoin OR crypto regulation update"]
+  },
+  "focus_boosts": [
+    {"label":"funding & deals","keywords":["funding","raises","ipo","acquire","valuation"],"boost":10},
+    {"label":"regulation","keywords":["regulation","sec","compliance","policy"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

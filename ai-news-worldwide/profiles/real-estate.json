@@ -1,0 +1,24 @@
+{
+  "industry": "Real Estate",
+  "language": "English",
+  "keywords": ["real estate","property","commercial real estate","cre","residential","mortgage","cap rate","reit","leasing","zoning","proptech","housing market","interest rate","valuation","development","cmbs","vacancy","refinancing","multifamily","industrial","office space"],
+  "categories": {
+    "Residential": ["residential","housing","home","mortgage","buyer"],
+    "Commercial (CRE)": ["commercial","cre","office","industrial","multifamily","leasing"],
+    "Proptech": ["proptech","platform","ai","tech","tool"],
+    "Financing & Rates": ["mortgage","rate","refinancing","cmbs","lending","cap rate"],
+    "Market & Policy": ["market","zoning","policy","permit","development"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["realestate","RealEstateInvesting","commercialrealestate"],
+    "hfpapers": false,
+    "web_queries": ["real estate market news this week","commercial real estate trends this year","mortgage rate news","proptech funding round","housing policy news","REIT earnings this week"]
+  },
+  "focus_boosts": [
+    {"label":"rates & financing","keywords":["rate","mortgage","refinancing","cap rate"],"boost":10},
+    {"label":"proptech","keywords":["proptech","ai","platform","tech"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

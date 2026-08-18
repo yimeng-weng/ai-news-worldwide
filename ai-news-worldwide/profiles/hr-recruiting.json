@@ -1,0 +1,25 @@
+{
+  "industry": "HR & Recruiting",
+  "language": "English",
+  "keywords": ["hr","human resources","recruiting","talent acquisition","hiring","onboarding","retention","employee experience","hrtech","people ops","compensation","benefits","dei","remote work","hybrid work","workforce","layoffs","culture","ats","learning and development","engagement","performance"],
+  "categories": {
+    "Talent Acquisition": ["recruiting","hiring","ats","candidate","sourcing"],
+    "People Ops": ["people ops","onboarding","hris","policy","process"],
+    "HR Tech & AI": ["hrtech","ai","automation","platform","tool"],
+    "Comp & Benefits": ["compensation","benefits","pay","salary","equity"],
+    "Workforce Trends": ["remote","hybrid","layoffs","workforce","skills"],
+    "Culture & DEI": ["culture","dei","engagement","belonging","wellbeing"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["humanresources","recruiting","jobs","AskHR"],
+    "hfpapers": false,
+    "web_queries": ["HR technology news this week","recruiting trends this year","return to office policy news","layoffs this week","AI in hiring news","employee benefits trends"]
+  },
+  "focus_boosts": [
+    {"label":"HR tech & AI","keywords":["ai","hrtech","automation","tool"],"boost":10},
+    {"label":"workforce shifts","keywords":["layoffs","remote","hybrid","policy"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

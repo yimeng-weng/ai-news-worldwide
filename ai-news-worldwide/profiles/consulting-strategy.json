@@ -1,0 +1,24 @@
+{
+  "industry": "Consulting & Strategy",
+  "language": "English",
+  "keywords": ["consulting","strategy","management consulting","mckinsey","bcg","bain","transformation","operating model","restructuring","advisory","due diligence","org design","change management","digital transformation","cost optimization","operations","benchmarking","corporate strategy"],
+  "categories": {
+    "Strategy & Transformation": ["strategy","transformation","operating model","growth"],
+    "Operations": ["operations","cost","efficiency","supply chain","process"],
+    "Tech & Digital": ["digital","ai","automation","cloud","data"],
+    "Deals & M&A": ["m&a","due diligence","acquire","merger","divest"],
+    "Industry Trends": ["trend","outlook","report","forecast","market"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["consulting","managementconsulting","strategy"],
+    "hfpapers": false,
+    "web_queries": ["management consulting news this week","corporate strategy trends this year","digital transformation case study","big four consulting news","restructuring news this week","McKinsey OR BCG OR Bain report"]
+  },
+  "focus_boosts": [
+    {"label":"digital & AI","keywords":["ai","digital","automation","data"],"boost":10},
+    {"label":"deals & restructuring","keywords":["m&a","restructuring","acquire","cost"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

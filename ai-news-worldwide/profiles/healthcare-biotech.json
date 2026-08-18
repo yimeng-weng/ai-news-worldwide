@@ -1,0 +1,25 @@
+{
+  "industry": "Healthcare & Biotech",
+  "language": "English",
+  "keywords": ["healthcare","biotech","pharma","clinical trial","fda","drug","therapy","gene therapy","medical device","digital health","healthtech","diagnostics","oncology","vaccine","reimbursement","ehr","telehealth","ai in healthcare","biopharma","approval","payer"],
+  "categories": {
+    "Drug Development": ["drug","therapy","trial","oncology","biopharma","pipeline"],
+    "Medical Devices": ["device","diagnostics","implant","wearable","hardware"],
+    "Digital Health": ["digital health","healthtech","telehealth","app","platform"],
+    "Regulation & FDA": ["fda","approval","regulation","reimbursement","policy"],
+    "Research": ["study","research","paper","data","results"],
+    "Payers & Policy": ["payer","insurance","medicare","policy","cost"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["biotech","medicine","healthIT","pharma"],
+    "hfpapers": false,
+    "web_queries": ["biotech news this week","FDA approval news","digital health funding round","clinical trial results this week","healthcare policy news","AI in healthcare news"]
+  },
+  "focus_boosts": [
+    {"label":"regulation & approvals","keywords":["fda","approval","regulation","reimbursement"],"boost":10},
+    {"label":"digital health & AI","keywords":["ai","digital health","healthtech","telehealth"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}

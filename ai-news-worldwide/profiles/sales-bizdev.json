@@ -1,0 +1,24 @@
+{
+  "industry": "Sales & Business Development",
+  "language": "English",
+  "keywords": ["sales","revenue","pipeline","quota","crm","prospecting","outbound","lead generation","closing","account executive","sdr","saas sales","negotiation","salestech","forecasting","churn","upsell","gtm","go to market","sales enablement","cold email","discovery"],
+  "categories": {
+    "Prospecting & Outbound": ["prospecting","outbound","cold email","sdr","sequence"],
+    "Sales Tech & AI": ["crm","salestech","ai","automation","tool"],
+    "GTM & Strategy": ["gtm","go to market","pricing","segment","strategy"],
+    "Enablement": ["enablement","coaching","onboarding","playbook","training"],
+    "Deals & Revenue": ["revenue","pipeline","quota","forecast","churn"]
+  },
+  "sources": {
+    "hackernews": false,
+    "devto_tags": [],
+    "reddit": ["sales","salestechniques","startups","Entrepreneur"],
+    "hfpapers": false,
+    "web_queries": ["sales technology news this week","B2B sales trends this year","new CRM feature launch","go to market strategy news","AI in sales news","sales compensation trends"]
+  },
+  "focus_boosts": [
+    {"label":"sales tech & AI","keywords":["ai","crm","automation","salestech"],"boost":10},
+    {"label":"GTM shifts","keywords":["gtm","go to market","pricing","strategy"],"boost":10}
+  ],
+  "platforms": ["LinkedIn","X","Threads","Substack"]
+}
