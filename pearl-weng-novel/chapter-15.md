@@ -1,0 +1,861 @@
+# Chapter Fifteen — Famous Last Words
+
+*November 2006 – February 2007.*
+
+---
+
+*Pearl.*
+
+It flipped in Chicago.
+
+A Tuesday in the middle of November, in a radio station on the twenty-third floor of a building downtown, with the lake outside the window the color of a nickel. It was a college station, a kid with a ponytail and a tape recorder and a T-shirt for a band Pearl had never heard of, who had been given ten minutes with the drummer while the others did a bigger interview down the hall.
+
+He put the tape recorder down on the table between them. He looked at his notes. He looked at her.
+
+She waited for it. She always waited for it. She could feel it in the room before it came, the way you feel weather.
+
+"Okay," the kid said. "So. The snare on the funeral march. In the middle of the record. It's got this, like, *delay* on it. Like it's coming from a different room. Is that an effect, or —"
+
+Pearl looked at him.
+
+"It's the room," she said.
+
+"Wait. Like, actually?"
+
+"It's a ballroom," said Pearl. "In an old house. Two-thirds of the way back, a little to the left, the snare comes back to you a quarter second late. We put a microphone there." She leaned forward, just a little. "You can hear it. Most people can't. How did you hear it?"
+
+The kid went red to the tips of his ears. "I play," he said. "Drums. Badly. In my dorm. On a practice pad, so my roommate doesn't kill me."
+
+"You don't play badly," said Pearl. "You heard a quarter second. Ask me the next one."
+
+He asked her about the hi-hat on the single. Then about the tom fill on the song about the hospital. Then about her grip. He asked her nine questions in ten minutes and every one of them was about the drums, and when the label rep put her head in the door to say *time*, he said, "Wait, wait, one more," and Pearl braced herself, and he said, "What's your favorite drummer of all time?"
+
+She told him. She talked for three minutes past time. The label rep stood in the doorway tapping her watch.
+
+That night, in a hotel room on the eleventh floor with the radiator clanking and the lake black outside, she sat cross-legged on the bed and took the rubber band off the folder. She didn't have the cut-out yet; the kid's interview wouldn't air till Thursday. It didn't matter. She knew what was on the tape.
+
+She took out the pencil.
+
+She erased the numbers on the front of the folder, very slowly, for what she knew was the last time. The cardboard was so soft now that she had to hold it flat against the hotel Bible to write on it.
+
+*Asked who I'm dating:* 53.
+
+*Asked about drums:* 54.
+
+She looked at it for a long time.
+
+Then she put the pencil down, and put both hands flat over her face, and sat there on the hotel bed in Chicago, and shook. Not the way she'd shaken in a storage room in Newark. The other way. The way you shake when something you've held up for so long you've forgotten its weight is suddenly, all at once, set down.
+
+Two years and three months. Patricia Lowe had guessed three.
+
+She was faster.
+
+She took her hands away from her face. She looked at the phone on the nightstand. Gerard was four doors down. Room 1108. She could hear his TV through the wall, faintly, some old black-and-white movie with an orchestra in it. She could be at his door in thirty seconds. She could knock. He'd open it in his sweatpants with his white hair sticking up and a pen behind his ear, and she would say it, standing in a hotel hallway under a fluorescent light with an ice machine humming behind her.
+
+She didn't move.
+
+Not in a hallway. Not after two and a half years. Not with an ice machine.
+
+She'd decided, in October, on the floor of the room above the laundromat, and she'd decided again tonight, and it was the same answer both times. Christmas. Home. They'd shoot the video in December, in Los Angeles, and then they'd fly home for the break, all of them, and she'd find a piano. There was an upright in the church hall around the corner from the laundromat in Kearny; the janitor let her in sometimes. Or she'd take him to Belleville, to the basement, where it started, where the Coke was always on the floor tom. She'd sit down beside him. She'd play one note, the G, and let it fade all the way, and then she'd turn to him, as herself, as Pearl Weng, drummer, fifty-four to fifty-three, and ask.
+
+Five weeks.
+
+She'd waited two and a half years. She could wait five weeks to do it right.
+
+She put the folder back in her bag. She lay down on the hotel bed in her clothes and listened to the orchestra in the old movie through the wall, and for the first time in a long time, she fell asleep smiling.
+
+---
+
+She told Mikey.
+
+She hadn't meant to. But at breakfast the next morning, in the hotel restaurant, he looked up from his eggs and looked at her face for about two seconds and put his fork down.
+
+"It flipped," he said.
+
+She didn't ask how he knew. She'd stopped asking Mikey how he knew things a long time ago.
+
+"Last night."
+
+"What's the number?"
+
+"Fifty-four to fifty-three."
+
+Mikey sat back in his chair. Something went across his face, slow and warm, like light coming across a floor. He didn't smile, exactly. Mikey didn't really smile. But something in him did.
+
+"So go," he said.
+
+"Christmas."
+
+The light on his face paused.
+
+"Christmas," Mikey repeated.
+
+"At home. At a piano." She looked down at her coffee. "I want it to be right. I've waited this long. I want to do it somewhere that's ours. Not a hotel. Not a bus. Not —" She gestured at the hotel restaurant, the buffet, the businessmen with their newspapers. "I want to do it properly."
+
+Mikey looked at her for a long time.
+
+He'd said he'd only say it once. On a roof, in June: *Don't wait too long.* He'd said he'd never say it again. Mikey kept his word the way other people kept their teeth.
+
+So he didn't say it.
+
+He just looked at her, behind his glasses, with that calm, sad, very steady look, and then he picked his fork back up.
+
+"Five weeks," he said.
+
+"Five weeks."
+
+"Okay." He ate a piece of egg. "Christmas."
+
+Across the restaurant, Gerard came in from the lobby with Frank, both of them in their coats, laughing at something, his white hair bright under the restaurant lights. He saw her and lifted a hand.
+
+She lifted one back.
+
+*Five weeks*, she thought. *Hold on.*
+
+---
+
+*Gerard.*
+
+The shoot was on a soundstage in Los Angeles, in the second week of December, in the cold, in a building the size of an airplane hangar in an industrial park in the Valley, twenty minutes from a rec room with four dead keys.
+
+He'd thought about that on the drive in. He'd almost said something. He hadn't.
+
+The set was a black stage. That was all. A floor painted black, a black void all around it, and in the void, everywhere, the fire. They'd built it out of steel: tall columns, and long low bars set into the floor like gutters, and walls of pipe with rows of holes in them, all of it plumbed to tanks of gas outside in the loading dock, all of it running back along black-taped hoses to a board in the corner where a tall gray-haired man named Walt — another Walt, Gerard thought, the world was full of Walts — stood with his hand on a row of switches and his eyes on everything.
+
+There were extinguishers everywhere. Gerard counted them, because he knew who'd asked. Twelve. Red cylinders at the base of every column, and two men in fireproof suits standing in the dark at the edge of the stage, and a fire marshal from the city with a clipboard, and a medic in the corner with a kit the size of a suitcase.
+
+"All handled," said Brian, at his elbow, a little smugly. "Tell her I said so."
+
+"She knows," said Gerard. "She read the fax twice."
+
+They did a test burn before anybody went onstage. Walt threw the switches one at a time, and the columns went up one by one, with a sound like a huge animal breathing in, *whump*, *whump*, *whump*, and then the floor bars, a long line of low blue flame that turned yellow and rose up knee-high, and then the walls, last, all at once, a sheet of fire from the floor to twice the height of a man, with a roar you felt in your sternum, and a wave of heat that came across the soundstage from forty feet away and hit Gerard in the face like the open door of an oven.
+
+Frank said, very quietly, "Oh, *hell* yes."
+
+Ray said, "Oh, hell no," at exactly the same time.
+
+Pearl didn't say anything. She stood at the edge of the stage in her black burned uniform, with her stick bag over her shoulder and the fire reflected in her eyes, and watched Walt's hands on the switches, and watched the men in the suits, and watched where the heat went, the way she watched a room when she walked into it. Then she walked out onto the stage, alone, to where Hector was finishing the kit on its low black riser, and stood where her throne was, and turned slowly in a full circle, feeling the air on her face. Measuring.
+
+She came back.
+
+"The wall's close on the left," she said to the director. Calmly. "Stage left. To the kit. Can it come back a few feet?"
+
+The director looked at Walt. Walt looked at his plans.
+
+"It's at code," Walt said. "Twelve feet. I can give you two more."
+
+"Thank you," said Pearl. She looked at Gerard. "That's fine."
+
+They moved it back two feet. Gerard watched them do it.
+
+*She's fine*, he thought. *She checked. She always checks.*
+
+---
+
+He did her scar in the makeup trailer at three in the afternoon, an hour before the first take.
+
+He'd done it a hundred times now. He could have done it in his sleep. His hand under her chin, the thinnest brush, the red. Above her left eyebrow, where the bone was. Down through the brow. Across the closed lid. Onto the cheekbone, ending in the little curve.
+
+Then the black. He reached for it. He looked at her. The question.
+
+She was looking at him in the mirror. And she was smiling.
+
+Not a big smile. Pearl didn't really do big smiles. But something at the corners of her mouth, and something all through her face, warm and lit and almost shy, like a person who had a secret that was very good and very close and was trying, not very hard, to keep it.
+
+"None," she said.
+
+He stopped.
+
+"None?"
+
+"No stitches." She closed her eyes again. "There's nothing to hold shut."
+
+He looked at her for a long moment. At her closed eyes, and the red line through them, open, and her mouth, still smiling a little at the corners.
+
+He'd seen her face that way once before. In a kitchen in the hills, at one in the morning, with the fridge door open. *It's close. It's so close, Gerard.*
+
+His heart did something complicated.
+
+He put the black brush down. He did the bloom, under the end of the line, red, fresh. He took his hand away from her chin.
+
+She opened her eyes and looked at herself in the mirror. At the long open wound through her eye, no stitches, nothing holding it closed. Then at him, behind her in the mirror.
+
+"After the shoot," she said. Quietly, so the makeup woman at the other end of the trailer wouldn't hear. "When we're home. I need to talk to you about something."
+
+He couldn't speak for a second.
+
+"Okay," he said.
+
+"Not now. After. At Christmas." She was still looking at him in the mirror. "Somewhere ours."
+
+"Okay," he said again. It was the only word he had. "Okay. Yeah. After."
+
+She stood up. She squeezed his hand, once, fast, where nobody could see, down by the side of the chair. Then she picked up her stick bag and walked out of the trailer into the cold December afternoon, toward the soundstage, in her burned black uniform with her wolf-cut and her open red scar, and didn't look back.
+
+He sat in the makeup chair and looked at his own face in the mirror, white-haired and hollow-cheeked and grinning like an idiot.
+
+*Christmas.*
+
+Eleven days.
+
+He had all the time in the world.
+
+---
+
+*Pearl.*
+
+They did the song nineteen times.
+
+That was what she would remember afterward. Not the fire, not at first. The number. *Nineteen.* She'd kept count, because she always kept count, because counting was the thing her hands did while the rest of her did everything else.
+
+The first take was a disaster. Nobody knew where to stand. Frank walked into a camera. Ray couldn't hear the playback over the roar of the walls and came in a bar late. Gerard sang the whole thing with his eyes shut and wandered so far stage right that he nearly walked into a floor bar, and the man in the fireproof suit stepped out of the dark and put a gloved hand flat on his chest and steered him back, and Gerard opened his eyes and said, "Oh. Thanks, man," and the whole crew laughed.
+
+By the fifth take, they had it. By the tenth, it was beautiful.
+
+They weren't really playing. That was the thing about videos. The song came out of huge speakers at the edge of the stage, the real song, the one from the ballroom in the hills, and they played along on top of it. Mimed, really. But nobody in this band had ever known how to mime. They played it for real, full force, every take, the way they did on stage. Pearl played her actual kit, actually hitting it, with Hector's microphones turned off and the playback blasting, so that what you heard was the record and what you saw was her, playing it, live, as hard as she could.
+
+It was a big song. The biggest on the record. The one where the Patient finally stops being afraid. It built and built and built, and at the end it broke wide open, all of them at once, and Gerard at the front of the stage with his arms out, and the walls of fire going up behind them on the last chorus, all at once, *whump*, from the floor to the ceiling, with that roar you felt in your chest.
+
+It was the most alive she had ever felt.
+
+She couldn't explain it, then or later. The heat on her face. The light, orange and gold and moving, so that everything on that stage looked like it was underwater in a burning sea. The four of them in front of her in their black burned uniforms, silhouetted against the flames, Ray's hair, Frank's shoulders, Mikey planted like a tree. Gerard at the very front, white-haired, with his arms out, singing into a wall of fire as if he wanted it, as if he'd walked through worse and was daring it.
+
+And every take, at the bridge, he turned around.
+
+Every single take. He turned around at the mic, in the firelight, and found her on the riser, and she nodded. *Here.*
+
+And every take, he grinned.
+
+*Eleven days*, she thought, on the seventh take. On the twelfth. On the fifteenth. *Ten. Nine.* She didn't care about anything. She was happier than she had ever been in her life.
+
+It was hot.
+
+She noticed that the way you notice weather. It was hot on her left side, where the wall was, even moved back two feet. The heat came across the stage at her on every chorus like a hand pressing against her arm and her cheek. She'd been in hot rooms before. She'd played Warped Tour in Texas in August with the mask on. She'd nearly passed out on day seventeen. Hot was just a number. You kept time through it.
+
+Between takes, they gave everyone water. The medic came around with a spray bottle and misted their faces. The makeup woman touched up Pearl's scar, which kept running in the heat. Ray took off his jacket between takes and stood in the cold air at the edge of the stage, steaming. Frank lay flat on his back on the concrete off-set with his arms out and said he was a starfish.
+
+Pearl didn't take her jacket off. She'd have had to unbutton both rows. She didn't want to break the thing she was in, the long bright line of it, the count. She drank her water and went back to the throne.
+
+Take sixteen. Seventeen.
+
+Her left forearm was hot. Hotter than the rest of her. She noticed it the way you notice a sound in another room. The jacket was heavy black wool with a synthetic lining, and the left sleeve, the side that faced the wall, had gone stiff and very hot against her skin, and on the last chorus of take seventeen she thought she smelled something, faintly, under the gas and the smoke machine, like a hair dryer left on too long.
+
+She looked down at her sleeve. It looked fine. It looked like it had come out of a fire, because it was supposed to.
+
+"Okay," said the director, over the speakers. "That was gorgeous. Two more. Just two more and we've got it. Walt, can we get the walls up a hair earlier on the last chorus? I want the light on Gerard on the downbeat."
+
+"I can give you a bar," said Walt.
+
+Take eighteen.
+
+It was hotter. She felt it. On the last chorus the wall went up a bar earlier, and the heat came across the stage and leaned on her whole left side, and her arm, inside the sleeve, went from hot to something else. A deep, bright, singing pressure, all along the inside of her forearm, from the wrist almost to the elbow.
+
+She kept playing.
+
+She'd kept playing through worse. She'd kept playing at eleven years old with her father's handprint on the back of her leg. She'd kept playing in a club in Jersey City at sixteen with a cracked rib. You kept time. That was the job. That was the one thing she had always, always been able to do, no matter what was happening to the girl in the corner: keep the time steady, so everybody else could hold onto it.
+
+The take ended. The walls dropped. The cold came back in.
+
+She looked at her sleeve.
+
+It looked fine.
+
+She flexed her left hand. It hurt, a bright hot ache all through the forearm, like a bad sunburn, like she'd leaned on a stove. It wasn't anything. It was a sunburn. Two more takes and they'd be done, and she'd put ice on it in the hotel, and in eleven days she'd be at a piano.
+
+"One more," said the director. "Last one. Let's make it the one."
+
+Gerard turned around at the mic and looked at her.
+
+"You good?" he called. Over the hum of the playback speakers, in the dark between takes. He looked happy. He looked like a man who'd been told *Christmas*.
+
+"Good," said Pearl.
+
+That was what she said. *Good.* Not *okay*. She'd promised never to say *okay* when it wasn't true. She hadn't said okay.
+
+She would think about that word for a long time.
+
+Take nineteen.
+
+---
+
+*Gerard.*
+
+He turned around at the bridge.
+
+He always turned around at the bridge. It was the best part of every take. He came to the end of the second chorus, and the song dropped out underneath him into the long held breath before it broke open, and he turned around at the mic, in the orange light, with the heat on his back, and looked for her.
+
+She was there. Of course she was there. On the riser behind him, a little to the left, where she always was, where she'd been every night for five years. Sticks up. Face lit gold by the fire. The open red line through her eye.
+
+She was playing. She was keeping perfect time. She was looking at him.
+
+She nodded. *Here.*
+
+And her left arm was on fire.
+
+He didn't understand it. That was the first thing. He saw it, and he didn't understand it, the way you see a word in a language you don't speak. There was fire on her arm. Not the set fire, not the walls, which were behind her and to the left and going up now on the last chorus, a bar early, the whole huge roaring sheet of them. A small fire. A separate one. Low and bluish and then yellow, crawling along the underside of her left sleeve, from the cuff toward the elbow, where the jacket faced the wall.
+
+And she was playing.
+
+Her left arm was coming down on the hi-hat. Up. Down. In time. Perfect time. The sleeve was burning, and the arm inside the sleeve was coming down on the hi-hat on every eighth note, exactly, without a flicker, without a single beat dropped, and her face, above it, in the firelight, was completely calm.
+
+Completely blank.
+
+He knew that face.
+
+He'd seen it in a dressing room in Newark, against a cinderblock wall. He'd seen it at a mirror with fourteen black stitches. She'd told him where she learned it. In a corner by a kitchen table, at five years old, with the newspaper pages turning behind her. *The bottom of the pool.*
+
+She was at the bottom of the pool. She was burning, and she'd gone down there, where it didn't touch her, and she was keeping time.
+
+He was already moving.
+
+He didn't decide to. He'd think about that later, in a hospital hallway: that his body had moved before he had, the way hers moved in Newark when the hand came toward her face. He dropped the mic. He heard it hit the stage, a huge amplified thud through the monitors, under the roar. He went for the riser.
+
+The riser was eight feet back and two feet up. Between him and it, along the stage, ran one of the low floor bars, the long gutter of flame, knee-high. He didn't go around it. He jumped it.
+
+He came down on the edge of the riser with his right foot, wrong, on the edge of the step, and felt his ankle go over sideways under him with a sound inside his body like a stick breaking. The pain came up his leg like a white wire. He didn't care. He fell forward onto his knees on the riser, onto the black carpet beside her kick drum, and he was shouting her name.
+
+"*Pearl!*"
+
+She didn't hear him. The playback was too loud. The walls were too loud.
+
+He grabbed her left wrist.
+
+Her arm stopped.
+
+The hi-hat stopped. Mid-bar. For the first time in nineteen takes, in five years, in every show he'd ever played with her, Pearl Weng missed a beat.
+
+She looked down at him. At his hand on her wrist. And then, finally, at her sleeve.
+
+He watched her see it.
+
+He watched her come up. Up from the bottom of the pool, all at once, all that long way of water, in one second. He watched it reach her face.
+
+She screamed.
+
+---
+
+*Pearl.*
+
+Afterward, she would remember it in pieces, like a song heard through a wall.
+
+The scream. Her own. She'd never heard herself make that sound. She hadn't known she could.
+
+Walt's voice, enormous, over everything, a voice like a foghorn: "*KILL IT. KILL IT. ALL OF IT. NOW.*" And the walls going down, all at once, *whump*, and the dark coming in, and the roar stopping so suddenly that the silence rang.
+
+A man in a silver suit, out of nowhere, on the riser, a red cylinder, a white explosion of powder, cold, everywhere, in her face, in her mouth, on her arm. The smell. She would never forget the smell. Wool and plastic and something underneath it that she would not let herself name.
+
+Gerard. Gerard on his knees beside her kick drum with his hand around her wrist, holding her arm out and away from her body, away from her face, his face white under the white hair and the extinguisher powder, saying her name over and over, *Pearl, Pearl, Pearl, I've got you, I've got you, don't look, don't look at it, look at me.*
+
+She looked at him.
+
+The medic. A woman with short gray hair and very fast hands, kneeling on her other side, cutting the sleeve away with heavy scissors, cutting it from the cuff to the shoulder in one long pull. *Water. I need water. Cool water, not ice, not ice, somebody get me the jugs. Somebody get me a hose.*
+
+Water. Pouring over her arm. Cold. So cold. The relief of it was so huge that she made a sound she didn't recognize either.
+
+Then the pain came.
+
+She'd been in pain before. She'd been in pain her whole life. She knew pain the way she knew tempo. This was not pain the way she knew it. This was a sound. A huge high white sound, inside her arm, like every cymbal in the world struck at once and never allowed to die.
+
+She went for the bottom of the pool.
+
+She went for it the way you reach for a railing on a dark stair, without thinking, with your whole body. She went down, down, toward the cold, toward the quiet, toward the place where it was happening to a girl in a corner and not to her.
+
+And Gerard said, very close to her face, "*No.* No, no, no. Don't you dare. Don't you go down there. Not this time. Stay up here with me. Pearl. Listen for my voice."
+
+She stayed.
+
+She didn't know how. She'd never done it before. She'd never once in twenty years not gone down when it got bad enough. She stayed up at the top of the water, in the light, in the noise, with her arm under the cold pouring water and the white sound screaming inside it and the smell, and his face, an inch from hers, his eyes, his voice.
+
+"In," he was saying. "Two. Three. Four. Out."
+
+She breathed with him.
+
+It hurt so much.
+
+She stayed.
+
+---
+
+Ray was there. She didn't know when he'd come. Ray was on her other side, behind the medic, holding a gallon jug of water, pouring it steadily over her arm, his big hands perfectly steady and his face wet. Frank was standing at the edge of the riser with his hands on top of his head, saying *oh God oh God oh God* in a voice like a little kid's. Mikey was on the phone. Mikey was standing very still in the middle of the black stage in his burned uniform, with the extinguisher powder settling around him like snow, talking into a phone, calm and clear: *Yes. Burn injury. Forearm. Yes. Second-degree, maybe third. Conscious and breathing. Yes, we're already cooling it.*
+
+And Hector.
+
+Hector was at the edge of the riser, on his knees, holding her sticks. She'd dropped them. She didn't remember dropping them. He'd picked them up off the black carpet and was holding them against his chest, both of them, in his big hands, and looking at her arm, and his face — 
+
+She'd never seen Hector cry.
+
+"Gerard," said Ray suddenly. "Gee. Your foot."
+
+Gerard didn't look down. "It's fine."
+
+"It's not fine. It's — man, it's pointing the wrong way —"
+
+"It's *fine*, Ray." He didn't take his eyes off her face. He didn't let go of her wrist. "In, Pearl. In. Two. Three."
+
+She looked down at his foot, finally, over the edge of the riser. His right ankle, in its black boot, at an angle that made her stomach turn over.
+
+"You jumped," she said. Her voice came out strange and far away. "You jumped the floor bar."
+
+"Yeah."
+
+"You could have —"
+
+"I know." He was still looking at her. Only at her. "I'd do it again. Every time. In. Two. Three. Four."
+
+She breathed in.
+
+The paramedics came in through the loading dock, at a run, with a stretcher.
+
+---
+
+*Gerard.*
+
+The burn unit was on the fourth floor of a big hospital in the city, at the end of a long corridor with a set of heavy double doors that you had to be buzzed through and a sign that said VISITORS MUST WASH HANDS AND GOWN. It smelled of disinfectant and something sweet underneath, like the inside of a new plastic toy.
+
+He wasn't allowed in.
+
+Not at first. Not for the first night. He sat in a plastic chair in the waiting room outside the double doors with his right foot up on another plastic chair, in a black orthopedic boot that went up to his knee, the ankle inside it torn and strapped and throbbing like a second heart. They'd done X-rays at eleven. Not broken. Two ligaments, torn clean through, and a third one stretched. Six weeks in the boot, minimum. Crutches. Physical therapy. *No jumping*, the doctor had said, unsmiling, and Gerard had laughed so hard and so suddenly that the doctor had looked at him with real concern and asked if he wanted to speak to somebody.
+
+He didn't want to speak to anybody. He wanted to be on the other side of the double doors.
+
+The others were there. All night. Ray in the chair beside him with his elbows on his knees and his face in his hands. Frank asleep sitting up, finally, at three, against Ray's shoulder, with dried extinguisher powder still in his hair. Mikey by the window, standing, the whole night, looking out at the parking lot.
+
+Brian came at midnight, gray-faced, with coffee nobody drank. Lou came at one, from somewhere, Gerard didn't know where; he just appeared in the doorway, bald and enormous and quiet, and sat down in the corner, and didn't say anything, and didn't leave.
+
+At six in the morning, a doctor came out through the double doors.
+
+She was a small woman with very short dark hair and a scrub cap with cartoon fish on it, and she looked like she hadn't slept in a week, and she sat down in the plastic chair across from them, which Gerard decided he would remember forever, because she sat down.
+
+"She's stable," the doctor said. "She's asleep. She's going to be okay."
+
+Ray made a sound into his hands.
+
+"I need to tell you what that means," said the doctor. "And what it doesn't."
+
+She told them.
+
+Gerard listened. He made himself listen to every word, the way Pearl listened to contracts, the way she'd listened to Ines in a control room at two in the morning, completely, with his whole body.
+
+The burns were on her left forearm. Inside and outside. The outside, the top of the arm, was second-degree: blistered, raw, terrible, but it would heal on its own, with time, with dressings, with scarring. The inside of the arm was worse. From the wrist almost to the elbow, where the burning sleeve lining had melted and stuck, the burn went all the way through the skin. Third-degree. Full thickness. That kind of burn didn't heal by itself. It needed grafts: skin taken from somewhere else on her body, her thigh probably, and laid over the wound, like a patch. She'd need surgery. Probably more than one. Weeks in the hospital. Then months of therapy. Splints. Pressure garments. Stretching, every day, because skin that heals from a burn like that wants to tighten, and pull, and if you let it, it pulls the wrist and the fingers with it.
+
+"She's a drummer," said Gerard.
+
+The doctor looked at him.
+
+"I know," she said gently. "The nurses told me. Half of them have the red line on their binders."
+
+"Will she —" He couldn't finish it.
+
+"I don't know," said the doctor. She didn't look away when she said it. He'd always remember that too. "I'm not going to tell you yes and I'm not going to tell you no. The tendons look okay. That's good. That's very good. The nerves, we'll know more in a few weeks. The grafts, if they take, and if she does the therapy, and if the scarring isn't too tight —" She stopped. "She'll use the hand. She'll be able to hold a cup, write, drive a car. Whether she'll be able to do what she did before, at the level she did it before, I honestly don't know. Nobody does yet. Possibly not for a long time. Possibly not the same way."
+
+Nobody said anything.
+
+"She was conscious when she came in," said the doctor. "The whole time. Most people with that kind of burn are screaming. She wasn't. She was very —" She hesitated, choosing the word. "Calm."
+
+Gerard closed his eyes.
+
+"I asked her for her pain on a scale of one to ten," said the doctor. "She said four." She looked at him. "It was not a four."
+
+---
+
+They let him in at noon.
+
+He went through the double doors on his crutches, in a yellow paper gown and a paper mask, with his hands scrubbed red. The room was at the end of the corridor, with a window onto a gray December sky and a bed with rails, and machines, and a stand with bags of fluid on it, and in the bed, propped up against the pillows, was Pearl.
+
+Her left arm was on a pillow beside her, raised up, wrapped from the fingers to above the elbow in thick white dressings, like a thing that didn't belong to her. There was an IV in the back of her right hand. Her face was washed. The scar was gone, the painted one; somebody had wiped it away in the ambulance, or the ER, and there was nothing over her eye at all. Her face was completely bare. Pale. A little gray. Her wolf-cut was flat on one side from the pillow and there was still a little extinguisher powder in it, white, at the temple.
+
+She was awake. She turned her head when he came in.
+
+"Hi," she said.
+
+Her voice was perfectly normal.
+
+"Hi," said Gerard.
+
+He swung himself across the room on the crutches, badly, and lowered himself into the chair beside the bed, and propped the boot up on the edge of the bed frame, and sat there in his paper gown, looking at her.
+
+She looked at his boot.
+
+"Ligaments?" she said.
+
+"Two. And a half."
+
+"How long?"
+
+"Six weeks in this thing."
+
+"You'll be able to do the tour," she said. "Mostly. You'll have to sit for the first couple weeks. Get a stool. A tall one. It'll look good. It'll look like the Patient." She was quiet a moment. "The first show's in nine weeks. You'll be out of the boot."
+
+He stared at her.
+
+"Pearl," he said.
+
+"They'll need a drummer," she said.
+
+She said it the way she said everything at a contract table. Plainly. Calmly. Looking at him. With her bare face and her arm on the pillow in its white wrapping.
+
+"Don't," said Gerard.
+
+"They'll need someone for the tour. The label's going to call Brian today if they haven't already. There's a guy in Nashville who does session work, he did that tour with the band from Florida, he's good, he's careful, he listens. Hector knows him. Hector can teach him the kit." She looked at the ceiling. "Not my kit. He'll want his own setup. Hector should set it up however he likes it."
+
+"Pearl. Stop."
+
+"Somebody has to say it." She turned her head on the pillow and looked at him again, perfectly steady. "You're not going to say it. Ray's not. Frank would rather die. Mikey would say it if I asked him to, but I'm not going to ask him to. So I'm saying it. The tour goes on. I'm not going to be the reason it doesn't."
+
+"*You're not the reason for anything.* You got *burned*, you —"
+
+"I'm fine," said Pearl.
+
+He went very still.
+
+He sat in the chair in his paper gown and looked at her.
+
+*I'm fine.*
+
+Not *okay*. She'd never once broken that promise. Not since a beige kitchenette in North Hollywood, three years ago, with a can of Coke in front of her. *I'm not going to say you're okay anymore.* And she'd made the other promise, to herself, he knew, the silent one underneath: *and I'm not going to say it about me either, when it isn't true.*
+
+She hadn't said *okay*.
+
+She'd found another word.
+
+And she'd found it, he realized, a long time before today. He thought back. To *I'm tired*, before the Newark show, in a soundcheck. To *it's a big show*, at a mirror, with fourteen stitches. To *good*, at the drum riser, last night, on take eighteen, with her sleeve already smoldering. *You good?* he'd called. *Good*, she'd said. Not *okay*. Never *okay*. She'd kept the promise perfectly, to the letter. She'd just learned every other word in the language that meant the same thing.
+
+The calm was the worst part. He knew that the way he knew his own name. He'd seen her calm in a hundred conference rooms and it had always had someone behind it, deciding. This calm didn't have anyone behind it. She'd gone somewhere. Not to the bottom of the pool, not quite. He'd kept her out of there last night, with his voice, with his hand on her wrist. But somewhere else. Somewhere just as far down and just as quiet, where she could look at him from a hospital bed with her bare face and her ruined arm and say *they'll need a drummer* in the voice she used for page nineteen.
+
+"Pearl," he said. Very quietly. "Is that a real one?"
+
+She looked at him.
+
+For a second, just one, something moved behind her eyes. Far down. Like something turning over at the bottom of a lake.
+
+Then it was gone.
+
+"Go home and sleep," she said. "You've been up all night. You're gray. Your foot's the size of a pumpkin." She closed her eyes. "I'm tired. They gave me something. I'm going to sleep now."
+
+He sat there.
+
+She didn't open her eyes. After a while her breathing changed, slowed, deepened, and he couldn't tell if it was real or not. He'd never been able to tell, with her. That had always been the point.
+
+He sat beside her bed in his paper gown until the nurse came and told him visiting time was over. Then he got up on his crutches, and stood there a moment longer, looking down at her bare face, at the place above her left eyebrow where the scar always started, where he'd kissed her once in a rec room in the Valley. *For the road.*
+
+He didn't kiss her now. She was asleep, or pretending to be. He didn't have the right to anything she hadn't said yes to.
+
+*After the shoot. At Christmas. Somewhere ours.*
+
+Eleven days.
+
+Ten, now.
+
+He swung himself out into the corridor, and leaned against the wall outside her door in his yellow paper gown, and put his hand over his mouth, and stood there for a long time.
+
+---
+
+*Pearl.*
+
+The first surgery was on the fourth day. They took skin from her left thigh, a long thin strip of it, and laid it over the inside of her forearm, from the wrist almost to the elbow, and stapled it down, and wrapped it, and told her not to move her arm at all, not one inch, for five days, while it decided whether to live.
+
+She didn't move it.
+
+She lay in the bed with her arm in a splint on its pillow and her thigh burning where the skin had been taken, a second wound to go with the first, and looked at the ceiling. There was a water stain on the ceiling tile above her bed in the shape of a cat. She counted the holes in the tile around it. There were three hundred and twelve. She counted them again. Three hundred and twelve.
+
+The nurses came every four hours. They asked her for her pain, one to ten. She said four. Then three. Once, on the third night after the surgery, at four in the morning, when the dressing change went wrong and the gauze stuck and the nurse had to soak it off inch by inch, she said five.
+
+The night nurse was a big, slow-voiced Filipino man named Rommel, with a red line drawn over his left eye on the badge clipped to his scrubs, in ballpoint. He looked at the monitor. He looked at her. He wrote *5* on his clipboard, and then crossed it out, and wrote *8*, and showed it to her.
+
+"Your numbers don't match your heart rate," he said. "You don't have to be brave in here. Nobody's grading you."
+
+Pearl looked at the clipboard.
+
+"Eight," she said, after a long time. Her voice cracked on it.
+
+"Okay," said Rommel. "Eight. Thank you. Now I can help you." And he did something to the IV, and after a while the white sound in her arm got quieter, and she slept.
+
+The band came every day.
+
+They had to fly home for Christmas. Their families were in New Jersey. She made them go. She made them go on the twenty-second, and they went, all of them except Gerard, who said he wasn't going anywhere, who sat in the chair by her bed in his boot and his paper gown on Christmas Eve and Christmas Day and the day after, drawing in his sketchbook, not talking much, just there. She let him. She didn't have the strength not to.
+
+He didn't ask her what she'd wanted to talk about. After the shoot. At Christmas. Somewhere ours.
+
+She didn't tell him.
+
+She lay in the bed on Christmas Eve, with the gray sky going dark in the window, and listened to his pen scratching on the page, and thought about the upright piano in the church hall around the corner from the laundromat. About the basement in Belleville. About sitting down beside him on a bench and playing one note, the G, and letting it fade all the way.
+
+She couldn't play the G. Not with her left hand, which was wrapped to the elbow on a pillow, which might never close all the way again. She could play it with her right. One finger. That was all a G was.
+
+But she wasn't going to ask him now.
+
+Not like this. Not from a hospital bed, with her arm in a splint and a strip of her own leg stapled into it. Not as the drummer who wasn't. She'd waited two and a half years to walk into it as Pearl Weng, drummer, fifty-four to fifty-three. She'd made it. She'd won. She'd gotten them to print her answer.
+
+And now she didn't know what her answer was.
+
+She didn't know what she was. If she wasn't the one behind the kit, keeping time for everyone else, she didn't know what was left. She'd never once in her life had to find out. She didn't want him to find out either. She didn't want him to say yes to whatever it was, out of pity, out of a hospital chair, before either of them knew.
+
+So she didn't ask.
+
+"Hey," said Gerard softly, from the chair. "You okay?"
+
+He'd asked it without thinking. She saw him hear it, a second after, and wince.
+
+She looked at the ceiling. At the cat-shaped stain.
+
+"I'm fine," she said.
+
+The pen stopped scratching.
+
+He didn't say anything. After a while, the pen started again. She didn't look at what he was drawing. She was afraid to.
+
+Outside, somewhere in the hospital, very faintly, someone was playing a piano. A Christmas song. Badly. On a piano that needed tuning.
+
+She closed her eyes.
+
+---
+
+The grafts took. Most of them. A small patch near the wrist didn't, and they had to go back in on the second of January and do it again. She didn't move her arm for another five days. She counted the holes around the cat. Three hundred and twelve.
+
+On the eighth of January, Brian came to the hospital with a folder.
+
+He came with Eli Sandler, the band's lawyer, who she hadn't seen since a library in Kearny, and who looked exactly the same, rumpled and kind and uncomfortable in a tie. They came in their paper gowns and stood at the end of her bed, and then the others came in behind them, all four of them, Gerard on his crutches, and stood along the wall under the window, and nobody sat down, and she knew.
+
+"Okay," she said. "Page eleven."
+
+Brian closed his eyes briefly.
+
+Eli opened the folder.
+
+"The label's planning to record the tour," he said. His voice was very gentle. "Every show. They want a live album at the end of it, maybe a film. That makes every show a recording, under the agreement. And under the agreement, the clause you wrote —" He stopped. "The clause *Patricia* wrote, that you asked for. No session musician shall be engaged for any recording without the prior unanimous written consent of all members." He looked at her over the top of his glasses. "All five."
+
+"I know what it says," said Pearl. "I wrote it."
+
+The room was very quiet.
+
+She'd fought for it across a table from Patricia Lowe, four years ago, so that no man in a good suit could ever decide to replace the girl on drums with somebody easier. So that nobody could put someone else behind her kit without asking her first, in writing, with her name. It was the best thing she had ever fought for. It was her armor. Patricia Lowe had written it in her own hand, and Pearl had initialed it, *P.W.*, and taken her copy home to the room above the laundromat and sat on her mattress and read it over and over until the dryers stopped.
+
+Now it was the thing she had to sign to let them go.
+
+"I'm not signing it," said Frank.
+
+His voice was shaking. He was standing against the wall under the window with his arms folded so tight across his chest it looked like it hurt.
+
+"Frank," said Pearl.
+
+"No. I'm not. I'm not signing anything that says somebody else gets to sit there. That's *yours*. That's your — I'm not." His face crumpled. "We can push the tour. We can push it six months. We can push it a *year*. People will wait. They'll wait, Pearl, they love you, they've got your *scar* on their *faces* —"
+
+"The label won't wait a year," said Pearl. "The crew won't. Hector won't eat for a year. Lou has two kids. There's sixty people on this tour, Frank. Sixty people with rent." She looked at him. "I'm not making sixty people wait for me. Not for a maybe."
+
+"It's not a maybe —"
+
+"It's a maybe." She said it flatly. "The doctor told you. I know she told you. She told me too. I'm not stupid. I've got a strip of my own leg stapled to my arm. I don't know if I'll ever play again the way I played. Nobody knows." She held his eyes. "I'm not going to hold the band hostage to a maybe. I'd never forgive myself. You know I wouldn't."
+
+Frank put his hands over his face.
+
+"Give it to me," said Pearl.
+
+Eli hesitated. Then he came around the side of the bed, and set the folder down on the tray table, and turned it to face her, and uncapped a pen, and put it in her right hand.
+
+It was a single page. A consent form. Typed. Five lines at the bottom for five signatures. The name of the session drummer was typed in the middle, a man from Nashville she'd once seen play a festival in Ohio. He'd been good. He'd been careful. He'd listened.
+
+She read it twice. She read everything twice.
+
+Then she signed it. With her right hand, slowly, because her right hand had never done her signature alone, and because there was an IV still taped to the back of it. *Pearl Weng.* It came out shaky and strange, like somebody else's.
+
+She held out the pen.
+
+Nobody took it.
+
+"Ray," she said.
+
+Ray looked at her for a long, long time. His face was wet. He didn't wipe it.
+
+"You asked me once," he said. "In a parking lot. Who'd been carrying me." His voice broke. "Who's carrying you now? Huh? Who's carrying you *now*, Pearl?"
+
+"You are," said Pearl. "By signing it. That's how. Please."
+
+Ray came over. He took the pen. He signed. He put the pen down on the tray and turned around and walked out of the room, and she heard him in the corridor, through the door, making a sound she'd never heard Ray Toro make.
+
+Mikey came next. He didn't say anything. He picked up the pen and signed, quickly, neatly, and put it down. Then he put his hand on top of her head, very lightly, the way he had in a storage room in Newark. The way you'd put your hand on a drum to stop it ringing. And he left it there for a second, and then he took Frank by the arm, gently, and walked him over to the bed.
+
+Frank signed it crying so hard he could barely hold the pen. His signature went right off the line. He dropped the pen and leaned over the bed and put his forehead down on the blanket by her good hand and stayed there, shaking.
+
+She put her right hand on his hair.
+
+"My angel," she said. Very quietly. The thing he'd always called her. "It's okay. It's okay, Frankie."
+
+Frank sobbed into the blanket.
+
+That left one line.
+
+Gerard was still standing against the wall under the window, on his crutches, in his paper gown, with the gray January light behind him and his white hair, and he hadn't moved. He hadn't said a word since he came in. He was looking at her.
+
+"Gerard," said Pearl.
+
+"No."
+
+"Gerard."
+
+"No." His voice was very quiet and very steady. "I'm not signing it. You can't make me. That's the whole point of the clause, isn't it? That's what you fought for. *Unanimous.* One no, and it doesn't happen. You wrote it so nobody could ever replace you without your say-so." He swallowed. "Well, it takes mine too. And I say no."
+
+"You can't do that to sixty people."
+
+"Watch me."
+
+"Gerard." She held his eyes. She made her voice the contract voice, the coldest one she had, the one that had made a man on the thirty-second floor of a glass tower in Midtown stop talking. "If you don't sign that, the tour gets canceled. The record dies. Everything we did in that house dies. The note dies. *Piano first.* Everything you drew on that wall. The Patient." She didn't blink. "And it'll be because of me. Because I couldn't keep time with my arm on fire. Is that what you want? Do you want me to carry that? On top of this?" She lifted her left arm, an inch off the pillow, in its white wrapping, and it hurt so much the room went gray at the edges, and she didn't let it show. "*Do you?*"
+
+He flinched.
+
+She saw it go into him. She saw it land exactly where she'd aimed it. She'd always known exactly where to aim.
+
+She hated herself for it. She did it anyway.
+
+He came across the room on his crutches, slowly, the boot thudding on the linoleum. He stood at the side of the bed. He looked down at the page, at the four signatures on it, Pearl's shaky one and Ray's and Mikey's and Frank's running off the line. He looked at the empty line at the bottom.
+
+He looked at her.
+
+"You said you'd tell me something," he said. "After the shoot. At Christmas. Somewhere ours."
+
+Pearl went very still.
+
+"You never told me," said Gerard.
+
+"I know."
+
+"Are you going to?"
+
+She looked at him. At his face, white and hollow and wrecked, a foot away. At his eyes, waiting, the way they'd waited in a kitchen in the hills with the fridge door open. *Then I'll wait for the number.*
+
+The number was fifty-four to fifty-three. It was in a folder in her duffel bag in a hotel room in Burbank that the label was still paying for, with a rubber band around it.
+
+She had won.
+
+She didn't know what she'd won anymore.
+
+"Not now," said Pearl.
+
+Something went out of his face.
+
+Not all at once. The way water goes out of a sink. She watched it go, and she didn't look away, because she owed him that, at least.
+
+He picked up the pen.
+
+He signed it. *Gerard Way.* At the bottom, on the last line, in his scratchy handwriting, the same handwriting as a yellow square of paper in the middle of a wall: *piano first. then drums.*
+
+He put the pen down on the tray table, very carefully, beside her hand.
+
+"There," he said. "Unanimous."
+
+Then he turned around on his crutches and went out the door, and it swung shut behind him.
+
+Eli closed the folder. Brian put his hand on her foot, through the blanket, for a second, and then they left too. Mikey took Frank out. The room was empty.
+
+Pearl lay in the bed with her arm on its pillow and looked at the ceiling. At the stain shaped like a cat.
+
+She counted the holes. Three hundred and twelve.
+
+She counted them again. Three hundred and eleven.
+
+She'd lost one. She counted again. She couldn't find it. She counted again, and again, and her eyes kept blurring, and she couldn't keep the number, and she couldn't keep the number, and for the first time since she was five years old, standing in a corner by a kitchen table, she couldn't count at all.
+
+---
+
+*Kearny, New Jersey. February 2007.*
+
+They let her go home on the last day of January.
+
+Home was the room above the laundromat. Brian had begged her to go somewhere else, somewhere with an elevator and a doorman and a nurse who could come in, and she'd said no, and he'd stopped asking. It was eleven by fourteen feet. It was the first lock that only had one key. She wanted to be somewhere that was hers.
+
+Her arm was out of the bandages now, in a tight beige pressure sleeve from her knuckles to above her elbow, that she had to wear twenty-three hours a day for a year. Under it, the skin was a map of a country she didn't recognize. Pink and white and shiny and puckered, with the graft laid over the inside of her forearm like a patch of somebody else's skin sewn on crooked, and the edges of it raised, and the whole thing tight, so tight, so that every morning when she woke up her wrist had curled in on itself in the night and her fingers had drawn in toward her palm, and she had to sit on the edge of the mattress for half an hour and stretch them back out, one at a time, crying without making any sound, while the dryers started up underneath her.
+
+There was a physical therapist in Newark three times a week. A tall, patient woman named Deborah with reading glasses on a chain, who put a foam ball in Pearl's left hand on the first day and said, "Squeeze."
+
+Pearl squeezed.
+
+The ball barely moved.
+
+"Good," said Deborah. "That's your baseline. That's what we're beating."
+
+Pearl looked at the ball in her hand. At her fingers, barely curved around it. At the hand that had held a stick for fourteen years, that had kept time through a cracked rib and her father's handprint and a burning sleeve. That could not, now, close around a foam ball the size of an orange.
+
+She didn't say anything. She put the ball down.
+
+The tour started on the twenty-second of February.
+
+The band had come to see her before they left. All four of them, in the room above the laundromat, sitting on the floor because there was nowhere else to sit, under the paper moon. Frank had brought her a stuffed dog with a mohawk. Ray had brought food, enough for a month, in containers with labels in his careful capitals, *RAY'S CHICKEN (NOT BURNT)*. Mikey had brought a CD player and a stack of Smiths records and put them on the milk crate by the mattress without a word.
+
+Gerard had brought nothing. He'd sat on the floor with his back against the wall, out of the boot now, in a brace, and not said very much, and looked at her pressure sleeve when he thought she wasn't watching.
+
+At the door, when the others had gone down the stairs, he'd stopped.
+
+"I'll call," he said. "Every night. After the show."
+
+"Don't," said Pearl.
+
+He looked at her.
+
+"Play the show," she said. "Then sleep. You need to sleep. You've got eleven weeks in Europe. You'll be on a stool for the first two. Don't spend your nights on the phone with me."
+
+"Pearl —"
+
+"I'm fine," she said.
+
+He stood in the doorway. He looked at her for a long time.
+
+"Every time," he said quietly. "You said. Every time I need you." He swallowed. "Does it go the other way? Ever?"
+
+She didn't answer.
+
+He waited. She didn't answer. After a while he nodded, slowly, as if she had, and went down the stairs.
+
+---
+
+On the night of the twenty-second, she sat on the floor of the room above the laundromat with her back against the wall and her knees pulled up, under the oyster, under the paper moon.
+
+It was ten o'clock. The dryers had stopped. Somewhere on the other side of the ocean, in a city she'd been to twice and liked, it was the middle of the night, and the show was over. The first show. She'd looked at the clock at the exact moment it would have started, the way you look at a clock on someone's birthday. She'd felt it start in her body, the count-in, *one, two, three, four*, her hands moving on her knees, the right one and the left one in its beige sleeve, before she could stop them.
+
+Then she'd stopped them.
+
+She took the folder out of her duffel bag. She took the rubber band off. She looked at the front of it, at the pencil numbers on the soft gray cardboard, the last numbers she'd written, in a hotel room in Chicago with the radiator clanking.
+
+*Asked who I'm dating:* 53.
+
+*Asked about drums:* 54.
+
+She'd done it. Two years and three months. Patricia had guessed three. She'd made them print her answer. She'd walked into it as the drummer. Not *also*. Not his. Hers.
+
+She looked at her left hand, lying on her knee in its pressure sleeve, the fingers curled in, the way they curled now when she forgot to hold them straight.
+
+She wasn't a drummer.
+
+She didn't know what she was.
+
+Her phone rang.
+
+It was on the milk crate beside the mattress, next to Mikey's CD player. It buzzed against the wood, loud in the silent room, and the little screen lit up blue in the dark.
+
+GERARD.
+
+She looked at it.
+
+It was three in the morning where he was. After the first show. The first show in five years that she hadn't been behind him for. He'd have turned around at the bridge. She knew he would have. He'd have turned around at the mic the way he always did, the way he'd turned around every night for five years, and looked for her.
+
+And she wasn't there.
+
+The phone rang. And rang.
+
+*Every time*, she'd said, on a bench by the Hudson, in the rain. *Any time. Every time you need me.* She'd never once not picked up. Not in five years. Not twenty-three times in Los Angeles at three in the morning. Not once.
+
+She sat on the floor with her arms around her knees and watched the little blue screen light up the room, and light up the paper moon, and light up the oyster with the hidden pearl, and she didn't move.
+
+It rang eleven times.
+
+Then it stopped. The screen went dark.
+
+The room was very quiet.
+
+Pearl put her forehead down on her knees.
+
+It was the first time.
+
+---
+
+*End of Chapter Fifteen.*
+
+*End of Part Three.*
