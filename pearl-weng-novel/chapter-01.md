@@ -80,7 +80,7 @@ The warm one stood up first, because of course he did.
 
 Frank laughed, one bark, surprised out of him. The knee stopped bouncing.
 
-She could feel the room deciding. She knew exactly what she looked like to them: five-foot-four, the black wolf-cut falling over her collar, a gray cardigan over a Misfits shirt worn so thin you could read the newspaper through it, a black cotton mask hanging from one ear like she'd walked in out of a hospital ward in Taipei. A nice Asian girl. Somebody's cousin. Piano lessons, honor roll, a mother waiting up.
+She could feel the room deciding. She knew exactly what she looked like to them: five-foot-four, the black wolf-cut falling over her collar, a gray cardigan over a Misfits shirt worn so thin you could read the newspaper through it, a black cotton mask hanging from one ear like she'd stepped off a crowded bus in Fuzhou in flu season. A nice Asian girl. Somebody's cousin. Piano lessons, honor roll, a mother waiting up.
 
 She didn't help them. She'd learned a long time ago that explaining yourself in advance was a way of asking permission.
 
@@ -228,17 +228,25 @@ The kitchen light was on.
 
 Her mother was sitting at the table in her robe with a cup of tea that had stopped steaming an hour ago. She didn't look up when Pearl came in through the side door. She had been beautiful once, and she still was, in the way of a building that used to be a bank. The bones of something impressive, now used for something else.
 
-"Where were you."
+In Fuzhou, before Pearl, before America, her mother had run a department of forty people. Pearl knew this the way she knew the date of the Opium War: as history, as something that had happened to somebody else, and as the reason for everything that came after.
 
-"Practice."
+"去哪儿了？"
+
+*Where were you.* Mandarin. Her mother spoke English to the dry cleaner and to her father's colleagues. To Pearl she spoke only Mandarin, the language of the house, the language in which every important thing had ever been said to her.
+
+"Practice," Pearl said, in English, and they both heard the choice.
 
 Her mother finally looked up. Her eyes went to the stick bag on Pearl's shoulder, then to the mask, then back to Pearl's face, and her mouth did the thing it did. Pearl had spent twenty years learning to read that look the way she'd learned to read sheet music, and it always said the same thing. *I gave up everything. For this. For you.*
 
-"Your father will be home Thursday," her mother said, which was not a reply and was not meant to be.
+"你爸周四回来。"
+
+*Your father's home Thursday.* It was not a reply, and it was not meant to be.
 
 "I know."
 
-"Piano practice would not keep you out until one o'clock."
+"练钢琴可练不到半夜一点。"
+
+*Piano practice doesn't go until one in the morning.*
 
 "No," Pearl agreed. "It wouldn't."
 

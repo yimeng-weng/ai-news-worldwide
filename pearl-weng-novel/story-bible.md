@@ -1,5 +1,5 @@
 # THE DRUM THAT NEVER TELLS — Story Bible
-*Working title. A novel about Pearl Weng, drummer of My Chemical Romance.*
+*Working title (confirmed). A novel about Pearl Weng, drummer of My Chemical Romance.*
 
 ---
 
@@ -35,7 +35,7 @@ This is real-person fiction. A few choices will keep it strong and fair to the r
 ## 2. Pearl Weng
 
 **Born** 1981 (20 when the band forms; Gerard is 24, Ray 24, Mikey 21, Frank 20).
-**Background**: Chinese-American, possibly mixed (your call), only child, raised in a quiet, well-off North Jersey suburb. Dad is the breadwinner, successful and violent. Mom gave up a career running a team of 30–40 people to marry and have Pearl.
+**Background**: Fully Chinese. Born in **Fuzhou** (翁 is a common Fujian surname). The family emigrated to New Jersey when she was small, and she grew up in a quiet, well-off North Jersey suburb. Only child. Dad is the breadwinner, successful and violent. In Fuzhou, Mom ran a department of about 40 people and gave that career up to marry and have Pearl. **Language**: at home her parents speak Mandarin to her. Pearl answers in English, and both sides hear the choice.
 
 **The wound, in one sentence:** Her father beat her "to make her tough, like a son," and her mother looked at her as the reason her own life ended. Pearl absorbed both: *you should have been a boy* and *you should not have been at all.*
 
@@ -134,7 +134,8 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 - She returns first as **co-producer**, the woman who always knew what the band should sound like.
 - One night, alone in the studio, she sits behind the kit. Her left arm is weaker now and scarred. She rebuilds her grip and changes her technique. She plays.
 - She ends up doing both: producer and drummer.
-- Gerard and Pearl stop pretending.
+- Gerard and Pearl stop pretending, and they're **open about it**. Not a secret, not a scandal. A headline like: *"MCR frontman's girlfriend? She's the band's former drummer, now producing their record."*
+- **Pearl's identity arc lands here.** For years the press has called her "the girl in MCR," then "Gerard's girlfriend." Her answer becomes her catchphrase: *"Don't ask me about the boys' lives. They can tell you about their lives. Ask me about drums. Ask me about the songs. Ask me about the record."* She goes from being defined by the band, then by the boyfriend, to simply **Pearl Weng**.
 - **Final image**: a magazine cover line years later. Not "the greatest *female* drummer." Just: **"one of the greatest drummers in rock history."**
 
 ---
@@ -159,8 +160,11 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 
 ---
 
-## 8. Questions only you can answer
-1. **Heritage**: Chinese? Taiwanese? Mixed with what? This affects the language her parents use when they fight.
-2. **POV**: Mostly Pearl (close third person) with occasional Gerard chapters? That's what `chapter-01.md` does.
-3. **Ending**: Do Gerard and Pearl end up together openly, or keep it private from the world?
-4. **Title**: Working title *The Drum That Never Tells*. Alternatives: *Count In*, *Pearl*, *Black Parade, Silver Pen*.
+## 8. Decisions made
+1. **Heritage**: fully Chinese, born in Fuzhou, raised in New Jersey.
+2. **Relationship**: Gerard and Pearl end up together **openly**.
+3. **Pearl's arc**: from "MCR's drummer" and "Gerard's girlfriend" to *Pearl Weng*: "Ask me about drums."
+4. **Title**: *The Drum That Never Tells*.
+
+## 9. Still open
+- **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
