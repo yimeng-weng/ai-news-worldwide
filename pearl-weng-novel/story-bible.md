@@ -91,7 +91,7 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 5. **The dark year (addiction).** He says *"don't come near me, I smell like shit, I'm disgusting."* She sits down next to him anyway, forehead to his temple: *"You're going to be okay."* She holds him through the night he tells her, and only her, that he wants to die. **Craft note:** keep the tenderness here (forehead kisses, holding, hands) but save the *first real kiss* for when he's sober. Then it's a choice, not a symptom, and it hits ten times harder.
 6. **Sobriety.** The brutal early days of withdrawal. He's cruel once, says something unforgivable, and she doesn't leave. The first kiss happens afterward, clear-eyed, and then they both pretend it didn't. 暧昧 at full strength.
 7. **Her family crisis (§5, Part III).** He finally sees her break, and for once he's the one holding her.
-8. **The fire.** She's gone from the tour. He turns around on stage, sees someone else behind the kit, and that's when he knows.
+8. **The fire.** She's gone from the tour. He turns around on stage and sees someone else behind the kit. **He already knows he loves her (the Christmas kiss, Ch 9). What he realizes now is that he has been keeping her *behind* him.** He let "not yet" get comfortable because she was always there, catching him. He has loved her as the drummer who catches him, and he has to love her as Pearl herself. Mikey's line pays off: "This time, *you* go." He goes to her.
 9. **The phone call.** On tour, he calls her at 3 a.m. She can't drum. She plays *Merry Christmas, Mr. Lawrence* on the piano for him **with one hand**, the right one, her left arm still in bandages. He cries in a hotel stairwell.
 10. **Return.** He doesn't confess with words. He says it with a drawing.
 
@@ -154,7 +154,7 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 
 **Does she come back as a drummer or a producer?** Both, in that order. Producer first proves she's more than drums, which answers "what am I without drums?" Then she returns to drums because she *chooses* to, not because it's the only thing she has. That's how you get both endings you wanted: the strong independent woman with a career, *and* one of the greatest drummers in rock history.
 
-**When does Gerard realize?** On stage, the first show without her, when he turns to the drum riser out of habit and someone else is there. Then the phone call with the one-handed piano confirms it. He doesn't tell her until Part Five.
+**When does Gerard realize?** (Revised.) He knows he loves her from Christmas 2003. The realization after the fire is a different one: on stage at the first show without her, he turns to the drum riser out of habit and a session drummer is there, and he understands that he kept her *behind* him ("Behind you. Where I always am.") instead of *beside* him (the piano bench). Then the one-handed piano phone call. **Day 365 (Ch 11): he asks and she says "not yet"** (to protect her name in print), and he hands the next ask to her: "Next time, *you* ask me." So the final yes is Pearl asking him, as Pearl herself, once the press is printing her answer.
 
 **Does she forgive her family?** No. And the book doesn't punish her for it. Her peace comes from the family she chose, not the one she was born into.
 
@@ -165,6 +165,7 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 2. **Relationship**: Gerard and Pearl end up together **openly**.
 3. **Pearl's arc**: from "MCR's drummer" and "Gerard's girlfriend" to *Pearl Weng*: "Ask me about drums."
 4. **Title**: *The Drum That Never Tells*.
+5. **Day 365 = "not yet"** (her reason: *also*). The slow burn continues through *The Black Parade*. After the fire he realizes "behind, not beside," and the final ask is hers.
 
 ## 9. Still open
 - **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
@@ -188,7 +189,7 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 - **The band knows she left home but not why.** Part Three is when they learn everything.
 
 ## 11. Running continuity (Part Two, as written)
-**Part Two chapters so far:** 6 The Room Upstairs · 7 The River · 8 Twenty-Three · 9 The Handle · 10 Warpaint
+**Part Two chapters (complete):** 6 The Room Upstairs · 7 The River · 8 Twenty-Three · 9 The Handle · 10 Warpaint · 11 Not Yet
 - **Pearl's room**: above a laundromat on Kearny Avenue, $350 a month, 11×14 feet. The dryers hum from 6 a.m. to 10 p.m. Gerard gave her the paper moon lantern, and the oyster hangs over her mattress. It's the first lock that only she has the key to.
 - **Brian Schechter** (real, kept positive) makes her the band's negotiator: "You read everything. You tell me the numbers."
 - **Fictional label people:** Marty Kessler ("I'll wear one the day you do"), Dan Hollister (Reprise A&R; "the harmony on 'Early Sunsets'"), Patricia Lowe (Reprise business affairs, first woman in her department in 1979, a mirror of Pearl's mother), and Eli Sandler (the band's lawyer; "Kearny Public Library").
@@ -225,4 +226,13 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 - **Pearl finds out** from the crushed can in the barrel. She is proud and it hurts, and **she admits to herself that Gerard's cruel line was partly true: she *had* liked being needed.** Ray: "That's allowed… When it's real."
 - **Alicia returns** (New Jersey Warped, day 255), now about 16, with a home-cut wolf tail and the scar, holding Pearl's old stick. She's the drummer in a garage band in Edison; "My parents still think I'm at violin." "I never played quieter." Pearl: "Good. Don't ever." (Bring her back again near the end.)
 - **The field of scars**; seven stitches that night "for a reason she would never tell anyone." She clicks her sticks over her head: **"She wanted them to hear her first."** (The roof line from Ch 7.)
+- **Fall 2004 (Ch 11)**: the tide comes in, with scars in a Manchester balcony. **Hector**, her drum tech (fictional; El Paso; forearms like bridge cables). **The manila folder**: two pencil columns, *Asked about drums* / *Asked who I'm dating*, at 11–3 in October and 12–3 after the photo.
+- **The Glasgow photo (Nov 2004, day 334)**: Gerard's head on her shoulder on a wet curb; Ray, Mikey, and Frank cropped out. Caption: "Gerard Way and rumored girlfriend Pearl Weng." Last line: **"Weng is also the band's drummer." *Also*** becomes her wound word.
+- **The funeral-song video (Dec 2004)**: a big stone church in LA, rain machines, mourners, a dancer in white who rises from the coffin. Five black suits on the rack ("We heard"). **The coffin has sandbags; Frank carries it and keeps thinking it's Gerard.** On the side steps Pearl tells him about standing at the back of Elena's funeral: "The girl doesn't stay down." Frank: "You're a little bit good at it." His laugh on the last take makes the edit. Afterward they play it once more "for us" in the empty church; Gerard sings from the aisle and turns around to find her.
+- **Days 365–366 (Fri–Sat, Dec 10–11)**: nothing happens. Pearl's armor goes up, and the kitchen voice says "he doesn't need you."
+- **Day 367 (Sun, Dec 12, 2004)**: Gerard's real one-year date. He borrows Hector's car and drives to the Valley rec room; the piano now has **four dead keys** (E-flat added); the ficus wasn't dead. **His one-year coin.** "It was a leap year… I'm not going to show up two days short. Not with you." Pearl laughs: "You *idiot*. I sat on the floor until one in the morning." / "She's a person, not a calculator." / "I'm a little bit a calculator." "You're not the thing that makes it stop… You're the thing I want to hear." Walt from Montclair (sober since 1971, only talks about fishing). **"Will you be with me?" / "Not yet."** Her reason: *also*, 12 to 3, Patricia's three years. "I want to walk into it as *me*." "Not no. Never no." Gerard: **"Next time, you ask me."** / "You'll be right there… Every time I turn around." / **"Behind you. Where I always am."** No kiss on the mouth: he kisses her forehead above the left eyebrow, where the scar starts: "For the road."
+- **Gerard POV on the drive back**: it hurts in a "clean, bright, sober way"; **"He had time. He had all the time in the world."** (Dramatic irony for the fire.)
+- **Plane home**: Mikey and the Smiths. "I think you're the only one of us who reads the contract… Like page eleven." "He's going to be okay. That's a real one. I checked." "Somebody has to."
+- **Christmas Eve 2004, the Belleville basement**: the old Pearl Export kit is still in her tuning; a fresh Coke on the floor tom. **Gerard's first parade drawing**: a sick man in a hospital bed on wheels, death coming as a parade. Pearl: **"It needs to be slow. At the start. Just a piano. One note… And then the drums come in. And then it's fast."** He writes *piano first. then drums.* (A seed for *The Black Parade*; avoid quoting real lyrics or reproducing the real song's structure in detail.)
+- **She stops counting.** "For the first time in her whole life, she didn't know the number." She sits "behind him, where she always was, and let it be." **End of Part Two.**
 
