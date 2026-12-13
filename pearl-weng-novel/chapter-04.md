@@ -1,349 +1,301 @@
-# Chapter Four — Liner Notes
+# Chapter Four — Mascots
 
-*New Jersey. July – October 2002.*
-
----
-
-The CDs came in a cardboard box the size of a microwave, delivered to the Ways' front porch on a Tuesday in July, and the five of them stood around it in the basement for a full minute before anybody was brave enough to open it.
-
-Frank did it in the end, with a house key, because Frank was always the one who did it in the end. He slit the tape, folded back the flaps, and there they were: three hundred jewel cases in neat shrink-wrapped rows, three hundred copies of the same cover staring up at them.
-
-Nobody said anything. Ray picked one up and held it like it was a baby bird.
-
-Pearl took one, too. She peeled the shrink-wrap off with her thumbnail, very carefully, and opened the case, and took out the little folded booklet, and unfolded it, page by page, past the lyrics in Gerard's handwriting and the photos of the five of them looking pale and furious in a parking lot, until she got to the back. The credits. Tiny white type on black.
-
-She found it.
-
-*Pearl Weng — drums, vocals.*
-
-She looked at it for a long time.
-
-Twenty-one years she'd been alive, and her name had been written down in a lot of places. On school forms, on immigration documents, on report cards her father signed without reading. On the line of a hospital admission form at age twelve, where somebody had also written *fell from bicycle*. Her name had always been something that other people wrote down *about* her.
-
-This was different. This was her name next to the thing she did. Not *daughter of*. Not *female*. Just: *Pearl Weng. Drums.* As if that was all there was to say. As if that was enough.
-
-She traced it once with her fingertip.
-
-When she looked up, Gerard was watching her from across the box. He didn't say anything. He just held up his own copy, open to the same page, and tapped the line under hers, *Gerard Way — vocals*, and then tapped hers, and then put his hand flat on his chest, over his heart, for a second, like a pledge.
-
-Frank, who missed nothing and pretended to miss everything, said loudly, "Okay, I'm gonna cry, so everybody look somewhere else," and the moment broke, and Ray put on the CD, and they lay on the basement floor around the box and listened to themselves all the way through, and nobody spoke until it was over.
+*New Jersey and upstate New York. February – May 2002.*
 
 ---
 
-That summer, the rooms got bigger.
+The drawing nights became a habit before either of them noticed they were a habit, which is the only way habits like that ever get started.
 
-Not big. Not yet. But the basements became VFW halls, and the VFW halls became clubs, and the clubs became clubs with an actual stage, an actual sound guy, and a dressing room, if you counted a storage closet with a mirror. People started singing along. The first time it happened, at a club in New Brunswick, a whole front row of kids mouthing every word of "Vampires" back at Gerard, he stopped in the middle of the song, stunned, and Pearl had to hit the crash three times before he remembered where he was.
+After rehearsal, after the others went home or upstairs, Gerard would sit down at the card table under the bare bulb and open the sketchbook, and Pearl would pull up the milk crate. They didn't discuss it. It was the way the Coke appeared on her floor tom: nobody arranged it, and it was always there.
 
-And people started *watching the drummer*.
+Some nights he drew the seven sad children. Some nights he drew other things: monsters, a city skyline with no lights on, a pair of hands holding a heart that was also a grenade, the band as zombies, the band as astronauts, the band as a row of tiny skeletons in marching-band uniforms that made Pearl laugh out loud, a sound so unfamiliar in the basement that Gerard dropped his pen.
 
-She felt it before she understood it. A shift in where the eyes went. At first she thought it was the old thing: the *oh, a girl* look, the *is she the girlfriend?* look, the dog walking on its hind legs. And some of it was. It would always be, a little. But more and more it was something else. Kids at the edge of the stage on her side, *her* side, watching her hands. Watching her feet. Watching her pull up the mask before the first song and draw something on it, and leaning to each other, *what's she drawing tonight, can you see it, what is it.*
+"You *laugh*," he said, accusingly. "Again."
 
-And girls.
+"Sometimes."
 
-That was the part she hadn't expected.
+"I've heard you laugh once. In the blackout. I thought I made it up."
 
-There were always girls at their shows. There were girls at every show, and mostly the world assumed they were there for the singer. But in August, at a club in Hoboken, Pearl looked up during "Drowning Lessons" and saw a girl in the third row, maybe fourteen, Asian, small, in a Misfits shirt three sizes too big, standing absolutely still in the middle of the pit while everyone crashed around her. She was holding a pair of drumsticks over her head. Not waving them. Just holding them up, high, the way you'd hold up a sign.
+"It doesn't come up much."
 
-Pearl almost missed a beat.
+He looked at her for a long second, as if that answer were a door he wanted very badly to open. Then he picked up the pen and drew a fourth skeleton tripping over its own drum, and she laughed again, and he looked absurdly pleased with himself for the rest of the night.
 
-She didn't. She never did. But for the rest of the set she could feel the girl in the third row like a hand on her back.
+They talked. That was the other thing that happened at the card table. In the van and in rehearsal Pearl said what was necessary, and nothing more. But at three in the morning, with the bulb buzzing and the pen scratching and Gerard not looking at her because he was looking at the page, she found that things came out of her that she hadn't planned to say. About Bowie's Berlin records and why *Low* was the bravest album ever made by someone who was already famous. About *Merry Christmas, Mr. Lawrence*: how the whole film was about men who could only touch each other by hurting each other, until one of them didn't. About Iron Maiden's mascot, and whether Eddie was a hero or a villain (hero, she insisted; Gerard said "antihero" and refused to move). About comics: she'd read *Watchmen* in a Barnes & Noble in Paramus over six consecutive Saturdays without ever buying it, sitting on the floor of the graphic novel section until a manager asked her to leave, and Gerard put his pen down and said, "Okay, I need you to know Mikey works at a Barnes & Noble, and if he'd been on shift he would have brought you a chair."
 
-After the show, while the others were loading out, she went back into the emptying club. The girl was still there, by the stage, alone, holding her sticks, looking like she'd been working up the courage to do something for an hour and had just run out of time.
-
-Pearl crouched down at the edge of the stage so they were eye to eye.
-
-"Hey," she said.
-
-The girl's mouth opened. Nothing came out.
-
-"You play?"
-
-The girl nodded. Then shook her head. Then nodded again. "I — I have a practice pad. My parents won't let me have a kit. They say it's not —" She stopped. Her face did something Pearl recognized from the inside. "They say I should do violin."
-
-Pearl looked at her for a long moment. At the sticks. At the knuckles. Cheap sticks, chipped, the tips worn down to splinters. You didn't get sticks like that from a practice pad. You got sticks like that from hitting whatever was in front of you: a pillow, a phone book, the edge of your bed, the arm of the sofa when nobody was home.
-
-She reached into her back pocket and pulled out her own sticks, the ones she'd just played the whole set with, the tips gray and the shoulders nicked from the hi-hat, and held them out.
-
-The girl stared at them like they were on fire.
-
-"Trade," said Pearl.
-
-"I — what?"
-
-"Yours for mine. I'll use yours tomorrow. You use mine." She took the girl's chipped sticks out of her hand, gently, and put her own in their place, and folded the girl's fingers around them. "What's your name?"
-
-"Alicia." Barely a whisper.
-
-"Alicia." Pearl held her eyes. She wanted to say a hundred things. *It doesn't get easier, you just get louder. Don't let them make you small. They'll tell you you're too much, and you have to be too much, on purpose, every day, until they give up.* She wanted to tell her about the band room at Hawthorne Middle School, and the snare drum by the window, and the fact that drums could take everything you gave them and never tell anyone.
-
-But you couldn't say all that to a fourteen-year-old at the edge of a stage in Hoboken at midnight. So she said the only part that mattered.
-
-"Don't let anybody tell you to play quieter."
-
-Alicia's eyes filled. She nodded, hard, once, gripping the sticks.
-
-Pearl stood up, tucked Alicia's chipped sticks in her back pocket, and went out to the van. She didn't look back. She didn't trust her face.
-
-Gerard was leaning against the van with a cigarette. He'd seen the whole thing through the open door. He didn't say anything about it. But when she climbed in past him, he put his hand very lightly on the top of her head, just for a second, the way you would with a kid who'd done something brave, and she let him.
-
-She played the next night's show with Alicia's sticks. They were too light and splintered and one of them snapped in the second song. She finished the set with the broken one anyway.
+She never talked about her family. He never asked. She noticed that he never asked, and she noticed that she was grateful, and she set both of those things on the pile.
 
 ---
 
-The rival was named Kyle Brennan, and he played drums for a band called Cold Iron Union, and he had been saying things.
+The mascots happened in the van.
 
-He'd been saying them for months, apparently. Pearl only heard about it secondhand, the way you hear about everything in a scene that small: from Danny Russo, who heard it from a bass player, who heard it at a party in Rutherford. Kyle Brennan thought My Chemical Romance was a gimmick. Kyle Brennan thought the singer was a theater kid who'd wandered into the wrong building. And Kyle Brennan thought, specifically, at volume, after four beers, that the drummer was *pretty good — for a girl*, and that the only reason anyone paid attention to her was *because she's a girl*, and that *chicks don't have the endurance for a forty-minute set, it's physiology, look it up*.
+They were driving to a show in Allentown, Pennsylvania, two hours west in February sleet, and Pearl, who couldn't sleep in vehicles and had already read the only magazine in the van twice, took a Sharpie out of her stick bag and the back of a flyer out of the glove compartment and began, without much intention, to draw.
 
-"He said *physiology*?" said Ray, when Danny told them. Ray had his hands flat on the table like he was trying to keep himself from standing up.
+She wasn't trained. She'd never taken a class; drawing was something she did in the margins of things, the way some people hum. Her lines were wobbly and her proportions were wrong. But she had the eye of someone who'd spent her whole life watching faces to see what was about to happen, and so the drawings, however crude, were *right*.
 
-"He said *look it up*," said Danny.
+She drew Ray first. A lion: an enormous, magnificent, ridiculous mane, taking up two-thirds of the drawing, and somewhere underneath it a small, kind lion face. In one paw he held a guitar. In the other, a sandwich, because Ray was the one who always made sure everyone ate.
 
-Frank was already standing up. "Where does he live."
+She passed it forward. Ray glanced at it at a red light, and then looked again, and then put the flyer on the dashboard and stared at it until the car behind them honked.
 
-"Sit down," said Pearl.
+"Pearl," he said, with great emotion. "That's the nicest thing anyone's ever done for me."
 
-"Pearl, I'm gonna —"
+"It's a lion with a sandwich."
 
-"Sit down, Frank."
+"It's the nicest thing anyone's ever done for me."
 
-Frank sat down. He'd learned. Everyone had learned. But his jaw was working, and Mikey, beside him, had gone very quiet in the specific way Mikey went quiet when he was angry, and Gerard was looking at Pearl with an expression she couldn't read.
+She drew Frank next: a small, scrappy black dog with a mohawk, a lightning bolt on its side, and every single hair standing straight up with energy, mid-leap, chasing something just out of frame. Frank looked at it and said, "Why am I a *dog*."
 
-"You're not gonna do anything?" Gerard said.
+"Because you'd follow anybody who threw you a ball."
 
-Pearl shrugged. She was restringing the snares under her snare drum. It was finicky work, and she liked it. "He's not wrong that some people pay attention because I'm a girl."
+"That's —" Frank opened his mouth. Closed it. Looked at the dog. "That's fair. That's really fucking fair, actually." He folded it carefully and put it in the inside pocket of his jacket, over his heart, where Pearl would see it again, worn soft at the creases, four years later in a hotel room in Tokyo.
 
-"Pearl —"
+She drew Mikey: a tall gray heron with round glasses, standing on one leg in shallow water, looking at the viewer with an expression of infinite, deadpan patience. Mikey studied it for a long time, said, "Accurate," and slid it into his wallet behind his driver's license.
 
-"He's wrong about *why it matters*." She tightened the last screw. "But you don't fix that by fighting him in a parking lot. You fix that by playing. Every night. Until there's nobody left in New Jersey who thinks he's right."
+Then she drew Gerard.
 
----
+She did it slowly. It was harder than the others, and she didn't know why. She tried a crow first and crossed it out. A bat, crossed out. Then, almost without deciding, she drew a cat: a small, scruffy black cat, all angles, fur sticking out in every direction like it had been rubbed the wrong way, with enormous eyes, much too big for its face, eyes that were taking in absolutely everything. It held a pen in its mouth like a mouse it had caught. Above its head, she drew a tiny raincloud. And then, after a moment, under the raincloud, so small you had to look for it, a tiny sun.
 
-In September they played a five-band bill at a club in Asbury Park, a big one by their standards: five hundred capacity, a real stage, a real lighting rig, the ocean right across the boardwalk. Cold Iron Union was headlining. MCR was fourth, right before them.
+She handed it back over the seat without saying anything.
 
-Kyle Brennan was exactly what Pearl had expected: big, red-faced, a shaved head and a sleeveless shirt to show off his arms, which were impressive, and which he showed off. When MCR loaded in, he was holding court by the bar with three of his bandmates and a couple of girls, and he looked Pearl up and down as she carried her floor toms past, and said, loud enough for everyone to hear, "Hey, sweetheart, need any help with those? They look heavy."
+Gerard was quiet for so long that Frank turned around to see if he was okay.
 
-Pearl kept walking.
+He wasn't crying. He was just looking at it. Looking at the cat's enormous eyes, and the cloud, and then he found the little sun under the cloud and something happened at the corner of his mouth.
 
-Behind her, she heard Frank inhale, and Ray say, very low, "*Frank*," and Frank exhale.
+"Is that what I look like?" he said, finally. "To you?"
 
-They played. It was a good set. The best they'd played. Five hundred people, which was more than they'd ever played to, and Pearl felt the size of the room the way you feel weather, and played *into* it, the way you'd lean into a wind. By "Our Lady of Sorrows" the floor was moving like the ocean across the boardwalk, and when she looked up at the end, sweat in her eyes, mask soaked through, Kyle Brennan was standing at the side of the stage with his arms folded, not smiling.
+Pearl looked out the window at the sleet on the Pennsylvania hills.
 
----
+"Sometimes," she said.
 
-It happened forty minutes later.
+He didn't fold it. He held it flat on his knee the whole rest of the way to Allentown so it wouldn't crease. That night, while they loaded in, she saw him take a roll of gaffer tape out of Ray's bag and tape the cat to the inside lid of the road case where he kept his mic and his cables. Very carefully, all four corners, smoothing it down with his thumb.
 
-Pearl was in the hallway behind the stage, drinking water, letting her heart slow down. Cold Iron Union's changeover was taking too long. The crowd was getting restless; a chant had started out front, the band's name, then just stomping. Their guitarist kept running back and forth between the stage and a door at the end of the hall. He looked panicked.
+It stayed there, taped inside one road case after another, for the rest of his life in the band. When the tape wore out, he replaced it. When the case broke, he peeled the drawing off and moved it to the next one. It went to Japan and Australia and Brazil and the stage at Madison Square Garden. By the end it was soft as cloth and the Sharpie had faded to gray and he still wouldn't let a single roadie touch that case.
 
-Then their bass player came out of that door, white-faced, and said to the guitarist, too loud, "He's not getting up, man. He's *out*. I don't know what he took, but he's *out*."
-
-Pearl went to the door and looked in.
-
-Kyle Brennan was on the floor of the dressing room, propped against the wall, eyes half-open and empty, breathing slow, a girl crouched beside him patting his face. Pills, she guessed, and beer on top. She had seen men like that before. She'd seen her father like that more than once, on the kitchen floor in New Jersey and on the floor of the main room in Shanghai, while her mother stepped over him to get to the stove.
-
-She checked: he was breathing. Pulse fine. Not dying. Just gone. She told the girl to keep him on his side and to get the club manager to call someone if his breathing changed. Then she went back out into the hall.
-
-Cold Iron Union's guitarist was sitting on an amp case with his head in his hands. Out front, five hundred people were stomping. The club manager was coming down the hall with the face of a man about to lose a lot of money.
-
-"You know any drummers?" the guitarist said, to the hallway, to God, to nobody.
-
-Pearl said, "I've seen your set twice."
-
-He looked up.
-
-"Last spring in Rutherford. And tonight, from the side of the stage, during your soundcheck." She pulled her sticks out of her back pocket. "Eleven songs. You open with the fast one, you close with the cover. The third one has a tempo change at the bridge that your drummer drags every time. Write the setlist down for me and I'll play it."
-
-The guitarist stared at her. Behind her, she could feel her own band in the hallway: Ray and Frank and Mikey and Gerard, very quiet, watching.
-
-"You're serious," the guitarist said.
-
-"Five hundred people paid," said Pearl. "Somebody should play for them."
+But that was later. That night, in Allentown, Pearl only noticed that he'd taped it in, and felt the warm pressure under her sternum again, and set it on the pile.
 
 ---
 
-She played Kyle Brennan's set on Kyle Brennan's kit.
+He drew hers three weeks later.
 
-She lowered his throne four inches and pulled it in. She took the crash down two notches. She didn't have time to tune anything, so she just hit everything once, listened, and adjusted the way she hit instead. She didn't pull up her mask. There wasn't time. And anyway, she thought, they should see.
+He didn't say anything. She just came down the basement stairs one night and there was a sheet of sketchbook paper waiting on her floor tom, under the Coke can.
 
-The guitarist leaned into his mic and said, "Uh — Kyle's sick. This is Pearl. She's — this is Pearl," and five hundred people went quiet in confusion. Then someone near the front, a girl, recognized her from forty minutes earlier and screamed, and then everyone was screaming.
+It was an oyster.
 
-She didn't play it like Kyle. She played it like it should have been played: faster where he dragged, harder where he got tired, clean through the tempo change at the bridge of the third song. The guitarist looked back at her on the downbeat with an expression of total disbelief and something like a religious experience. By the fifth song the band was playing better than they'd ever played. By the eighth, they were grinning at each other like idiots. She did the whole forty-five minutes. She didn't slow down once. In the last song, the cover, a Misfits song (of course it was; it was New Jersey), she did a fill into the final chorus so savage that the crash cymbal flew off its stand and into the photo pit, and the crowd made a sound like the ocean coming over the boardwalk.
+A small, stubborn, scowling oyster with its shell clamped shut, wearing a tiny black face mask, two drumsticks sticking out of the edge of the shell at a fighting angle. The shell was rough and craggy and drawn with obvious care: every ridge, every barnacle. And through a crack in the shell, just barely, so small you had to tilt the paper to see it, there was a glint of white. Something round. Something precious that the oyster was not, under any circumstances, about to show you.
 
-Somewhere around the sixth song, she became aware of a figure at the side of the stage.
+Pearl stood at the bottom of the stairs and looked at it for a long time.
 
-Kyle Brennan, awake now, gray-faced, held up by the girl from the dressing room, was standing in the wings with one hand on the wall. He was watching her play his songs on his drums in front of his crowd.
+"I'm a mollusk," she said finally, out loud, to the empty room.
 
-She didn't look at him. She didn't need to. She played the last eight songs straight at him anyway.
+"You're a very cool mollusk," said Gerard, from the couch, where he'd been pretending to be asleep. "The coolest mollusk. Top-tier mollusk."
 
----
+She didn't turn around. She didn't trust her face.
 
-Afterward, in the hallway, while she was wiping her face with a towel somebody had handed her, Kyle came down the hall toward her. Slowly. Like a man walking into cold water.
-
-Frank stepped forward. Ray put a hand on his chest without looking and Frank stopped.
-
-Kyle stopped in front of her. Up close he looked younger than she'd thought. Twenty-three, maybe. His eyes were bloodshot and his hands were shaking and he looked like a person who had just woken up in a world with different rules than the one he'd gone to sleep in.
-
-"That was my set," he said. His voice was raw.
-
-"Yeah," said Pearl.
-
-"You played the whole thing."
-
-"Forty-five minutes." She folded the towel and put it over her shoulder. "Physiology."
-
-His face went red, then white.
-
-Pearl looked at him for a long moment. At the pupils still too big, at the shaking hands. She thought about her father on the kitchen floor. She thought about Gerard in the van with the bottle between his knees, saying *it helps*.
-
-"You should stop taking whatever you took tonight," she said. Not cruel. Not kind, exactly, either. Just a fact, set down between them like a drum case. "You're good. You drag the bridge on the third song because you're tired, and you're tired because of that. You'd be really good if you stopped."
-
-She walked past him. He didn't say anything. Behind her she heard Frank make a small, strangled sound of pure joy.
-
----
-
-Two weeks later, a Jersey zine that everybody read printed a short review of the Asbury Park show. It was mostly about the incident: *Cold Iron Union drummer no-shows; MCR drummer Pearl Weng steps in, sight-reads the whole set, and blows the roof off.* At the bottom, there was a quote. The zine had called Kyle Brennan for comment, and Kyle Brennan, to everyone's surprise, had given one.
-
-*"She's the best drummer in New Jersey. I said some dumb stuff. That's it. That's all I want to say."*
-
-Frank had the clipping laminated. Ray made him stop showing it to people. Mikey kept a copy in his wallet next to the heron.
-
-Pearl read it once and threw it away. Not because she didn't care. Because the line wasn't quite right, and it bothered her.
-
-*The best drummer in New Jersey.* Fine. She'd take New Jersey.
-
-But she noticed, with a small hard satisfaction she didn't show anyone, that he hadn't said *for a girl*.
-
----
-
-Her name was Clara.
-
-She was a photographer. She came to a show in Philadelphia in October with a borrowed press pass and an old Nikon, and she spent the whole set in the pit with her back to the stage barrier, getting kicked by crowd-surfers and never once flinching, and afterward she came backstage to show them the contact sheet. She'd driven back to her darkroom and developed it overnight and driven back down the next night to bring it to them. That's the kind of person she was.
-
-She had short bleached hair and paint under her fingernails and a laugh like someone dropping a tray. She'd gone to art school too. She'd read every comic Gerard had ever mentioned and had opinions about all of them. She looked at Pearl's photos — there were three of Pearl on the sheet, mid-fill, sticks blurred, mask up, eyes over the top of it like knives — and said, "God, you're the best thing to shoot in this band. You never stop *meaning* it. Everyone else has moments. You don't have moments. You're just *on*."
-
-Pearl liked her. That was the problem. Pearl liked her immediately and a lot.
-
-And Gerard liked her too. Pearl could see it. He laughed at everything she said. He stood next to her while she showed them the contact sheet, close, their shoulders touching. He drew her a cat on the back of her hand in ballpoint pen while she was talking, and Clara looked down and laughed her dropped-tray laugh and said, "Oh, he's a *cat* guy," and Gerard said, "I'm only a cat guy because Pearl said so," and Clara glanced at Pearl, curious and open and entirely without suspicion.
-
-Three weeks later Clara was coming to every show. Five weeks later she was sitting on the plaid couch in the basement during rehearsals with her Nikon in her lap. Seven weeks later, on the way back from a show in Baltimore, Pearl saw them through the windshield of Clara's car in the club parking lot, in the yellow light of the streetlamp, kissing.
-
-Pearl walked to the van and put her snare drum in its case, and her cymbals in their bag, and closed the latches one at a time, and was fine.
-
-She was *completely* fine.
-
-She was so fine that when she climbed into the van and sat down on her kick drum case, Mikey, who was already inside with his headphones on, took them off, and looked at her for a long time, and said nothing at all. Then he held out one side of his headphones. She took it. It was the Smiths. They sat side by side on the floor of the van and listened to the whole of *The Queen Is Dead* without speaking, and somewhere around "There Is a Light That Never Goes Out," Mikey's shoulder touched hers, and stayed.
-
-She didn't set it on the pile. There wasn't room on the pile anymore. She just let it be there.
-
----
-
-Her father was home when she got back that night.
-
-It was almost two. She'd had Ray drop her at the corner, the way she always did, and walked up the street in the cold, and seen the light on in the kitchen. Not her mother's light, the little lamp over the stove that her mother left on when she waited up. The overhead light. The big one.
-
-He was sitting at the kitchen table in his shirtsleeves, his tie loosened, a glass in front of him with an inch of something brown in it, the bottle beside it. Her mother was standing at the sink with her back to the room, washing a dish that was already clean.
-
-On the table, in front of her father, was a copy of the CD.
-
-She had kept it in the bottom drawer of her desk, under her old school notebooks. She had never shown it to them. She had never told them it existed. She saw that the booklet was out of the case and unfolded to the back page, to the credits, to the small white type on black.
-
-*Pearl Weng — drums, vocals.*
-
-He had found it. He'd gone through her desk. Of course he had. It was his house. In his house, nothing was hers.
-
-"This," her father said, in the language of the house. Quietly. Quietly was always worse. "This is what you do."
-
-She didn't answer. She stood in the kitchen doorway with her stick bag on her shoulder and looked at him. She was twenty-one years old and five-foot-four and she had just played a forty-five-minute set in Baltimore, and she was eleven, and she was seven, and she was all of them at once, the way you are in your parents' kitchen, always.
-
-"Noise," he said. He picked up the CD case. He turned it over in his hands, looked at the cover, the five of them pale and furious in a parking lot, and his lip curled. "Your mother gave up everything. I worked for twenty years. For *this*. So my daughter can make *noise* in a basement with —" he looked at the photo — "with *these*."
-
-At the sink, her mother kept washing the clean dish. She didn't turn around.
-
-Her father held the CD case in both hands and, slowly, deliberately, looking at Pearl the whole time, bent it until it snapped.
-
-The plastic broke with a sound like a small bone. Then he took the disc out of the wreckage and snapped that too, in half, and dropped the two pieces on the table, where they spun for a second and lay still, rainbow-colored under the overhead light.
-
-Then he stood up.
-
-She knew the way he stood up. She had known it all her life. She knew the scrape of the chair, the hand coming up, the angle of the shoulder. She knew it the way she knew a count-in: her whole body knew what came next before it came.
-
-His hand came up.
-
-And Pearl, who had spent the summer catching a singer on the downbeat every time he fell, who had lifted a promoter's hand off her shoulder like lint, who had just played a man's whole set on his own drums in front of five hundred people, did something she had never done in twenty-one years.
-
-She caught his wrist.
-
-She didn't grab it. She *caught* it, the way you catch a crash cymbal to kill the ring. Thumb and two fingers. Exactly as she'd lifted Rick's hand in Kearny. And she held it there, in the air between them, and his arm was stronger than hers, she knew it was, he knew it was, and it didn't matter, because neither of them had ever imagined she'd do it, and the not-imagining was holding his arm in place far more than her fingers were.
-
-The kitchen was completely silent. Her mother had stopped washing. The faucet ran.
-
-"No," said Pearl. In English.
-
-She looked into her father's face and saw something there she'd never seen before. Not anger. She'd seen every kind of anger. This was underneath anger. It was the look of a man who has just discovered that the thing he had been hitting for twenty years could have stopped him at any time.
-
-She let go of his wrist. His arm stayed in the air a moment longer, abandoned, like Rick's. Then it came down slowly to his side.
-
-Pearl turned around and went upstairs.
-
-She didn't hurry. In her room she took the duffel bag from under the bed and put things in it in a calm, sensible order: clothes for a week, her good sticks, her drum key, the practice pad, the dictionary from high school. The *Merry Christmas, Mr. Lawrence* sheet music, the left hand finished and the right hand penciled in. Her passport, which she took from the locked drawer in her parents' room with the key she'd known the hiding place of since she was ten. Two hundred and eighty dollars in gig money from inside a hollowed-out copy of *Pride and Prejudice*. From the inside pocket of her stick bag, she checked, the oyster. Still there.
-
-She looked around the room. There was nothing else in it that was hers. There never had been.
-
-When she came downstairs, her father was sitting at the table again, staring at the broken disc. He didn't look up.
-
-Her mother was standing in the kitchen doorway, blocking it. Drying her hands on a towel. She looked at the duffel bag and then at Pearl's face, and for a moment, just a moment, something passed over her mother's face that Pearl couldn't read. It might have been fear. It might have been envy. It might have been a woman at a window in Shanghai, watching someone walk down the lane toward a life she'd given up.
-
-Her mother opened her mouth.
-
-Pearl waited.
-
-Her mother closed her mouth again, and stepped aside.
-
-Silence could be louder than any noise. Pearl had learned that at six. She learned it again now, walking past her mother and out the side door into the cold October dark, the silence behind her so loud it followed her all the way down the street.
-
----
-
-It was almost four in the morning when she knocked on the basement door in Belleville.
-
-She'd taken a cab, which she couldn't afford, as far as Bloomfield Avenue, and walked the rest. Her hands were numb on the strap of the duffel. She thought about who would answer. She thought about Mikey, who wouldn't ask. Ray, who'd ask gently. Frank, who'd ask loudly and then want to go hit someone. She thought she would be all right with any of them. She knocked.
-
-Gerard opened the door.
-
-He was in a T-shirt and sweatpants with his hair flat on one side from sleeping, and he blinked at her in the porch light, at her face and at the duffel bag and at her numb hands. She watched him understand, the way she'd watched him understand by the dumpster in Kearny: all at once, completely.
-
-She'd prepared something to say. Something short and clear and closed. *I need somewhere for a few nights. I'll pay for groceries. I don't want to talk about it.*
-
-She didn't get to say it.
-
-"Hey," said Gerard, and stepped back to let her in. That was all. He didn't ask anything.
-
-He took the duffel bag off her shoulder. He made her sit on the plaid couch. He went upstairs and came back down with a blanket that smelled like someone else's laundry detergent and a mug of tea with too much sugar in it, and put both of them in her hands, and folded her numb fingers around the mug the way she'd folded Alicia's fingers around the sticks. Then he got the cushions off the old armchair and laid them on the floor next to the couch and lay down on them, on his back, with his hands folded on his stomach, looking up at the bare bulb, which he turned off.
-
-In the dark, she held the tea and didn't drink it.
-
-"You don't have to tell me," he said, after a long time. To the ceiling.
+"It's because of your name," he said, after a moment. Slower. "And the — you know. The shell."
 
 "I know."
 
-"I mean ever. You don't ever have to tell me. If you don't want to."
+"Is it okay?"
 
-Pearl looked down at him in the dark. She could just see him, a pale shape on the cushions, eyes open.
+Pearl thought about the oyster with its shell clamped shut. About the glint in the crack that you had to tilt the page to see. About how long he must have looked at her to know to put it there.
 
-"I know," she said again. And then, because it was four in the morning and she was so tired and so cold and she'd just walked out of the only home she'd ever had and nothing in her life would ever be the same, she said one more thing. The truest thing. "Thank you."
+"It's okay," she said.
 
-He didn't answer. But after a while, he reached up from the floor, without looking, and rested his hand on the edge of the couch cushion, near her. Not touching her. Just there. The way the crash cymbal was always there on the downbeat. *Here. We're here.*
+She folded it once, carefully, and put it in the inside pocket of her stick bag. Later, when she had a road case of her own, she'd tape it inside the lid of her kick drum case, where only the person opening it would ever see it. Nobody in the band ever mentioned that she and Gerard kept their drawings in exactly the same place. They all noticed.
 
-Pearl looked at his hand in the dark for a long time.
+---
 
-Then, very slowly, she put the tea down on the floor, and lay down on the couch under the blanket that smelled like someone else's house, and let her own hand hang down over the edge of the cushion until her fingertips just touched his knuckles.
+In March, Eyeball Records offered them a contract.
 
-He didn't move. She didn't move.
+Eyeball was small, a Jersey indie, the label that had put out Thursday's first records, and everyone in the scene knew someone who knew someone there. It wasn't a major. It wasn't money. It was a chance to make a real record and get it into real stores, and Ray was so happy he had to go sit in the van for a minute.
 
-They fell asleep like that.
+The contract came in a manila envelope. It was fourteen pages long. Gerard looked at it the way he'd looked at the metronome. Frank tried to read it and gave up on page two, where the word *heretofore* appeared three times in one sentence. Mikey said, "Pearl?"
 
-Upstairs, Mikey Way, who had heard the knock and come halfway down the basement stairs and stopped, stood very still on the fifth step in the dark, and watched, and then went silently back up to bed and did not say a word about it to anyone for three more years.
+Pearl took it home. She read it that night by flashlight in her bedroom, with the door locked and a dictionary from her high-school English class open beside her, and a legal pad, and the patience she'd learned translating forms at the immigration office for her parents when she was ten and eleven and twelve, because her English had come faster than theirs and someone had to.
+
+It was a fair contract. Mostly. Small labels didn't have the lawyers to be really predatory. But on page eleven there was a clause about what would happen to the recordings if the band ever left the label, and the way it was written, the answer was *nothing good*.
+
+She circled it. She wrote a question in the margin, in her small, square handwriting. In the morning she called the number on the letterhead from a pay phone on her way to the record store where she worked weekday mornings, and asked to speak to whoever had written page eleven.
+
+The clause was changed by the end of the week. It wasn't a war. It was one phone call, very polite. But when the new contract came back and Ray saw the change, he looked at her across the basement for a long time.
+
+"You're gonna do this for us, aren't you," he said. "From now on."
+
+It wasn't really a question. Pearl thought about saying no. She thought about what it meant to be the one who answered the phone, the one who read page eleven, the one who knew. It was a kind of attachment. Maybe the deepest kind.
+
+"Somebody has to," she said.
+
+---
+
+They recorded in May, in a small studio upstate, a couple of hours north of the city, in a building that looked like a dentist's office from the outside and like the inside of a guitar case on the inside: carpet on the walls, carpet on the ceiling, carpet over the windows, and a smell of coffee and old cigarette smoke and warm electronics. They had about a week. They had very little money. Geoff, from Thursday, was producing, and he'd seen them play twice and believed in them enough to give up his time, and he had the slightly haunted look of a man who knows exactly how much can go wrong in a week.
+
+Drums went first. Drums always go first. Everything else gets built on top of them, so they have to be right.
+
+Pearl set up her kit in the live room under the carpeted ceiling and spent an hour tuning while the engineer moved microphones around her: under the snare, over the cymbals, inside the kick drum, one in the far corner of the room to catch the whole kit breathing. She didn't talk. The others sat in the control room on the other side of the glass and watched her, and she could feel them watching, and for once it didn't bother her.
+
+She pulled up her mask. She drew on it. Today: a small sun, with a line through it. Then she put on the headphones and nodded at the glass.
+
+She did "Vampires" in one take. Then "Drowning Lessons" in one take. Then "Our Lady of Sorrows" in one take, so fast and so savage that the engineer turned around in his chair and said, to no one, "Is she — is that a *click*? Is she playing to a click?"
+
+"She's playing to a click," said Frank, with enormous pride, as if he'd invented it. "She made *us* play to a click. For *months*."
+
+"Nobody does it in one take," the engineer said. "*Nobody.*"
+
+On the other side of the glass, Pearl pulled off her headphones and leaned toward the talkback mic. "Can I do 'Sorrows' again?"
+
+The engineer looked at Geoff. Geoff looked at the band.
+
+"It was perfect," said Geoff carefully into the talkback.
+
+"The second fill into the bridge is late," said Pearl. "Not much. A thirty-second note. It'll bother me for the rest of my life."
+
+Geoff played it back. He listened with his eyes closed. On the third listen, he opened them and looked at the glass with an expression that Pearl would come to recognize over the next decade on the faces of producers and engineers and session players all over the world: the specific look of a professional realizing that the drummer could hear things *he* couldn't.
+
+"Yeah," he said slowly. "Okay. Go again."
+
+She went again. It was a thirty-second note better. Nobody else could hear the difference. She could.
+
+She finished all eleven songs in two days. Everyone else took five.
+
+---
+
+*There was an upright piano in the corner of the control room. Black, scratched, the keys yellowed like old teeth, covered in coffee cups and a stack of manuals and somebody's sweater. On the third day, waiting for Ray to finish a guitar overdub, Pearl lifted the sweater off the keys without thinking and touched middle C.*
+
+*Shanghai, 1987. A Pearl River upright that took up half the main room of the apartment, the most expensive thing they owned, more expensive than the television. Her mother sitting on the bench behind her. Not touching her. Never touching her. Just counting, low and flat, under her breath, and every time Pearl's small hands missed a note, a little silence in the counting, the length of a held breath. After an hour, her mother would get up without a word and go to the window and stand there with her back to the room, looking out at the lane, at nothing, at the life that had happened to somebody else.*
+
+*Pearl was six. She learned that a silence could be louder than any noise.*
+
+---
+
+She took her hand off the key. She put the sweater back.
+
+When she turned around, Mikey was in the doorway with two Cokes, looking at her. He didn't say anything. He just handed her one and stood next to her while they watched Ray through the glass, and after a while the thing in her chest settled back down to where she kept it.
+
+---
+
+Vocals were harder.
+
+Gerard sang in the live room with the lights off, because he couldn't do it if he could see anyone. He sang until his voice gave out, rested it with tea and honey and cigarettes, which Geoff begged him to stop smoking and he didn't, then sang again. He was brilliant and he was a wreck. On the fourth night Pearl went out to the van to get a fresh pair of sticks for a percussion overdub and found him sitting in the passenger seat in the dark with a bottle between his knees, and he looked up at her with his enormous cat-eyes and said, "It helps," and she said, "Okay," and took her sticks and went back inside. She didn't know what else to say. She would think about that night many times, later, and wish she had known.
+
+On the fifth night, it was "Early Sunsets Over Monroeville."
+
+It was the slow one. The sad one. Their zombie love song, which was what Gerard called it, and Pearl thought it was the most beautiful thing he'd ever written: two people at the end of the world, one of them already gone, and the other one staying anyway. He'd been dreading it all week. It needed something he didn't know how to give it, and he kept trying to give it more, more voice, more pain, and every take sounded like a man shouting into a well.
+
+By midnight he'd done it eleven times. Geoff was rubbing his eyes. Ray had fallen asleep sitting up. Frank was lying on the carpet with his feet on the couch.
+
+Pearl was sitting at the back of the control room on the arm of the couch with her knees drawn up, and she wasn't aware she was doing anything until she realized Geoff had turned around in his chair and was looking at her.
+
+She'd been humming.
+
+Under her breath, while Gerard's twelfth take played back over the monitors, she'd been humming a line. Not his melody. A line beneath it, a third lower, moving where his voice stayed still and staying still where his voice moved, the two of them braided together, so that when his voice cracked on the last chorus, hers was underneath it, holding it up. She'd been doing it for days, she realized. Every time they played that song back. She hadn't even noticed.
+
+"What is that," said Geoff.
+
+"Nothing."
+
+"No. What is that? Do it again."
+
+"I'm the drummer," said Pearl.
+
+The control room had gone very quiet. Ray was awake. Frank had sat up on the carpet. Mikey, who had been reading a comic in the corner, had lowered it.
+
+Through the glass, in the dark of the live room, Gerard had pushed one side of his headphones off and was looking at the control room, at her, his face pale and blurred in the light coming through the glass. He couldn't have heard her. The talkback was off. But he'd seen everyone turn to look at her, and he leaned toward his mic, and his voice came through the monitors, small and wrecked and very clear.
+
+"Pearl," he said. "Come in here."
+
+---
+
+It was dark in the live room. It smelled like him: smoke and tea and the particular warm smell of a person who has been singing for six hours. The engineer had set up a second mic facing Gerard's, a few feet apart, so they'd be looking at each other.
+
+She put on the headphones. She did not pull up her mask. There was no mask for this. She'd never sung for anyone. Not in a band, not in a choir, not in the shower if she thought someone could hear. Singing was not on the list of things she let people see.
+
+"I don't do this," she said, quietly, so the mics wouldn't pick it up.
+
+"I know," said Gerard. "Me neither, really. I just do it anyway." In the dark his eyes were enormous. "Just do the thing you were doing. Underneath me. Like with the crash. If I fall, you're there."
+
+The music started in her headphones. Ray's guitar, clean and sad. Her own drums, from three days ago, steady as a heartbeat. Gerard closed his eyes and began to sing.
+
+She waited. Then, in the second verse, she came in underneath him.
+
+---
+
+Mikey Way had been watching his brother for twenty-one years. He knew every version of him. Gerard drawing. Gerard throwing up. Gerard at three in the morning in their grandmother's basement crying about something he couldn't name. Gerard on stage being someone else, someone enormous, someone the crowd believed in more than Gerard ever had. Mikey had spent his whole life watching his brother be lonely in rooms full of people. He thought he knew all the ways it looked.
+
+Through the glass, in the dark, he watched something he'd never seen.
+
+They were facing each other, a few feet apart, two mics between them, not touching. Gerard's eyes were closed. Pearl's weren't. Pearl was watching Gerard the way she watched him from the drum riser, steady, unblinking, ready to catch him. And her voice — Mikey hadn't known she *had* a voice like that. Low and dark and clean, with something under it like the bottom of a river. It went under Gerard's like a hand under a falling glass.
+
+And Gerard, who had been shouting into a well for six hours, stopped shouting.
+
+He didn't have to anymore. Someone was holding the bottom of the song. So his voice went up, up, light and broken and floating, into a place Mikey had never heard it go. And on the last chorus, where for eleven takes his voice had cracked into pieces, it cracked again. But this time there was something beneath it, and the crack didn't break anything. It just let the light in.
+
+At the end Gerard opened his eyes. He looked at her across the two mics, and she looked back, and neither of them moved. In the headphones, the last guitar note rang out and faded and was gone.
+
+In the control room, nobody breathed.
+
+Geoff reached over very slowly and pressed stop, as if any sudden movement might break something.
+
+"That's the take," he said, to nobody. "That's the — yeah. That's the record."
+
+Frank was holding Ray's arm. Ray had his other hand over his mouth.
+
+Mikey didn't look at the producer or the guitarists or the board. He looked through the glass at his brother. Gerard was still standing in the dark in front of the mic, still looking at Pearl, and his face was doing something Mikey had last seen it do when he was seven years old and Gerard was ten and their grandmother had taken them to see a real painting in a real museum for the first time.
+
+*Oh*, Mikey thought. *Oh, no.*
+
+And then, because he loved his brother more than anyone in the world: *Oh, good.*
+
+He didn't say anything. Not that night, and not for a long time. He just picked his comic back up, and after a moment he realized he was holding it upside down, and turned it over, and pretended he'd been reading it all along.
+
+---
+
+It was almost three in the morning when they finished. The others crashed on the couch, the carpet, the floor of the control room under the console. Pearl went outside to breathe.
+
+It was May, and upstate, and cold. The parking lot was empty except for the van and the engineer's Honda, and above them were more stars than she had ever seen from New Jersey. She sat on the curb with her arms around her knees and her sticks in her back pocket and looked at them.
+
+After a while the door opened behind her and closed, and Gerard sat down on the curb a couple of feet away. He'd brought two cups of the terrible studio coffee. He handed her one. They didn't say anything for a long time.
+
+"You never told me you could sing," he said eventually.
+
+"You never asked."
+
+"I didn't know I had to ask." He turned the paper cup around in his hands. "Pearl. What else can you do that you're not telling us?"
+
+She thought about the piano. About a Pearl River upright in Shanghai and a woman at a window. About a silence that could be louder than any noise.
+
+"Lots of things," she said.
+
+He nodded slowly, like that was the answer he'd expected, and like he'd wait for the rest however long it took.
+
+"Okay," he said.
+
+They sat on the curb and drank the terrible coffee. He didn't touch her. She didn't touch him. But at some point she noticed that the space between them on the curb, which had been two feet, was now about six inches, and she didn't know which of them had moved, and she didn't move back.
+
+When the sky started going gray over the trees, he said, without looking at her, "Hey. Under the cloud. On the cat. You drew a sun."
+
+"Yeah."
+
+"Why?"
+
+Pearl looked at the sky going gray. She thought about lying. She was tired of lying to him; she realized it with some surprise. It was a new feeling, and she didn't know what to do with it.
+
+"Because there is one," she said. "You just don't see it. You're under the cloud. You can't see what's under it. But it's there. Anyone looking at you from outside can see it."
+
+Gerard was quiet for a long time.
+
+Then he put his coffee down on the curb, and leaned over, and rested his head on her shoulder. Just for a moment. Just the weight of it, warm through her hoodie, his hair against her jaw.
+
+She went completely still. Nobody touched her. Nobody had touched her like that, gently, without wanting something, in longer than she could remember. Every muscle in her body was waiting for it to turn into something else.
+
+It didn't. It stayed exactly what it was.
+
+After a minute he sat back up, picked up his coffee, and looked at the sunrise as if nothing had happened.
+
+"Thanks," he said.
+
+"For what?"
+
+"The sun," said Gerard.
 
 ---
 
 *End of Chapter Four.*
-
-*End of Part One.*

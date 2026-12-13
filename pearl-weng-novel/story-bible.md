@@ -172,6 +172,8 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 ---
 
 ## 10. Running continuity (Part One, as written)
+**Part One chapters:** 1 Count In · 2 Forty Dollars · 3 Blackout · 4 Mascots · 5 Liner Notes
+- **Story night (Ch 3)**: a February 2002 blackout. Frank's dad plays the hospital tray table, Ray learns a Maiden solo twice, Mikey was Gerard's talking-hamster sidekick, Gerard throws up in his Peter Pan costume and then flies (Grandma Elena). **Pearl's grandmother (外婆)** in a Shanghai longtang let her drum on upside-down pots with lacquer chopsticks: "Let her be loud while she can." She said Pearl would "make thunder." She died when Pearl was 12. **No parents in Pearl's story; Gerard notices and doesn't ask.** "Thunder" becomes a private word between Gerard and Pearl.
 - **Saint Agnes Fever** (fictional): Danny Russo, bass. Recommended Pearl.
 - **Rick** (fictional): the Kearny VFW promoter. Pearl lifts his hand off her shoulder: "Let's start the way we mean to go on."
 - **The Coke on her floor tom** from Mikey, "for the next nine years."
