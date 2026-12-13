@@ -35,7 +35,7 @@ This is real-person fiction. A few choices will keep it strong and fair to the r
 ## 2. Pearl Weng
 
 **Born** 1981 (20 when the band forms; Gerard is 24, Ray 24, Mikey 21, Frank 20).
-**Background**: Fully Chinese. Born in **Fuzhou** (翁 is a common Fujian surname). The family emigrated to New Jersey when she was small, and she grew up in a quiet, well-off North Jersey suburb. Only child. Dad is the breadwinner, successful and violent. In Fuzhou, Mom ran a department of about 40 people and gave that career up to marry and have Pearl. **Language**: at home her parents speak Mandarin to her. Pearl answers in English, and both sides hear the choice.
+**Background**: Fully Chinese. Born and raised in **Shanghai** until age nine (a longtang lane, a crowded apartment, her father's violence already there). The family emigrated to New Jersey around 1990, and she grew up in a quiet, well-off North Jersey suburb. Only child. Dad is the breadwinner, successful and violent. In Shanghai, Mom ran a department of about 40 people and gave that career up to marry and have Pearl. **Language**: at home her parents speak **Shanghainese** to her, the language of the house and everything important ever said to her. Pearl answers in English, and both sides hear the choice.
 
 **The wound, in one sentence:** Her father beat her "to make her tough, like a son," and her mother looked at her as the reason her own life ended. Pearl absorbed both: *you should have been a boy* and *you should not have been at all.*
 
@@ -161,7 +161,7 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 ---
 
 ## 8. Decisions made
-1. **Heritage**: fully Chinese, born in Fuzhou, raised in New Jersey.
+1. **Heritage**: fully Chinese, childhood in Shanghai until nine, then New Jersey.
 2. **Relationship**: Gerard and Pearl end up together **openly**.
 3. **Pearl's arc**: from "MCR's drummer" and "Gerard's girlfriend" to *Pearl Weng*: "Ask me about drums."
 4. **Title**: *The Drum That Never Tells*.

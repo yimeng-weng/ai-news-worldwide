@@ -80,7 +80,7 @@ The warm one stood up first, because of course he did.
 
 Frank laughed, one bark, surprised out of him. The knee stopped bouncing.
 
-She could feel the room deciding. She knew exactly what she looked like to them: five-foot-four, the black wolf-cut falling over her collar, a gray cardigan over a Misfits shirt worn so thin you could read the newspaper through it, a black cotton mask hanging from one ear like she'd stepped off a crowded bus in Fuzhou in flu season. A nice Asian girl. Somebody's cousin. Piano lessons, honor roll, a mother waiting up.
+She could feel the room deciding. She knew exactly what she looked like to them: five-foot-four, the black wolf-cut falling over her collar, a gray cardigan over a Misfits shirt worn so thin you could read the newspaper through it, a black cotton mask hanging from one ear like she'd stepped off a crowded No. 71 bus on Yan'an Road in flu season. A nice Asian girl. Somebody's cousin. Piano lessons, honor roll, a mother waiting up.
 
 She didn't help them. She'd learned a long time ago that explaining yourself in advance was a way of asking permission.
 
@@ -228,23 +228,23 @@ The kitchen light was on.
 
 Her mother was sitting at the table in her robe with a cup of tea that had stopped steaming an hour ago. She didn't look up when Pearl came in through the side door. She had been beautiful once, and she still was, in the way of a building that used to be a bank. The bones of something impressive, now used for something else.
 
-In Fuzhou, before Pearl, before America, her mother had run a department of forty people. Pearl knew this the way she knew the date of the Opium War: as history, as something that had happened to somebody else, and as the reason for everything that came after.
+In Shanghai, before Pearl, before America, her mother had run a department of forty people. Pearl had been nine when they left. She remembered the longtang lane behind their building, the neighbor's radio, the smell of fried dough sticks at six in the morning, and the sound of her father's key in the lock. Her mother's career she remembered only the way she knew the date of the Opium War: as history, as something that had happened to somebody else, and as the reason for everything that came after.
 
-"去哪儿了？"
+"侬到啥地方去了？"
 
-*Where were you.* Mandarin. Her mother spoke English to the dry cleaner and to her father's colleagues. To Pearl she spoke only Mandarin, the language of the house, the language in which every important thing had ever been said to her.
+*Where were you.* Shanghainese. Her mother spoke English to the dry cleaner and Mandarin to her father's business friends. To Pearl she spoke only Shanghainese, the language of the house, the lane, the old apartment, the language in which every important thing had ever been said to her.
 
 "Practice," Pearl said, in English, and they both heard the choice.
 
 Her mother finally looked up. Her eyes went to the stick bag on Pearl's shoulder, then to the mask, then back to Pearl's face, and her mouth did the thing it did. Pearl had spent twenty years learning to read that look the way she'd learned to read sheet music, and it always said the same thing. *I gave up everything. For this. For you.*
 
-"你爸周四回来。"
+"侬爸爸礼拜四回来。"
 
 *Your father's home Thursday.* It was not a reply, and it was not meant to be.
 
 "I know."
 
-"练钢琴可练不到半夜一点。"
+"弹钢琴么，弹不到半夜一点钟的。"
 
 *Piano practice doesn't go until one in the morning.*
 
