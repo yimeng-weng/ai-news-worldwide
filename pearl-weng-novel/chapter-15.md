@@ -664,63 +664,57 @@ Gerard was still standing against the wall under the window, on his crutches, in
 
 "Gerard," said Pearl.
 
-"No."
+That was all she said. She didn't have anything else. She'd used it all on Frank.
 
-"Gerard."
+He looked at her for a long moment. She watched him look. At her face, bare, gray, with nothing painted over her eye. At the arm on its pillow. At her right hand on the blanket, holding out a pen, with the IV taped to the back of it, and the pen shaking very slightly, because she had been holding it out for a long time.
 
-"No." His voice was very quiet and very steady. "I'm not signing it. You can't make me. That's the whole point of the clause, isn't it? That's what you fought for. *Unanimous.* One no, and it doesn't happen. You wrote it so nobody could ever replace you without your say-so." He swallowed. "Well, it takes mine too. And I say no."
+She saw him decide. She saw him decide not to make her ask twice.
 
-"You can't do that to sixty people."
+He came across the room on his crutches, slowly, the boot thudding on the linoleum. He didn't take the pen from her hand. He lowered himself, awkwardly, into the chair beside the bed, with his bad foot out in front of him, so that he was below her, looking up, the way he'd knelt below her on the floor of a dressing room in Newark. Then he put his hand around hers, around the pen, very carefully, so he wouldn't touch the IV, and held it for a second.
 
-"Watch me."
+Then he took the pen.
 
-"Gerard." She held his eyes. She made her voice the contract voice, the coldest one she had, the one that had made a man on the thirty-second floor of a glass tower in Midtown stop talking. "If you don't sign that, the tour gets canceled. The record dies. Everything we did in that house dies. The note dies. *Piano first.* Everything you drew on that wall. The Patient." She didn't blink. "And it'll be because of me. Because I was sitting next to a hose that broke. Is that what you want? Do you want me to carry that? On top of this?" She lifted her left arm, an inch off the pillow, in its white wrapping, and it hurt so much the room went gray at the edges, and she didn't let it show. "*Do you?*"
+"Can I say one thing?" he said. Quietly. Just to her. "Before I sign. I'm not going to argue with you. You've got enough to fight. I just want to say one thing, and then I'll sign it, and then I'll shut up."
 
-He flinched.
+She nodded.
 
-She saw it go into him. She saw it land exactly where she'd aimed it. She'd always known exactly where to aim.
+He looked down at the page. At the name typed in the middle of it.
 
-She hated herself for it. She did it anyway.
+"This says somebody plays the songs," he said. "While you're getting better. That's all it says. I read it." He looked back up at her. "It doesn't say anybody sits where you sit. Nobody sits where you sit. He sits somewhere else. Hector'll put him somewhere else. Your spot's just — empty. For a while. That's all." His voice went rough on the last word, and he stopped, and swallowed, and waited until it was steady again. "Okay? That's my one thing."
 
-He came across the room on his crutches, slowly, the boot thudding on the linoleum. He stood at the side of the bed. He looked down at the page, at the four signatures on it, Pearl's shaky one and Ray's and Mikey's and Frank's running off the line. He looked at the empty line at the bottom.
+Pearl couldn't speak.
 
-He looked at her.
+She looked at him. At his white hair, and his wrecked face, and his eyes, very dark and very steady, which were not asking her for anything. Not for an answer. Not for a reason. Not for the thing she'd told him, in a makeup trailer, with her face smiling in the mirror, that she would tell him at Christmas.
 
-"You said you'd tell me something," he said. "After the shoot. At Christmas. Somewhere ours."
+He hadn't asked. She'd known he wouldn't. He would never ask her for anything while she was lying in a bed like this. That was who he was.
 
-Pearl went very still.
+And because he didn't ask, she thought about it anyway.
 
-"You never told me," said Gerard.
+The number was fifty-four to fifty-three. It was in a folder in her duffel bag in a hotel room in Burbank that the label was still paying for, with a rubber band around it. She had won. She had walked into it as the drummer, exactly the way she'd wanted to, and she'd been eleven days away.
 
-"I know."
+She didn't know what she'd won anymore. She didn't know what she was, if she wasn't the one behind him, keeping time. She couldn't give him that question now. Not like this. Not from here.
 
-"Are you going to?"
+So she kept it. The way she'd always kept everything.
 
-She looked at him. At his face, white and hollow and wrecked, a foot away. At his eyes, waiting, the way they'd waited in a kitchen in the hills with the fridge door open. *Then I'll wait for the number.*
-
-The number was fifty-four to fifty-three. It was in a folder in her duffel bag in a hotel room in Burbank that the label was still paying for, with a rubber band around it.
-
-She had won.
-
-She didn't know what she'd won anymore.
-
-"Not now," said Pearl.
-
-Something went out of his face.
-
-Not all at once. The way water goes out of a sink. She watched it go, and she didn't look away, because she owed him that, at least.
-
-He picked up the pen.
+"Okay," she whispered.
 
 He signed it. *Gerard Way.* At the bottom, on the last line, in his scratchy handwriting, the same handwriting as a yellow square of paper in the middle of a wall: *piano first. then drums.*
 
-He put the pen down on the tray table, very carefully, beside her hand.
+He put the pen down on the tray table, very carefully. He closed the folder himself, so she wouldn't have to look at it, and handed it back to Eli without looking at Eli either. Then he put his hand back over hers on the blanket, the right one, around the IV, and left it there.
 
-"There," he said. "Unanimous."
+He didn't say anything else. He'd said he wouldn't.
 
-Then he turned around on his crutches and went out the door, and it swung shut behind him.
+After a while, Eli and Brian left. Brian put his hand on her foot, through the blanket, for a second, on the way out. Mikey took Frank out, and Ray came back in from the corridor with his face washed and stood at the end of the bed for a minute, and then went too.
 
-Eli closed the folder. Brian put his hand on her foot, through the blanket, for a second, and then they left too. Mikey took Frank out. The room was empty.
+Gerard stayed. He sat in the chair with his bad foot out and his hand over hers, and didn't talk, and didn't ask, and didn't move.
+
+"I'm tired," Pearl said finally.
+
+She saw him hear the word. She saw him put it somewhere, carefully, next to *fine*, next to *good*, next to all the other words that weren't *okay*. She saw him decide not to say anything about it. Not today.
+
+"Okay," he said softly. He squeezed her hand once. Then he got his crutches, and got himself up, badly, and stood there a second longer, looking down at her. Then he went out, and the door swung shut behind him.
+
+The room was empty.
 
 Pearl lay in the bed with her arm on its pillow and looked at the ceiling. At the stain shaped like a cat.
 
@@ -774,11 +768,15 @@ He looked at her.
 
 He stood in the doorway. He looked at her for a long time.
 
-"Every time," he said quietly. "You said. Every time I need you." He swallowed. "Does it go the other way? Ever?"
+"Okay," he said.
 
-She didn't answer.
+He didn't argue. He didn't ask her if it was a real one. He'd stopped asking that, in the hospital, somewhere around the second surgery. He'd seen what it cost her to answer.
 
-He waited. She didn't answer. After a while he nodded, slowly, as if she had, and went down the stairs.
+He stood in the doorway a moment longer.
+
+"Every time goes both ways," he said quietly. "That's all. You don't have to say anything. You don't have to call. I just wanted you to know it does." He looked at her. "Any hour. Every time."
+
+He didn't wait for her to answer. He didn't make her. He just nodded, once, small, the way she nodded at him from the riser — *here* — and went down the stairs.
 
 ---
 
