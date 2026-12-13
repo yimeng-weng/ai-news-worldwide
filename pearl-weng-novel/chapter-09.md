@@ -638,19 +638,87 @@ At the river, nobody had asked. He couldn't breathe and she hadn't counted and t
 
 "Yes," said Pearl.
 
-He leaned in slowly. Slowly enough that she could have turned away at any point. Slowly enough that she could feel herself choosing, every inch of it, the way you choose every stroke in a fill.
+He didn't kiss her.
 
-She didn't turn away.
+Not right away. He sat there on the far end of the bench, and she watched him not do it. She watched him hold still the way she held still behind the kit in the second before a count-in, every muscle ready and nothing moving. As if, now that he had permission, he was afraid of spending it too fast.
+
+Then he reached out and touched her hand.
+
+Just that. Her right hand was still resting on the keys where the last chord had left it, and he laid two fingers across the back of it, on her knuckles, very lightly. The way you'd touch a drumhead to feel if it was still ringing.
+
+It was. She was.
+
+His fingers moved. Slowly, over the ridges of her knuckles, down to her wrist, to the place where the bone stood up under the skin, and stopped there. She knew he could feel her pulse, because she could feel it too, going much too fast. A hundred and forty. A hundred and fifty. A tempo she had played a thousand times and never once been.
+
+She turned her hand over on the keys. A low, muffled note sounded and died. He slid his palm into hers, and she closed her fingers around it, and for a long moment that was all: two hands on the yellow keys of an out-of-tune piano, holding on.
+
+At the river, he had grabbed. This wasn't grabbing.
+
+He lifted his other hand to her face.
+
+He did it so slowly that she had time to watch it come. His fingertips touched her jaw first, just below her ear, barely there. Then the side of her face. His thumb found her cheekbone and moved along it once, from the corner of her eye toward her mouth, and stopped just short, as if there were a line drawn there that he still wasn't sure he was allowed to cross. His fingers were warm. His fingers were steady. She had spent seven months learning his hands by the way they shook, and she didn't know these ones at all.
+
+She heard herself breathe in. It sounded very loud in the empty room.
+
+Her own hand moved before she'd decided anything. It went to the front of his hoodie, Mikey's hoodie, and took a handful of it, the soft worn cotton over his chest, and held on. Not pulling. Just holding. Under her knuckles she could feel his heart going as fast as hers.
+
+"Pearl," he said, so quietly it was mostly breath.
+
+He leaned in.
+
+The first touch was almost nothing. His mouth against hers, closed, light, and held there, the way you rest your hand on something to find out if it's real. He didn't move. Neither did she. She could feel the small warm shape of his lips and the scratch of a day's stubble against her chin and his breath, stopped, waiting. Three seconds. Four. She thought, from very far away, that she had never in her life been this still.
+
+Then he pulled back. An inch. No more.
+
+They looked at each other from that close. His eyes were very dark and very open, and in them she could see exactly what she knew was in hers. *We can stop here. This can be the whole thing. We can get up and walk back across the courtyard and eat burnt chicken and never say a word, and it will have been enough.*
+
+Two years of stopping here. The card table at three in the morning, his sketchbook between them. The curb at dawn, his head on her shoulder. Cushions on a basement floor, fingertips touching in the dark, and neither of them moving one inch more. Every one of those times, one of them had stopped. Usually both.
+
+She didn't stop.
+
+She was the one who closed the inch. She pulled him in by the handful of hoodie and kissed him properly, and this time it wasn't a question.
+
+He made a sound against her mouth, low and startled, as if something had been knocked loose in him. His hand slid back from her cheek into her hair, under the ragged ends of the wolf-cut at the nape of her neck, and held her there. She felt his lips part. She felt the warm breath of it, and then, softly, so carefully it was almost a question again, the tip of his tongue against her lower lip.
+
+She opened her mouth to him.
+
+It was slow. That was what she would remember afterward, when she let herself remember it: how slow it was. As if both of them knew exactly how long they'd waited, and refused, now, to hurry any part of it. His tongue moved against hers, unhurried, searching, and she answered it, and the whole world narrowed down to that. The heat and the softness. The strange, astonishing closeness of tasting someone. He tasted of night air and the peppermint gum Frank had been feeding him all week, and underneath that, faintly, just of him. Nothing else. No whiskey. No rain. Him.
+
+She let go of the hoodie and put her hand flat on his chest, then up, to the side of his neck, where his pulse was hammering under her fingers. He shivered. Not the shaking she knew. Something else. She felt it go all the way through him.
+
+The kiss deepened. She didn't know which of them did it. He tipped her head back with the hand in her hair, and she leaned into him, half turned on the narrow bench, and her elbow came down on the keys.
+
+The piano let out a crash of notes, loud and sour and out of tune, three of them dead and the rest jangling up into the rafters of the empty rec room like a dropped tray of cymbals.
+
+They broke apart.
+
+For a second they just stared at each other, breathing hard, an inch apart, in the ringing silence. Then Gerard started to laugh. Silently, helplessly, his forehead dropping against hers. She felt her own shoulders begin to shake, and they sat there on the bench with their foreheads together, laughing without a sound, like two kids in the back pew of a church.
+
+"Crash on the downbeat," he whispered.
+
+"Shut up," whispered Pearl, and kissed him again.
+
+It was different the second time. The laughing had taken something away, some last bit of fear, and what was left was hungrier. She held his face in both hands, the way she had on the bench by the river, and nothing about it was the same. He kissed her back like a man who had been thirsty for a very long time and had promised himself he would only drink slowly.
+
+She could feel the promise in him. She could feel him keeping it. His hands stayed where they were, one in her hair, one at her jaw, and went nowhere else, and she understood that he was holding them there on purpose. Every part of him wanted more, and he was choosing, every second, not to take it. The holding back was a kind of gift. It was the most careful anyone had ever been with her.
+
+It made her want him more than she had ever wanted anything.
+
+She caught his lower lip lightly between hers. He breathed in sharply through his nose. His fingers tightened in her hair, and then, very deliberately, loosened again.
+
+She tried to count. Out of habit, out of terror, some part of her reached for a number to hold onto, the way it always had. Breaths. Seconds. Beats per minute. There was nothing there. Every number she had ever known had gone somewhere and left her alone with this.
 
 It was nothing like the river.
 
-At the river his mouth had been cold and shaking and tasted of rain and whiskey, and she had been breathing *into* him, giving him something, holding him together with her hands on his face. This was warm. This was still. He kissed her very gently, and she kissed him back, and nobody was giving anybody anything. Nobody was saving anybody. His hand came up and touched the side of her face, the way hers had touched his on the bench in the rain, and his fingers were steady, and she put her hand over his and held it there.
+At the river his mouth had been cold and shaking and tasted of rain and whiskey, and she had been breathing *into* him, giving him something, holding him together with her hands on his face. This was warm. Nobody was giving anybody anything. Nobody was saving anybody. It was just two people on a piano bench, finally reaching for the thing they had both wanted for two years and been too careful, or too afraid, or too kind, to touch.
 
-She didn't count anything.
+It was Gerard who slowed it. Gradually, the way you bring a song down at the end instead of stopping it dead. Softer. Shorter. A kiss at the corner of her mouth. One more, very lightly, on her lower lip. His hand came out of her hair and down to the side of her face again, and his thumb moved along her cheekbone, and his fingers were steady, and she put her hand over his and held it there.
 
-It went on for a long time, or a short time. She would never know. She, who knew the length of everything.
+She hadn't counted anything.
 
-When they came apart, he didn't move away. He rested his forehead against hers, the way they had on the bench by the river, and she could feel him breathing, slow and even. Nobody's breath was stacking up. Nobody was drowning.
+It had gone on for a long time, or a short time. She would never know. She, who knew the length of everything.
+
+When they came apart, he didn't move away. He rested his forehead against hers, the way they had on the bench by the river, and she could feel him breathing. Not slow and even, not yet. But slowing. Nobody's breath was stacking up. Nobody was drowning.
 
 "That wasn't air," said Gerard.
 
@@ -661,6 +729,24 @@ It was barely a whisper. She could feel the words against her mouth.
 They stayed like that for a while, foreheads together, on the bench of a piano with three dead keys, while somewhere on the other side of the complex, faintly, a television played the end of *It's a Wonderful Life* and a lot of people sang.
 
 ---
+
+*Gerard.*
+
+He had been afraid of one thing.
+
+Not that she'd say no. He'd been ready for no; he'd half expected it. He had been afraid that he would kiss her and the noise would stop. That it would go quiet all at once, the way it had on the bench by the river, and then he would know. He'd know she was right about him. He'd know that this was just one more thing to grab.
+
+It didn't stop.
+
+That was what he sat with, on the bench, with his forehead against hers and his hand on her face and her hand over his. It was all still there. Thirteen days of it. *Fraud.* The gap in the skyline. The part of him that would want a drink for the rest of his life. None of it had gone anywhere. She hadn't switched it off.
+
+He had just been able to hear her over it.
+
+He didn't know how to tell her the difference. He didn't think she'd believe him if he tried. Not tonight, thirteen days in, with his hand still on her face and his heart still going like her kick drum. He thought maybe that was the point. Maybe that was what a year was for.
+
+---
+
+*Pearl.*
 
 It was Pearl who pulled back first.
 
