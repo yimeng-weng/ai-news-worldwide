@@ -154,7 +154,31 @@ Her face did something. He watched it happen. It started at the mouth and went u
 
 He didn't reach for her. He stood on the landing with the throne in his arms and let her breathe.
 
-"Come in," she said, without turning back. Her voice was very rough. "It's hot. Halina will think I'm being rude."
+When she turned back, her eyes were wet and her mouth was set hard, the way it set behind the kit on the songs that cost something. She looked at the throne. She looked at him.
+
+"Put it down," she said.
+
+He set it down on the landing, carefully, against the wall.
+
+She stepped over the threshold. She put her right arm up around his neck and her face into his shoulder, and her left arm, in its sleeve, was pressed flat between them against his chest, the way you'd hold something you were afraid of dropping.
+
+He didn't move for a second. He didn't know where he was allowed to put his hands.
+
+Then he put them on her. One between her shoulder blades. One at the back of her head, in the ragged grown-out hair, the way she'd put her hand on the back of his head a hundred times. He was careful of the arm between them. He held her as carefully as he'd ever held anything, and then — because she was shaking, because he could feel every one of her ribs through Ray's T-shirt, because it had been six months — less carefully. He pulled her in. He put his face down into her hair. She smelled of dryer sheets and the hospital soap she still used and something underneath that was just her, that he'd have known in the dark, in a crowd of twenty thousand, anywhere.
+
+"I missed you," he said into her hair. It came out wrecked. He hadn't known it was going to. "I missed you so much. Every night. Every single night. I didn't know you could miss somebody like that and still be standing up."
+
+She didn't say anything. She held on. Her fingers were knotted in the back of his shirt.
+
+"I know," she said finally, into his shoulder. Her voice was muffled and cracked. "A hundred and seventy-six."
+
+He laughed. It broke in the middle. He held on.
+
+They stood on the landing at the top of the narrow stairs for a long time, in the heat, with the dryers thudding below them through the floor and the throne leaning against the wall beside them, waiting. Neither of them let go first. That was the thing he'd remember afterward. For once in five years neither of them let go first, and neither of them counted, and nobody was behind anybody.
+
+Then she stepped back. Not far. She wiped her face with the heel of her right hand, fast, embarrassed, the way she'd wipe sweat off between songs.
+
+"Come in," she said. Her voice was very rough. "It's hot. Halina will think I'm being rude."
 
 ---
 
@@ -452,7 +476,7 @@ Frank didn't knock. Frank had never knocked on a door in his life. He came throu
 
 Then he walked across the room and put his arms around her, very carefully, the right side only, not touching the arm, and put his face in her hair, and said, "My angel," into the top of her head, in a voice that came apart on the second word, and didn't let go for a long time.
 
-She let him. She put her right arm around his back. She hadn't been held by anybody since a hospital bed in January. She'd forgotten what it was like. It was like being picked up.
+She let him. She put her right arm around his back. Except for one long minute on the landing the day before, she hadn't been held by anybody since a hospital bed in January. Frank held on the way he did everything, with his whole body. It was like being picked up.
 
 Ray came in behind him with a cooler. A real cooler, red, the kind you'd take to the beach. He set it down by the milk crate and opened the lid, and it was full of containers, stacked neatly, each one labeled in his careful capitals, *RAY'S CHICKEN (STILL NOT BURNT)*, *RAY'S RICE*, *RAY'S ATTEMPT AT SOUP (BE KIND)*. Then he stood up and looked at her, and his face crumpled all at once, the way it had crumpled outside a burn unit, and he put his big hand on top of her head, and held it there, and said, "You look like hell, Weng," and she laughed. She actually laughed. It surprised all of them.
 
@@ -556,89 +580,279 @@ The last time she'd filled out one of these, it had been at this same college, i
 
 The pen was in her right hand. It wasn't moving.
 
-She felt Gerard beside her go very still. He'd seen it too. He'd seen the box. He didn't look at the form. He didn't look at her. He looked straight ahead, at the row of front-loading washers across the room, with their round glass doors, empty and dark, like a row of portholes. He was doing it on purpose. She could tell. He was very carefully not asking her for anything.
-
 She thought about a hospital in Los Angeles. Who they'd called, when it happened. Brian, probably. The label. Someone at the label had called someone. She'd never asked who. Her name had been on some form somewhere, with some box at the bottom, and she didn't know who was in the box.
 
 She thought about a phone ringing in the dark, on a Sunday, at four in the morning, in a hotel in Michigan. Picked up on the first ring.
 
 *I'm here.*
 
-She wrote it.
+She knew whose name she wanted in the box. She'd known before she turned the page. She'd known, maybe, since a stairwell in Ohio.
 
-*Name: Gerard Way.*
+But she'd spent her whole life with other people's names written over hers. A son. A good daughter. *Also.* A rumored girlfriend in somebody else's caption. People deciding what she was to them, in ink, in places she couldn't see, without once asking her.
 
-She stopped. Her hand was shaking. She made it keep going.
+She wasn't going to do that to him.
 
-*Relationship:*
+She put the pen down on the steel table. She turned on the bench, so she was facing him.
 
-She looked at the word for a long time.
+"Gerard."
 
-She thought about what the newspaper would have written there. *Rumored boyfriend.* What a glossy magazine would have written. *Bandmate.* What she'd have written a year ago, if anyone had asked, in her flat careful voice: *the singer.*
+He'd been looking at the row of washers across the room, at their round dark glass doors, very hard, the way you'd look at something so you didn't have to look at something else. He turned his head.
 
-She wrote: *Family.*
+"Can I ask you something?"
 
-*Telephone:* She wrote his number from memory. She'd never once had to look it up.
+She saw it go through him. The word. *Ask.* He went completely still, the way he'd gone still in the stairwell when she picked up the phone.
 
-She put the pen down on the steel table.
+"Yes," he said. Barely.
 
-She didn't look at him. She looked at the form. At his name in her handwriting, in the box at the bottom of the page where her father's had been.
+She put her finger on the box at the bottom of the page.
 
-Beside her, Gerard didn't move. He was still looking at the row of washers. She heard him breathe in. She heard him not breathe out for a long time. Then she felt something — his hand, under the table, out of sight, finding her right one where it lay on the bench between them.
-
-He didn't hold it. He just put his hand next to hers. The side of his little finger against the side of hers. That was all.
-
-At the front counter, Halina had stopped pretending to do the books. She was looking at them both over her calculator, with her pencil in the air.
-
-"You need stamp?" she called.
-
-Pearl looked up. "What?"
-
-"For the form. You need stamp. I have stamps." Halina waved the pencil at the drawer. "Is due tomorrow, yes? The post office is open at eight. I have stamps."
-
-"Yes," said Pearl. "Thank you. I need a stamp."
-
-Halina brought the stamps. She put one on the envelope herself, square, in the corner, and pressed it down with her thumb, hard, the way you'd press down a fold. Then she looked at the form, which was still lying face up on the folding table, at the box at the bottom of the second page.
-
-She read it. She didn't hide that she was reading it.
-
-Then she looked at Gerard.
-
-"The cat," she said, and nodded, once, as if something had been settled to her satisfaction, and went back to her counter.
+"This," she said. "If something happens. If I fall down on the bus, or I — if something happens. They call whoever's in here." She made herself keep looking at him. "I want it to be you. Is that — " Her voice went. She waited for it. "Do you mind?"
 
 ---
 
-They sat on the bench behind the folding table for a long time after that, with the envelope sealed and stamped between them on the steel. The old man with the Polish newspaper finished his drying and folded his clothes and left, and the bell on the door rang behind him. The dryers wound down one by one until there was only one left going, somebody's forgotten load, turning and turning in the dark behind its round glass door.
+*Gerard.*
 
-"Tuesday," said Gerard finally. "Classes start Tuesday."
+*Do you mind.*
+
+He looked at her. At her finger on the box. At the form, and the pen, and her face, bare and thin and frightened under the fluorescent lights, asking him. Asking him *permission*. As if it were a favor. As if it were a burden she was sorry to put on him.
+
+Nobody had ever put his name in that box.
+
+That was the first thing he thought, and it was so stupid, and it knocked the breath out of him anyway. He was thirty years old, and in his whole life nobody had ever written his name in the box at the bottom of a form. He'd always been the other thing. He'd been the one they called *about*. The one in the parking lot. The one whose brother got the phone call. For four years of his life he'd been the person you would least want to be the emergency, and the people who loved him had kept their phones on at night because of him.
+
+And she was asking him if he *minded*.
+
+"Pearl," he said. That was all that came out.
+
+She pushed the form across the steel table toward him. She held out the pen.
+
+He took it. His hand was shaking. He couldn't make it stop. He bent over the form like a kid in a classroom and wrote his name in the box, and it came out wrong, the letters wobbling and crowding each other, *Gerard Way*, in the worst handwriting of his life, the man who drew for a living. He didn't care. He wrote his phone number on the line beside *Telephone*, every digit, and pressed so hard the pen went through the paper on the seven.
+
+Then he got to *Relationship*.
+
+He stopped.
+
+He sat there with the pen over the line. He didn't know what to write. He didn't know what he was allowed to write. *Bandmate* was a lie by omission. *Friend* was a lie. *Boyfriend* was a thing she hadn't said, and he'd promised himself, on her mattress two days ago, that he would never put a word on her she hadn't said first.
+
+"What do I put," he said. His voice was gone. "Pearl. I don't know what to put."
+
+She took the pen out of his hand.
+
+She leaned over beside him, her shoulder against his, and on the line next to *Relationship*, in her small careful handwriting, the handwriting from a hundred drum charts and a sixty-two-page contract, she wrote:
+
+*Family.*
+
+He looked at it.
+
+He looked at the word, in her handwriting, in the box where her father's name had been.
+
+And something in him that had been holding since February — since a stool in London, since a stairwell in Ohio, since a black platform four feet high — let go.
+
+He didn't cry quietly. He'd cried quietly all year, with his hand over his mouth, in bathrooms and stairwells, so nobody would have to hear it. He didn't have anything left to be quiet with. It came up out of him all at once, from somewhere under his ribs, an ugly, helpless, wrenching sound in the empty laundromat, and he put his elbows on the steel table and his face in his hands and sobbed, his whole body shaking with it, the way he hadn't since he was a boy.
+
+At the front counter, Halina's pencil stopped.
+
+---
+
+*Pearl.*
+
+She had never heard him make that sound.
+
+Not in the parking lot in Los Angeles. Not in the apartment off Riverside Drive, in the worst of the taper, at three in the morning. Not in the hospital. She'd heard him cry a hundred times, and every time, some part of him had been holding something back, keeping it small, keeping it from her.
+
+He wasn't keeping it from her now.
+
+She didn't think. Her body did it. The way it had gone up across her face in the fire, the way it had turned over in his hand. She reached for him.
+
+She put her right arm around his shoulders and pulled, and he came. He turned on the bench and folded into her, his face in her neck, his whole weight, and she held his head against her with her right hand in his hair and her left arm, in its sleeve, around his back as far as it would go, which wasn't far, which didn't matter. He was shaking so hard the bench shook. She held on. She'd held him before — on a bench by the river, on the floor of a beige apartment, through the night he told her he wanted to die — but always from the side, always from behind, always as the one keeping time while he came apart.
+
+This was different. She was holding him face to face. And she was shaking too.
+
+Then his arms came around her.
+
+Both of them. All the way around, hard, careful of the left arm and then not careful enough and she didn't care, she didn't care at all. He held on to her the way she'd seen people hold on to the side of a boat. He said something into her neck that she couldn't hear, and then he said it again, and it was her name. Just her name, over and over, wet and broken, against her skin.
+
+"I'm here," she said into his hair. "I'm here. I'm here."
+
+She didn't know how long. The last dryer turned and turned behind its round glass door. Out on Kearny Avenue a bus went by, and its lights went across the ceiling, and went away.
+
+When it slowed — when his breathing slowed, and hers did — he pulled back. Not far. A few inches. Not enough to let go. His hands were still on her back, and hers were still in his hair, and their faces were very close, closer than they'd been since a kitchen in a mansion in the hills, a year and a half ago, with a carton of noodles on the floor.
+
+He looked at her.
+
+His face was a wreck. Red-eyed, wet, his mouth swollen from crying, the last of the white still at the ends of his hair under her fingers. He looked at her with his whole face, the way he'd looked at her arm in the window light. He didn't move. He didn't lean in. He'd learned, this year, to wait for her to say something before he took anything, and he was waiting now, with everything he had, every muscle in his body holding still. She could see it costing him. She could see exactly what he wanted, and she could see him not take it.
+
+He was asking. Without a single word.
+
+She nodded.
+
+Small. Once. The way she'd nodded at him across a stage ten thousand times, over the cymbals, at the bridge, when he turned around.
+
+*Here.*
+
+He kissed her.
+
+It was slow. It was so slow. It tasted of salt, his tears and hers, and it was nothing like the kitchen — not hungry, not grabbing, nothing to prove. It was like the first one, on a piano bench on Christmas Eve, careful and still and frightened, as if either of them might break. His hand came up to her jaw. Her fingers tightened in his hair. Then he made a small sound against her mouth, the kind of sound a person makes when they've been holding their breath underwater for too long, and it changed. It deepened. Six months came into it all at once. Every night on a stool, every postcard with an empty space, every Tuesday at three in the morning with a phone on a music stand. He kissed her like he'd been missing her with his whole body, because he had. And she kissed him back the same way, because she had too, and she'd never once let herself know it until now.
+
+She didn't count. There wasn't any number.
+
+The bench creaked. Somewhere far away, at the front of the laundromat, there was a cough.
+
+They broke apart an inch.
+
+Halina had put down her pencil. She'd turned off the big fluorescent lights over the front half of the room, so that the front windows went dark and only the light over the folding table was left, a pool of it over the two of them and the stamped envelope. She was standing by the door in her cardigan, with her handbag over her arm.
+
+She put a ring of keys down on the counter, very deliberately.
+
+"You lock," she said. "Key under the mat. I go home. Tadeusz is waiting." She looked at them both — the two of them on the bench in the pool of light, wrecked and red-eyed and holding on to each other — and her face did nothing at all. "Musicians," she said.
+
+The bell rang over the door. Then it was quiet.
+
+Gerard put his forehead down against Pearl's and laughed. Helplessly, wetly, into the space between their mouths. And she laughed too, she couldn't help it, both of them shaking with it, foreheads together, the way they'd laughed once on a piano bench when her elbow hit the keys.
+
+When it stopped, she didn't move away.
+
+"Stay," she said.
+
+He went still.
+
+"Tonight." She made herself say the rest of it. The whole thing, or not at all. "Upstairs. I don't — I'm not asking for — not *that*, not — I just. I haven't slept through the night since December. And I don't want you to go back to Belleville. I don't want you to go anywhere." She swallowed. "Stay."
+
+It was the first thing she'd asked him for in five years. She heard it as she said it. Not *are you okay*. Not *do you need me*. Something for herself.
+
+He looked at her for a long moment, very close, with his forehead against hers.
+
+"Yes," he said. "Pearl. Yes."
+
+---
+
+They locked the door. They put the key under the mat. They went up the narrow stairs in the dark, her first, his hand in hers, and the throne was still in the middle of the floor where he'd set it down two days ago, and the paper moon turned slowly in the air from the open window, and below them the street was quiet.
+
+She didn't turn on the lamp. There was enough light from the streetlights, orange and soft, coming in across the mattress and up the wall, over the oyster and the hundred and seventy-six cats.
+
+They lay down on the mattress facing each other, the way they'd stood in the laundromat. Close. She was on her right side, so her left arm was on top, in its sleeve, resting on his ribs.
+
+He kissed her again. Slower now. There was nowhere to be. There was no Halina and no Frank upstairs asking about ghosts and no number. He kissed her mouth and the corner of her mouth and her jaw and the place under her ear, and she shivered, and he felt it, and did it again. She put her right hand under the back of his shirt, flat against his skin, and moved it slowly up his spine, one bone at a time. She'd known every one of them for five years. She'd known them from behind, from the riser, by the way he stood at a microphone. She'd never once touched them.
+
+She touched them now. All of them. Counting, without numbers.
+
+His hands stayed careful. They always did; she'd learned that in a kitchen. They waited on her waist, over her T-shirt, warm and still, for her to tell them where they were allowed to go. And she thought about the kitchen, when she'd had to take them out of the air and put them there herself. She did it again now. Not because he needed her to. Because she wanted to be the one who did. She took his right hand and moved it under the hem of the T-shirt, onto the bare skin of her side, over her ribs, and held it there, and felt him breathe in against her mouth.
+
+He touched her like she was something he'd drawn a thousand times and never seen. Her ribs. The dip of her waist. The small of her back. She'd been touched by nurses and by Deborah and by the doctor in the fish cap for eight months, by people whose job it was, and every one of them had been careful and kind and none of them had touched *her*. He touched her. She felt it all the way through.
+
+Then he did something she didn't expect.
+
+He found her left hand where it lay on his ribs. He lifted it, very gently, in both of his. The fingers were curled the way they always were by night, folded in toward the palm. He didn't try to straighten them. He just brought them to his mouth and kissed them. Each knuckle. One at a time. Slowly. And then he turned the hand over and kissed the inside of her wrist, at the very edge of the pressure sleeve, where the beige fabric ended and the skin began, the last inch of her own skin before the graft.
+
+She made a sound she'd never made in her life.
+
+She pulled him back to her mouth. She kissed him hard. Her right hand went into his hair and held on and she pressed herself against him, all of her, the whole length of her body against his, and he made that sound again, the drowning sound, and for a while there was nothing in the room but breathing and the paper moon turning and the two of them, tangled on a mattress on the floor, kissing like people who'd been underwater for six months and had just found the surface.
+
+It was her who slowed it.
+
+She didn't stop. She slowed. She took her mouth from his and put her forehead against his and breathed, and felt him breathing, hard, against her. Her heart was going like a double kick.
+
+"Not — " she said. "Not all the way. Not tonight." She swallowed. "Not yet. I want — I want it to be after. After I ask you. I want to be somebody when I —" She stopped. "Is that —"
+
+"Yes," he said. Instantly. His voice was rough and shaking and completely sure. "Yes. Pearl. Of course. Whatever you want. I'm not going anywhere."
+
+"You're not angry."
+
+He laughed, very softly, against her forehead.
+
+"I'm lying on your mattress," he said, "with your hand in my hair, and you just asked me to stay. I've wanted this for five years. I'm not angry. I'm the happiest I've been in my whole life." He pulled back enough to look at her, in the orange light. "Then I'll wait for the number."
+
+She almost laughed. She remembered a kitchen. "You're very annoying when you're good."
+
+"I learned it from a drummer."
+
+She put her face into his neck and laughed until she was crying, a little, and he held her, and she let him.
+
+---
+
+*Gerard.*
+
+She fell asleep first.
+
+He felt it happen. She was lying with her head on his chest, her right hand fisted in his shirt and her left arm, in its sleeve, across his stomach, and she was breathing slow and even, and he could feel her counting. Not out loud. He'd felt her do it a thousand times on the bus, in the van, on the floor of hotel rooms: her fingers moving very slightly against him in time with something. His heartbeat. She was counting his heartbeat. He felt her get to somewhere in the thirties, and slow, and lose it, and stop.
+
+He lay very still on the mattress in the dark with her asleep on him and looked at the ceiling. At the paper moon, turning. At the wall of cats, dim and orange in the streetlight.
+
+She'd said she hadn't slept through the night since December.
+
+He didn't sleep. He didn't want to. He wanted to be awake for all of it. He lay there with her weight on him and her breath going in and out against his chest and thought about London, and a stool, and turning around at the bridge to find an empty throne in the dark. He thought about *behind you, where I always am*.
+
+She wasn't behind him. She was asleep on his chest with her hand in his shirt. He could feel her heart beating against his ribs, slow, in a tempo he didn't know yet. He'd learn it. He had time. Not all the time in the world. Nobody had that. He knew that now. But tonight, and tomorrow, and Tuesday.
+
+At some point he put his hand on top of her head, in her hair. The way she did. And left it there.
+
+He didn't know when he fell asleep. Only that he did.
+
+---
+
+*Pearl.*
+
+The dryers woke her.
+
+Six o'clock. The first one coughing and starting to turn, under the floor, the way it had every morning for four years. She opened her eyes.
+
+Gray light. The window open. A truck downshifting on the turnpike.
+
+And Gerard. Asleep. On his back on her mattress, with one arm under her and one hand still in her hair, his mouth a little open, his face younger than she'd seen it in years. She was lying half on top of him. She'd slept the whole night. She hadn't woken up once. No dream, no corner, no wall to find in the dark.
+
+Her left hand was curled against his chest. It had drawn in the way it always did overnight, wrist bent, fingers folded tight toward the palm, the graft pulling. It would take half an hour to stretch it back. It always did. It hurt, every morning. She always did it alone, on the edge of the mattress, crying without any sound, while the dryers started.
+
+She sat up carefully. She didn't want to wake him.
+
+He woke anyway. He woke the way he always woke on the bus, all at once, eyes open, looking for something. He found her. His face changed.
+
+"Hi," he said. Hoarse.
+
+"Hi."
+
+He looked at her left hand, curled against her stomach. He'd seen her do this, she realized. Not this, exactly, but he'd watched her for five years. He knew her body the way she knew his back. He sat up.
+
+"Show me," he said. "How you do it."
+
+She looked at him.
+
+Then she showed him. She took the first finger with her right hand and began to straighten it, slowly, against the pull of the graft, the way Deborah had taught her, and he watched. And when she moved to the second finger, he put his hand under hers. Just under it. Holding the weight of her wrist, so she didn't have to, so her right hand could do the work.
+
+It hurt. It always hurt.
+
+She cried. Without any sound, the way she always did, the water coming out of her face while her hands worked, like a leaking pipe.
+
+But this time somebody saw. Somebody was sitting beside her on the mattress in the gray light, holding her wrist, watching her cry, and not looking away. And when she got to the fourth finger, he put his other hand up and wiped her face with his thumb, slowly, and didn't say anything, and went back to holding her wrist.
+
+It took half an hour. It always did.
+
+When it was done, and her fingers were as straight as they'd go, he didn't let go of her hand.
+
+"Tuesday," he said. "Classes start Tuesday."
+
+"Two till five."
+
+"And then the church hall."
 
 "Yes."
 
-"That's your night. At the church hall."
-
-"Classes are in the afternoon. Two till five." She looked at the envelope. "Then I'll take the bus back. Then the church hall."
-
 "Can I come? Tuesday night?"
 
-She turned her head and looked at him.
+She looked at him. Sitting beside her on a mattress on the floor of a room eleven by fourteen feet, in yesterday's clothes, with his hair a disaster and his eyes still swollen, holding her left hand in both of his.
 
-It was a question. The first one he'd asked her all week. A small one. He'd set it down very carefully between them on the bench, the way you'd set down something you weren't sure was yours to give.
+"You don't have to ask," she said.
+
+"I know," he said. "I want to."
 
 "Yes," she said.
 
-The last dryer stopped. The laundromat was quiet. Outside the big front window, Kearny Avenue went on, orange and empty under the streetlights, the traffic light at the corner changing for nobody.
-
-Under the table, the side of his little finger was still against the side of hers. Neither of them had moved.
+Below them the dryers turned and turned. On the wall above the mattress, a hundred and seventy-six cats sat alone in their little cardboard squares, each one with an empty space beside it.
 
 She thought about two years ago, in a rec room in the Valley, with four dead keys and a coin in her hand, saying *not yet*, and Gerard saying *next time, you ask me*, and her saying *behind you, where I always am*.
 
-She'd been behind him for five years. She knew every bone in his back by the way he stood at a microphone. She knew the back of his head better than her own face.
+She'd been behind him for five years. She knew every bone in his back by the way he stood at a microphone. She'd learned them by touch last night, in the dark, one at a time.
 
-She turned her right hand over on the bench, under the table, palm up.
-
-He didn't hesitate this time. He put his hand in it, and she closed her fingers around his — her right hand, the one that had never forgotten anything — and held on.
-
-They sat side by side on the bench at the back of a laundromat on Kearny Avenue, under the fluorescent lights, with a stamped envelope on the table in front of them, and looked at the same row of empty washers from the same side.
+It was the first time she could remember waking up beside him.
 
 It was the first time she could remember being beside him anywhere that wasn't a piano.
 
