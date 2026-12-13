@@ -742,7 +742,7 @@ The Philadelphia one asked about her piano note. *Drums.*
 
 The London one asked the whole band about the concept, and then asked her, specifically, how she'd recorded the drums in the ballroom, and printed her whole answer, three paragraphs, about the room mics and the balcony and a snare that came back to you a quarter second late, like it had been somewhere. *Drums.*
 
-The big American magazine had a cover line. She hadn't known it had a cover line. She found it on page one of the article, quoted under the headline, in big letters. Her own words. From a phone call in August that she had almost forgotten.
+The big American magazine had pulled a quote. She hadn't known they would. She found it on the first page of the article, set under the headline, in big letters. Her own words. From a phone call in August that she had almost forgotten.
 
 *"The room plays too. You just have to listen to it."*
 
@@ -820,9 +820,11 @@ Pearl read it in Brian's office, in the corner, with a coffee.
 
 *All handled.*
 
-She read it twice. Then she put it in the folder, with the treatment, behind the newest interview, the one with her own words in big letters on the cover. She put the rubber band back around it.
+She read it twice. Then she put it in the folder, with the treatment, behind the newest interview, the one with her own words in big letters. She put the rubber band back around it.
 
 The shoot was in December.
+
+It would flip on the road. She knew it would. Some kid with a tape recorder in some city in November would ask her about the snare, and she'd go back to the hotel and change the number, and it would be done. And she wouldn't ask him in a hotel hallway, or on a bus, or in a dressing room with Frank listening at the door. She'd waited too long to do it anywhere but right.
 
 She'd ask him after the video. She'd decided. After the shoot, after the tour's first leg, at Christmas, when they were all home. In the basement in Belleville, maybe, where the Coke was always on the floor tom. Or at a piano. She'd find a piano. She'd sit down beside him on the bench, and play one note, and when it had faded all the way, she'd ask.
 
