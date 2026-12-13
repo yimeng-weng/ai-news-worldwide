@@ -370,11 +370,13 @@ She'd had someone beside her on the bench.
 
 The haircut was in May.
 
-Gerard had decided that he was going to become the Patient. Not play him. Become him. He was going to walk out on stage for this record as a dying man, pale and thin and hollowed out, with his black hair gone, cut short and bleached almost white, so that you looked at him and saw someone who'd been under hospital lights for a long time.
+Gerard had decided that he was going to become the Patient. Not play him. Become him. He was going to walk out on stage for this record as a dying man, pale and thin and hollowed out, with his black hair gone, cut down to nothing, so that you looked at him and saw someone who'd been in a hospital bed for a long time.
+
+That was what he told them, anyway.
 
 He announced this at dinner, in the big kitchen with the black-and-white tiles, over takeout from a Thai place on Hillhurst that was the only place that would deliver up the hill.
 
-"Somebody's got to do it tonight," he said. "Before I chicken out. The bleach is in my bag."
+"Somebody's got to cut it tonight," he said. "Before I chicken out. All of it. Short."
 
 Frank put up his hand. "I volunteer. I have always, my whole life, wanted to shave a man's head."
 
@@ -492,21 +494,33 @@ She bent her head, very slowly, and put her lips against the top of his head, ag
 
 She straightened up.
 
-"Close your eyes," she said. Her voice was steadier than her hands had been. "I need to do the bleach."
+She finished the back. She did the sides, around his ears, slowly, with her fingertips steadying his head. When she was done, she brushed the last cut hairs off his neck with her palm, and took the towel off his shoulders, and stepped back.
 
-He closed his eyes. He was smiling.
+"There," she said. Her voice was steadier than her hands had been.
+
+He opened his eyes and looked at himself in the mirror for a long time. Cropped close, black, his ears and the shape of his skull showing, a stranger with his face.
+
+"Perfect," he said. "That's half of him."
+
+"What's the other half?"
+
+He met her eyes in the glass, and smiled, slow, with one corner of his mouth.
+
+"Surprise," he said.
 
 ---
 
-When they came out, an hour and a half later, with the bathroom smelling like a swimming pool and Gerard's head cropped close and bleached so pale it was almost white under the kitchen lights, the others were all sitting at the kitchen table pretending they hadn't been waiting.
+When they came out, an hour later, with Gerard's head cropped close, black and short and strange, so that his ears showed and the back of his neck and the whole shape of his skull, the others were all sitting at the kitchen table pretending they hadn't been waiting.
 
 Frank looked at Gerard. His mouth fell open.
 
-"Oh my God," he said. "You look *dead*."
+"Oh my God," he said. "You look like you're about to join the army."
 
-"Thank you," said Gerard, deeply pleased.
+"That's the idea," said Gerard. "Half of it."
 
-"No, like, you look *really* dead. Like actually. Like I'm going to have nightmares."
+"What's the other half?"
+
+Gerard just smiled, and went to get a root beer from the fridge, and didn't answer.
 
 Ray got up and walked all the way around him, slowly, looking at him from every side, like a man inspecting a car. Then he looked at Pearl. "That's a really good haircut," he said. He sounded almost surprised. "Like, really good. You've done this before."
 
@@ -516,7 +530,7 @@ Ray looked at her wolf-cut. Then back at Gerard. Then at her again.
 
 "Huh," he said softly, and something went across his face, and he didn't say anything else.
 
-Mikey hadn't gotten up from the table. He was sitting with his chin in his hand, looking at his brother. At the pale cropped hair. At the thin face under it.
+Mikey hadn't gotten up from the table. He was sitting with his chin in his hand, looking at his brother. At the cropped hair. At the thin face under it.
 
 Then he looked at Pearl.
 
@@ -525,6 +539,324 @@ He didn't say anything. He didn't need to. His eyes went to Gerard, and then bac
 Pearl looked back at him with no expression at all.
 
 Mikey went back to his noodles.
+
+---
+
+*Gerard.*
+
+He did the bleach himself, two nights later, at four in the morning, in the bathroom on the third floor with the cracked vanity mirror and the dead bulbs, with a drugstore kit he'd bought on Hillhurst and hidden in his sock drawer like a fifteen-year-old hiding cigarettes.
+
+It burned. The box said it might tingle. It did not tingle. It felt like someone had set his scalp on fire and was waiting, with interest, to see what he'd do about it. He sat on the edge of the old clawfoot tub with a plastic shower cap on his head and a kitchen timer on his knee, gripping the rim of the tub with both hands, and thought about the Patient, who had been through much worse, and about whether you could put out a fire on your own head with conditioner.
+
+He could have asked her. She'd have done it. She'd have read the instructions twice, and timed it to the second, and done it perfectly, and it wouldn't have burned at all.
+
+He hadn't asked because he wanted to see her face.
+
+That was the truth, and at four in the morning with his head on fire he could admit it to himself. The Patient needed it. The record needed it. But he also wanted, just once, to walk into a room and do something to Pearl Weng's face, instead of the other way around. She always knew first. She'd known the first note of the record before he did. She'd known what he needed on a bench by the river before he did. She'd known in a parking lot, in a kitchenette, in a rec room with three dead keys.
+
+Just once, he wanted to be the thing she didn't see coming.
+
+He rinsed it out at a quarter to five, with his head under the tub faucet, swearing quietly. He toweled it off. He stood up and looked in the cracked mirror.
+
+A stranger looked back.
+
+White hair. Not blond; past blond, almost silver, cropped close to his skull. And under it his own face, but thinner and paler and sharper than he remembered it, the cheekbones standing out, the eyes very dark, the eyebrows still black, like somebody had drawn him carefully in ink and then forgotten to color in the top. He looked sick. He looked like a ghost. He looked like he'd been in a hospital bed for a long time and had just gotten up, against medical advice, to go somewhere important.
+
+He looked exactly like the drawing on the library wall.
+
+"Hi," he said to the Patient.
+
+---
+
+He came down to breakfast at ten.
+
+They were all in the kitchen, because the kitchen was where everybody ended up in that house, the only room that was warm in the mornings. Frank was at the table eating cereal out of a mixing bowl. Ray was reading the paper. Mikey was peeling an orange in one long spiral, the way he did, as if it were a competition. Ines was leaning in the doorway to the back hall with a coffee, waiting for the producer, talking to Ray about a guitar amp.
+
+Pearl was at the counter with her back to the door, pouring coffee from the big pot into the chipped blue mug she'd claimed on the first day.
+
+Gerard stood in the doorway.
+
+Frank saw him first. Frank always saw everything first, because Frank never looked at anything for long enough to stop seeing it. He looked up from his mixing bowl, and his spoon stopped halfway to his mouth, and milk ran off it back into the bowl, and he said, in a very small voice:
+
+"Oh my God."
+
+Ray looked up from the paper.
+
+"Oh my God," said Frank again, louder. "You look *dead*. You look like actually, legitimately *dead*. Like, I'm going to have nightmares. Is it the ghost? Did the *ghost* do this? Ray. Ray. The ghost got him."
+
+"Nobody got me," said Gerard, deeply pleased.
+
+Ray put the paper down. He got up, and walked across the kitchen, and all the way around Gerard, slowly, the way he had two nights before. He stopped in front of him. He looked at him for a long time with his head on one side.
+
+"That's him," Ray said finally, quietly. "That's the guy on the wall. That's the Patient." He shook his head slowly, and something in his face was almost awed. "Man. That's him."
+
+Mikey had stopped peeling the orange. He was looking at his brother with his chin in his hand.
+
+"You did that yourself," he said.
+
+"How can you tell?"
+
+"You missed a spot behind your left ear." Mikey went back to the orange. "Mom's going to call."
+
+Gerard put his hand behind his left ear. There was a small dark patch there, about the size of a quarter. He started to laugh.
+
+In the doorway, Ines took a long sip of her coffee, and looked at him over the top of the mug, and said, "Well. Now I'm scared of the record."
+
+The producer came through behind her on his way to the control room with a stack of tape boxes, and glanced at Gerard, and stopped. He looked at him for a second, a long, professional second. Then he nodded once, and said, "Good," and kept walking.
+
+And Gerard, standing in the middle of all of it, with his scalp still stinging and everybody talking at once, didn't really hear any of them.
+
+Because he was only looking at one thing.
+
+Pearl had turned around when the room went quiet. She was standing at the counter with the coffee pot in one hand and the blue mug in the other, and she was looking at him.
+
+And she was still pouring.
+
+The coffee came up over the rim of the mug, and over her fingers, and spread across the counter in a brown lake, and ran off the edge onto the black-and-white tiles, and Pearl Weng, who did not spill things, who had not dropped a stick she didn't mean to drop in five years, stood there with the pot tilted and her lips very slightly parted and looked at him, and didn't notice.
+
+He'd seen her face do almost everything by now. He'd seen it blank and furious and calm and wrecked. He'd seen it at the bottom of a long way of water in a dressing room in Newark. He'd seen it laugh in the back of a bus with his hand under her chin.
+
+He had never seen it do this.
+
+It wasn't blank. It was the opposite of blank. It was everything at once, all over her face, with nothing in front of it, no armor, no stare, no contract voice. Just Pearl, caught, looking at him the way he'd looked at her in a rec room in the Valley when she'd turned her hand over on the keys.
+
+"Pearl," said Ray mildly, behind him. "Coffee."
+
+She looked down. She saw the coffee. She put the pot back on the burner with great precision. She picked up a dish towel and started wiping the counter with enormous concentration, with her back to the room.
+
+Her ears were pink.
+
+He had never, in five years, seen Pearl Weng's ears go pink. He had never seen her look away first.
+
+He stood in the kitchen doorway with his head burning and felt something go off in his chest like a firework over the Hudson.
+
+*Worth it*, he thought. *Worth the whole fire.*
+
+---
+
+*Pearl.*
+
+It wasn't that he was beautiful.
+
+He'd always been beautiful. She'd known that since a basement in Belleville, since a pale boy in a hoodie two sizes too big looked up from a sketchbook with a pen in his teeth. She'd gotten used to it, the way you get used to a sound in a house. You stop hearing it. You have to, or you'd never get anything done.
+
+This was something else.
+
+The white hair made everything else darker. His eyes. His eyebrows. The hollows under his cheekbones, the line of his jaw, the shadow at his throat where the collar of his black T-shirt sat. It made him look like the edge of something. Like he'd been somewhere very far away and very cold, and come back, and was standing in a kitchen doorway in bare feet with his hands in his pockets, sharp and pale and strange, like one of his own drawings had walked off the page and come downstairs.
+
+And he was looking at her.
+
+That was the worst part. He was looking at her and he *knew*. She could see it in his face, the corner of his mouth, the brightness in his eyes. He'd done it on purpose. He'd done it in secret, at some terrible hour, alone, with his head on fire, so that he could walk into this kitchen and do this to her.
+
+And her body, which she had spent her whole life teaching to do exactly what she told it, to stand still in corners, to go to the bottom of the pool, to keep perfect time under any weight, did not do what she told it.
+
+It went hot. From her collarbone up, a flush she could feel climbing her throat. Her hands wanted things. They wanted, very specifically, to be in that white hair. To find out what it felt like now. Her mouth went dry. Her heart was doing something that wasn't in any time signature she knew.
+
+She wiped the counter. She wiped it for a long time after it was dry.
+
+She tracked the funeral march that afternoon, the slow one in the middle of the record, and in the second verse, for the first time in two years, she dropped a stick.
+
+It went spinning off across the ballroom floor and clattered under the dead chandelier, and in the sudden silence she sat behind the kit with her empty right hand in the air and her face burning.
+
+Ines's voice came over the talkback, perfectly neutral.
+
+"You want to take five? Or you want to tell me what's going on with your face?"
+
+"Nothing's going on with my face."
+
+"Mm-hm." A pause. "Pretty blond, huh."
+
+Pearl got another stick out of the bag, without a word, and looked at the control-room glass with the full force of the stare that had made grown men in clubs lower their voices.
+
+Behind the glass, Ines was laughing so hard she had to put her coffee down.
+
+"Roll tape," said Pearl.
+
+---
+
+She couldn't sleep.
+
+At one in the morning she gave up, and got out of bed, and went down the big staircase in her T-shirt and her sleep shorts and her bare feet, in the dark, to get a glass of water. That was all. A glass of water. She'd get it and go back up and lie on her mattress in the room that had been somebody's sewing room once and count the cracks in the ceiling until it was morning.
+
+The kitchen wasn't dark.
+
+The refrigerator door was open. Gerard was standing in front of it in a black T-shirt and sweatpants, barefoot on the tiles, eating cold sesame noodles out of the takeout carton with his fingers. The light from the fridge fell on him, cold and white, and lit up his hair so that it almost glowed, like the head of a match just after it's struck.
+
+He turned around.
+
+"Hey," he said softly. "Couldn't sleep?"
+
+"No."
+
+"Me neither. My head still hurts." He touched the top of it, wincing a little. "I think I burned off a layer of skin. Don't tell Frank. He'll want to see."
+
+She should have gotten her water and gone. She knew exactly how. Glass, faucet, *goodnight*, stairs. She'd done harder things than that a thousand times. She'd walked out of rooms with her father in them.
+
+Instead, she crossed the kitchen.
+
+"Let me see," she said.
+
+He looked at her for a second. Then he bent his head.
+
+She put her fingers in his hair.
+
+It was different. That was the first thing. It wasn't soft and heavy anymore, the way it had been two nights ago in the bathroom, falling through her fingers like black water. It was short and dry and a little coarse from the bleach, and it was warm, warm from his scalp, and it stood up under her palms and then lay down again as her hands moved through it. She found the tender place on the crown, where the bleach had burned worst, with the very tips of her fingers.
+
+He sucked in a breath.
+
+"Sorry," she said.
+
+"Don't be." His voice had dropped, low, into a register she'd only heard from him at three in the morning. "Don't be sorry."
+
+She didn't take her hand away.
+
+He straightened up, very slowly, so that her hand slid down out of his hair, over the warm short nape of his neck, and stayed there. And then they were standing very close, in the cold white light of the open refrigerator, closer than the quarter inch, closer than they'd stood since a rec room in the Valley, with the cold air spilling out around their bare feet, and the house ticking all around them in the dark.
+
+"You did it on purpose," said Pearl.
+
+"Did what?"
+
+"The hair. Without telling me. You did it to see my face."
+
+He didn't lie. He didn't lie to her anymore, ever, about anything; it was a rule he'd made, with a coin in his pocket.
+
+"Yeah," he said. "I did."
+
+"That's not fair."
+
+"I know." It was barely a whisper. His eyes, very dark under the white, moved over her face. "Was it worth it? Your face? Because I've got to tell you, from where I was standing —"
+
+She pulled his head down by the back of the neck and kissed him.
+
+It wasn't like the rec room.
+
+The rec room had been slow. Careful. A question asked one inch at a time and answered one inch at a time, with his hands held still on purpose, like a gift. This wasn't a question. She kissed him hard, with her mouth open from the very first second, and he made a sound against her lips, low and startled, deep in his chest, and the noodle carton hit the floor.
+
+For one second his hands stayed up in the air. Open. Not touching her. Held up on either side of her the way he'd held them up for her on the floor of a dressing room in Newark: *here, if you want them.* Waiting to be told.
+
+She told him. She let go of his neck long enough to grab one of his wrists and put his hand on her waist, and then the other, and his fingers closed. She felt them through the thin cotton of her T-shirt, spread wide across the small of her back, holding on, pulling her in, and something inside her that had been wound tight for two and a half years, tight as a snare head, tight enough to split, let go all at once.
+
+She walked him backward until he hit the counter. The knife block rattled. The refrigerator hung open behind her, breathing cold against the backs of her bare legs, and she didn't care; she was burning. She had both hands in that white hair now, holding his head where she wanted it, tilting it, and he let her. He let her have all of it. He kissed her back like a man who'd been thirsty for a very long time and had decided to be polite about it and had just, very suddenly, stopped being polite.
+
+He tasted like cold sesame noodles and toothpaste. She would remember that later, and laugh until she cried.
+
+His mouth left hers. It went to her jaw, to the corner of it, and then lower, to a place just under her ear that she had never in her life known was there, and she gasped, out loud, in the silent kitchen. Her fists closed on the back of his T-shirt. And then she wasn't holding the shirt anymore. Her hands were under it, flat against the bare skin of his back, the warm long muscles shifting under her palms as he held her, his spine under her fingertips like a row of buttons, and he shuddered against her, his whole body, the way he'd shuddered on a bench by the river, except not like that at all. Not like that at all.
+
+"Pearl," he said, into her neck. Ragged. Like it hurt.
+
+She didn't answer. She pulled his mouth back up to hers.
+
+He turned them around. Gently, but all at once, so that she was the one against the counter now, the cold edge of it at the small of her back. And then his hands were at her waist, and she felt herself lifted, easily, and set down on the counter, on the cold tile beside the sink, with him standing between her knees. That was better. That put her face level with his. She wrapped her arms around his neck and her legs around the backs of his, and pulled him in, and kissed him with everything she had.
+
+Everything she'd folded away. Every *not yet*. Every three in the morning. Every quarter inch of air she had stood next to for two and a half years and not crossed.
+
+---
+
+*Gerard.*
+
+He was going to stop.
+
+He knew he was going to stop the way you know the end of a song is coming, eight bars out, even when you don't want it to. He knew it with some small clear part of his head that was standing very far back from the rest of him, in a quiet room, with its arms folded.
+
+The rest of him did not want to stop.
+
+She was on the counter with her knees on either side of his hips and her hands under his shirt, on his bare back, and her mouth on his, open and hot and fierce, and she was making small sounds against his lips that he had never once, in five years, imagined Pearl Weng could make, and every single one of them went through him like current through a wire. He wanted to pick her up. He wanted to carry her up three flights of stairs in the dark. He wanted it so much that his whole body ached with it, and his hands, spread on her back, were shaking.
+
+His hands were shaking.
+
+He noticed that. The small clear part of him in the quiet room noticed it, and held it up to the light.
+
+Not from the noise. The noise was nowhere. There was no noise; there hadn't been for a long time. They were shaking from *her*.
+
+And he thought, in the middle of it, with her mouth on his: *I want you to pick me with your hands not shaking.* She'd said that in a rec room with three dead keys, about him. About the bottle. About not being the next thing he grabbed.
+
+It wasn't about him anymore.
+
+She hadn't asked. She'd grabbed. And he knew about grabbing. He knew better than anybody alive what it looked like when somebody reached for the nearest thing that made everything go quiet, and held on with both hands, and called it something else in the morning. He'd done it to her for a year. *Twenty-three.*
+
+*Next time, you ask me.*
+
+He didn't want to be the thing she grabbed at one in the morning because he'd done something to his hair. He wanted to be the thing she asked for. With her number, whatever it was. With her whole self. Clear-eyed, in daylight, as Pearl.
+
+So he slowed down.
+
+It was the hardest thing he had ever done, and he had done some hard things. He did it the way she'd taught him to bring a song down without stopping it: bar by bar. He kissed her softer. Then softer than that. He took his mouth off hers and kissed the corner of it, and her cheekbone, the right one, the bare one. Then he just held still, his forehead against hers, his eyes closed, breathing, his hands flat on her back, not moving, not holding her any tighter, not letting her go.
+
+They breathed. Both of them, hard, in the cold light, in the ticking dark.
+
+"Pearl," he said.
+
+Her eyes were closed. Her fingers were still spread on his back under his shirt.
+
+"Is this you asking?" he said. Very quietly. "Because if it is, the answer's yes. It's yes. It's been yes since a basement in Belleville. I'll say it right now, in this kitchen, I'll say it to everybody in this house. But I need to know if this is you asking me." He swallowed. "Or if it's the hair."
+
+She opened her eyes.
+
+---
+
+*Pearl.*
+
+She looked at him for a long time.
+
+At the white hair, wrecked now from her hands, standing up in every direction. At his mouth. At his eyes, very dark and very steady, an inch from hers, waiting. At the man who had just stopped. Who had been shaking with wanting her, she'd felt it, every inch of him, and had stopped, and asked.
+
+She started to laugh.
+
+It came out breathless and wrecked, half a laugh and half something else, and she put her face down against his shoulder so he wouldn't see it.
+
+"I hate you," she said into his T-shirt.
+
+"No, you don't."
+
+"No." She lifted her head. She put her forehead back against his. "It's not asking. You're right. It's —" She stopped. She made herself say it, the way she'd made herself say *I'm not okay* to Ray in a hallway at six in the morning. "It's the hair. It's three in the morning in a parlor and a bathroom with the door closed and two and a half years. It's everything I didn't do. It's not the asking." She took a breath. "I want to ask you properly. I want to — there's a number. I have a number."
+
+"A number."
+
+"I'll tell you what it is. When it's done. I promise." She closed her eyes. "It's close. It's so close, Gerard."
+
+He was quiet for a moment.
+
+Then he nodded, against her forehead. "Okay," he said. "Then I'll wait for the number."
+
+"You're very annoying when you're good."
+
+"I learned it from a drummer."
+
+She laughed again, properly this time, and he laughed too, very quietly, their foreheads together, the way they'd laughed on a piano bench in the Valley when her elbow came down on the keys.
+
+From somewhere upstairs, faint, through two floors and a stairwell, came a door opening, and Frank's voice, thick with sleep and deeply suspicious:
+
+"*Hello?* Is that the ghost? Is somebody in the kitchen?"
+
+They froze.
+
+Pearl lifted her head, and took a breath, and said, in her flattest, coldest, most perfectly level contract voice, loud enough to carry up the stairwell:
+
+"It's a reverb tail, Frank."
+
+A long silence.
+
+"...Okay," said Frank, doubtfully. The door closed.
+
+Gerard put his face in her neck and shook with silent laughter, and she held on to the back of his head with one hand and shook too, the two of them on the kitchen counter in the refrigerator light, trying not to make a sound, crying with it, like children hiding from a grown-up in the dark.
+
+When it had passed, she slid down off the counter. She took her hands out from under his shirt last of all, slowly, the way you take your hands off a drum when you want it to ring a little longer. She bent down and picked the noodle carton up off the floor and put it in his hands. She filled a glass of water at the sink, the thing she'd come down for, and drank half of it.
+
+She went to the door. She stopped there, with her hand on the frame, and looked back at him, standing in front of the open fridge with a carton of noodles, white-haired and wrecked and glowing.
+
+"Gerard."
+
+"Yeah."
+
+"It's a good color."
+
+She went up to bed.
+
+She lay on her mattress in the sewing room with her heart still going and her mouth still burning and the taste of sesame and toothpaste on her lips, and looked at the cracks in the ceiling, and for the first time in her whole life she didn't count them.
+
+Two, she thought. *It's two.*
+
+Down in the kitchen, a long time later, she heard the refrigerator door finally close.
 
 ---
 
@@ -572,7 +904,7 @@ He didn't look back. He was looking at the ocean, or where the ocean would be, t
 
 "How," she said.
 
-"Your face." He shrugged. "In the kitchen. When he asked you to cut his hair, and you said yes. And after. When you came out of the bathroom." He was quiet a moment. "I've been watching your face for five years, Pearl. It's my favorite thing to read. It's better than comics."
+"Your face." He shrugged. "In the kitchen. When he asked you to cut his hair, and you said yes. And the morning he came down to breakfast white. I've never seen you spill anything in five years." He paused. "And somebody left noodles on the kitchen floor." He was quiet a moment. "I've been watching your face for five years, Pearl. It's my favorite thing to read. It's better than comics."
 
 She didn't say anything for a while.
 
@@ -630,7 +962,7 @@ Mikey put his on and buttoned it to the top, and looked in the mirror for a long
 
 The fifth bag had a tag on it with Pearl's name, in marker.
 
-Gerard watched her take it off the rack. He was watching her face. He'd been watching her face for weeks, since a parlor at three in the morning, since a bathroom with the door closed. He couldn't seem to stop.
+Gerard watched her take it off the rack. He was watching her face. He'd been watching her face for weeks, since a parlor at three in the morning, since a bathroom with the door closed, since a kitchen at one in the morning with the refrigerator door hanging open and her hands under his shirt. He couldn't seem to stop.
 
 She unzipped the bag. She took out the jacket.
 
@@ -692,7 +1024,7 @@ He nodded.
 
 He turned back to the others, and clapped his hands, and said, "Okay. Okay. Photos. Somebody call the label, I want photos tomorrow, in here, in these," and the room broke up into noise, Frank whooping, Ray already on the phone, and he didn't look at her again for a while, because he didn't trust his face.
 
-He'd waited two and a half years. He could wait for whatever *three* was.
+He'd waited two and a half years. He could wait for a number.
 
 He was good at waiting now. He'd gotten so good at it that he'd stopped noticing it was something he was doing.
 
