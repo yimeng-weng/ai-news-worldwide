@@ -168,3 +168,19 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 
 ## 9. Still open
 - **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
+
+---
+
+## 10. Running continuity (Part One, as written)
+- **Saint Agnes Fever** (fictional): Danny Russo, bass. Recommended Pearl.
+- **Rick** (fictional): the Kearny VFW promoter. Pearl lifts his hand off her shoulder: "Let's start the way we mean to go on."
+- **The Coke on her floor tom** from Mikey, "for the next nine years."
+- **"Listen for the crash"**: Pearl hits the crash harder on the downbeat to bring Gerard back when he gets lost.
+- **The mask marks so far**: heart-monitor line (audition), unlit match (first show), sun with a line through it (*Bullets* drum tracking).
+- **Mascots**: Ray, a lion holding a sandwich. Frank, a mohawk dog (kept over his heart). Mikey, a heron with glasses (kept in his wallet). Gerard, a scruffy cat with a raincloud and a hidden sun (taped inside his road case). Pearl, an oyster with a hidden pearl, drawn by Gerard (taped inside her kick drum case).
+- **Pearl's harmony** on "Early Sunsets Over Monroeville" (fictional).
+- **Alicia** (fictional): a 14-year-old Asian girl at a Hoboken show. They traded sticks: "Don't let anybody tell you to play quieter." **Bring her back later**, maybe as a drummer in her own band by the end of the book.
+- **Kyle Brennan** (fictional): drummer of Cold Iron Union. "Pretty good for a girl." Pearl played his whole Asbury Park set after he passed out on pills. His quote afterward: "She's the best drummer in New Jersey."
+- **Clara** (fictional): a photographer, Gerard's girlfriend from October 2002. Kind, talented, not a villain. Pearl genuinely likes her.
+- **Pearl leaves home** in October 2002. Her father snaps the CD, and she catches his wrist for the first time. Her mother steps aside without a word. Pearl sleeps on the basement couch in Belleville, her fingertips touching Gerard's knuckles. Mikey sees and says nothing "for three more years."
+- **The band knows she left home but not why.** Part Three is when they learn everything.
