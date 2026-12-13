@@ -1,0 +1,166 @@
+# THE DRUM THAT NEVER TELLS — Story Bible
+*Working title. A novel about Pearl Weng, drummer of My Chemical Romance.*
+
+---
+
+## 0. Fact-check: the things you asked me to correct
+
+You said "correct me if I'm wrong." Here's what I'm confident of, what I'm not, and where the novel deliberately breaks from real history.
+
+| Your note | Real history | What the novel does |
+|---|---|---|
+| Pearl replaces Bob Bryar "and the previous drummer" | The first drummer was **Matt Pelissier** (2001–2004). **Bob Bryar** replaced him in 2004 and left in 2010. | Pearl holds the seat from the start, so neither Matt nor Bob exists in this version. |
+| Ray "was doing the drumming thing in another band" before MCR | Ray Toro has always been a **guitarist**: the lead guitarist and the band's musical backbone. The drummer friend in the real story was Matt. | Ray stays on guitar. Keep the idea that Ray is the one who breaks the ice. |
+| Two guitarists already in place when Pearl arrives | **Frank Iero** joined in 2002, after the band had already started (he came from Pencey Prep). | You're compressing time so Frank is at the audition. That's fine for a novel; just know you're doing it. |
+| Gerard's drinking and drugs, "about 1.5 years" | Close. Gerard has talked publicly about heavy drinking and anti-anxiety pills from roughly the *Bullets* era into the *Three Cheers* era (about 2002–2004), suicidal thoughts during that time, and getting sober around 2004. | Keep the shape. **I'm not confident cocaine is part of his own public account**, and I don't know of a real "17 days." Both are fine as fiction, but they're your invention, not his biography. |
+| Labels / manager | *Bullets* was on **Eyeball Records** (2002). They signed to **Reprise** (a Warner label) in 2003. **Brian Schechter** was their manager in the early years. | Pearl negotiates the Reprise deal with Brian. |
+| *Famous Last Words* video accident | The video was shot around the turn of 2006/2007. **Gerard badly hurt his ankle and Bob got serious burns on his leg.** Some dates were affected, but Bob kept playing. | Pearl takes Bob's place in the accident: burns on the inside and outside of her **left forearm**. In this version she **can't** continue the tour. That's the novel's biggest break from history, and it's a good one. |
+| Gerard's comic | It became **The Umbrella Academy** (Dark Horse, 2007, art by Gabriel Bá; it won an Eisner). Gerard studied at the **School of Visual Arts** in NYC and had published a comic as a teenager. | Early on, Pearl watches him draw "the superhero thing with no name yet." Readers will know what it becomes. |
+| "Maxine Minx" | The character Maxine Minx from *X* / *MaXXXine* (Ti West, Mia Goth). | Use her as a tone reference: ambition as a survival instinct. |
+
+> ⚠️ **One real-life collision to decide on:** Gerard married **Lindsey Ballato (Lyn-Z of Mindless Self Indulgence)** in September 2007, which falls in the middle of Pearl's injury and absence, when you want Gerard to realize his feelings. My recommendation: make Gerard's girlfriend in this book a **fictional** woman, and let this be an alternate universe where that real marriage doesn't happen. Don't write a real person as an obstacle in a love story.
+
+---
+
+## 1. Real-people guidelines (short version)
+
+This is real-person fiction. A few choices will keep it strong and fair to the real people:
+- **Use their public selves**: the music, the interviews, the documented eras. Invent the private moments, but keep them consistent with who they've shown themselves to be.
+- **Write the romance tenderly, not explicitly.** Kissing, holding, falling asleep tangled together, the morning after. Cut away at the bedroom door. Readers of this genre want *longing* more than anything, and longing is what you're best at in your notes.
+- **Gerard's addiction is his real story.** Write it with dignity: he's sick, not pathetic. Pearl never pities him, and that's why it works.
+- **Other real partners stay offstage.** Don't write the other guys' real-life partners.
+
+---
+
+## 2. Pearl Weng
+
+**Born** 1981 (20 when the band forms; Gerard is 24, Ray 24, Mikey 21, Frank 20).
+**Background**: Chinese-American, possibly mixed (your call), only child, raised in a quiet, well-off North Jersey suburb. Dad is the breadwinner, successful and violent. Mom gave up a career running a team of 30–40 people to marry and have Pearl.
+
+**The wound, in one sentence:** Her father beat her "to make her tough, like a son," and her mother looked at her as the reason her own life ended. Pearl absorbed both: *you should have been a boy* and *you should not have been at all.*
+
+**What she did with it:** She refused to cry to God about it. She turned it into **fuel**. Pain becomes rage, rage becomes discipline, discipline becomes ambition. She wants to be bigger than her history, big enough that it becomes one small chapter of her.
+
+**Core belief (and the thing the book breaks open):** *My pain belongs to me. Nobody needs to know. I'm proud of what I survived; it's why I'm here.* Her arc isn't learning she's weak. It's learning that letting people carry something with you isn't the same as being carried.
+
+**Music**
+- **Drums**: found them in a middle-school band room. *Drums can be hit as hard as you want and they never tell anyone.* Self-taught at first, then obsessive. Clubs, fill-in gigs, the "who's the girl" whisper in Jersey basements.
+- **Piano**: forced on her as a child (along with ballet). She hated it. **Except for one piece**: Sakamoto's *Merry Christmas, Mr. Lawrence*, which she taught herself. It's the only thing she plays on piano by choice. *(Key motif: see §6.)*
+- **Influences**: Misfits (Jersey's own), Iron Maiden, Bowie, Pink Floyd, the Beatles, Sakamoto. She *argues* about all of them. She thinks *The Wall* is overrated and will die on that hill with Ray.
+- **Voice**: a genuinely great singing voice she barely uses. A few harmonies and one or two lead moments across the books.
+- **Education**: enrolled part-time in a college music/audio program, paying tuition with gig money and a job at a record store. She drops out when the band takes off. *This matters later.*
+
+**Look**
+- **狼尾 / 鱼头**, a wolf-cut mullet, black.
+- A **black cotton face mask** (口罩), common back home but strange in 2001 New Jersey. It usually hangs off one ear. Before a show she pulls it up and **draws on it with a silver paint pen**: a different mark every night. A secret ritual.
+- *Three Cheers* era: invents her own **blood-scar makeup over her left eye**. It becomes iconic, and girls copy it at Warped Tour.
+- 眼神 / 气势: a stare that makes grown men in clubs lower their voices.
+
+**How she operates**
+- Rational to the point of coldness. Reads contracts for fun. Remembers every promoter's name.
+- **The band's diplomat and negotiator.** The guys say what they want the record to *feel* like; Pearl turns that into clauses. Brian Schechter learns quickly that if Pearl says "no," the label should start over.
+- When she speaks, the room listens. Not loud, just certain.
+- Doesn't break down. Ever. (Until she does.)
+
+---
+
+## 3. The band, through Pearl's eyes
+
+**Gerard** is the same fire she has, pointed in a different direction. He bleeds outward; she burns inward. He's touchy, impulsive, sensitive enough to *feel* when something's wrong with her even when she's perfectly calm. She asks to watch him draw: *"Because you look serious about it. I like watching you be serious."* That's the first crack in his chest. She draws a **mascot for each member**, untrained and funny, and Gerard loves his so much he tapes it inside every tour case.
+
+**Ray** is her co-pilot. The two adults in the van. They have a whole language of glances: *you handle him, I'll handle the promoter.* He's the first to say "she's like a second Gerard," and the first to realize she isn't. She's the opposite. They fight about Maiden vs. Floyd. He's the one who says, *"Gerard, let go of her, I need her for ten minutes."*
+
+**Frank** is chaos and loyalty. Calls her "my angel," completely unironic. Jokes "are you trying to steal Pearl from me?" at Gerard, which is funny until it isn't. He's the first to physically step between Pearl and her father.
+
+**Mikey** is the quiet one, and her favorite secret friend. Dry humor, comfortable silences, sharing headphones on the bus. **He knows his brother better than anyone, and he sees it first**, long before Gerard or Pearl do. He never says anything directly. He just starts leaving the seat next to Gerard open for her.
+
+**Brian Schechter (manager)**: respects her early, maybe a little afraid of her. Becomes her mentor in the business side, which seeds her later career.
+
+**Other bands**: the fictional Jersey band **Saint Agnes Fever** (who recommend her), plus the real scene around them: the Warped Tour circuit, the basement shows. A recurring fictional rival drummer who says "female drummer" like it's a disability, and gets humbled.
+
+---
+
+## 4. The romance: beat sheet
+
+The rule of the book: **their bodies know before their heads do.** Touch comes first, naming comes last.
+
+1. **The click (Ch. 1).** Gerard thinks *I like her* at the audition and tells nobody.
+2. **Easy closeness.** Gerard hugs and climbs over everyone; with Pearl it's different. He goes *still* around her. Falls asleep on her shoulder in the van. She lets him, which she lets no one do.
+3. **The drawing nights.** She watches him draw the nameless superhero book. They talk until 4 a.m. about everything. The band sees, says nothing (except Frank).
+4. **The girlfriend.** Gerard dates someone (fictional). Pearl is fine. Pearl is *completely* fine. Mikey watches her be fine.
+5. **The dark year (addiction).** He says *"don't come near me, I smell like shit, I'm disgusting."* She sits down next to him anyway, forehead to his temple: *"You're going to be okay."* She holds him through the night he tells her, and only her, that he wants to die. **Craft note:** keep the tenderness here (forehead kisses, holding, hands) but save the *first real kiss* for when he's sober. Then it's a choice, not a symptom, and it hits ten times harder.
+6. **Sobriety.** The brutal early days of withdrawal. He's cruel once, says something unforgivable, and she doesn't leave. The first kiss happens afterward, clear-eyed, and then they both pretend it didn't. 暧昧 at full strength.
+7. **Her family crisis (§5, Part III).** He finally sees her break, and for once he's the one holding her.
+8. **The fire.** She's gone from the tour. He turns around on stage, sees someone else behind the kit, and that's when he knows.
+9. **The phone call.** On tour, he calls her at 3 a.m. She can't drum. She plays *Merry Christmas, Mr. Lawrence* on the piano for him **with one hand**, the right one, her left arm still in bandages. He cries in a hotel stairwell.
+10. **Return.** He doesn't confess with words. He says it with a drawing.
+
+---
+
+## 5. Structure: five parts, one per era
+
+### PART ONE — *Bullets* (2001–2002)
+- **Ch 1 — Count In.** Saint Agnes Fever recommends Pearl. The audition in a Belleville basement. The music-taste moment. *Skylines and Turnstiles*. The song falls apart because nobody can keep playing. *(Drafted: see `chapter-01.md`.)*
+- **Ch 2 — Before.** Flashback: the band room, the father, the mother's sentence (*"If it weren't for you…"*), sneaking out to play in clubs at sixteen.
+- **Ch 3 — The Van.** First shows. Club owners asking who the girl is. A promoter tries to pay her less than the others, and Pearl does the band's first negotiation without raising her voice.
+- **Ch 4 — No Name Yet.** The first drawing night. The mascots.
+- **Ch 5 — Eyeball.** Recording *Bullets*. Pearl sings a harmony nobody planned.
+- **Ch 6 — Jersey Basements.** The scene, the rival drummer, the first time a girl in the crowd holds up drumsticks.
+
+### PART TWO — *Three Cheers* (2003–2004)
+- The major labels come calling. **Pearl and Brian run the Reprise negotiation**: creative control, the band's say on the producer, terms nobody expected a 22-year-old to fight for.
+- Gerard's spiral: drinking, pills, a show he can barely finish. Pearl hates it more than anyone, because she's seen what alcohol does to a man.
+- The night he tells her he wants to die. She stays up with him. She tells **no one**, which later becomes a fight with Ray.
+- Getting sober. The withdrawal days. The first kiss.
+- The **blood-scar makeup** and the vampire-era magazine covers. Girls at Warped Tour drawing scars over their eyes. Interview requests flood in: "What's it like being a *girl* in a punk band?" She starts answering a different question.
+
+### PART THREE — *The Black Parade* (2005–2007)
+- Fame at full size. Pearl is everywhere, both a symbol and a target.
+- **The family returns.** A homecoming Jersey show: her father appears backstage, or her mother gives a magazine a story about her "ungrateful daughter." Pearl tries to handle it alone, as always. **The guys find out everything.** Frank physically blocks her father. Ray: *"You go through all of us first."* Mikey sits with her on the floor of a storage room in silence for an hour. Gerard: *"You've been holding us together for five years. Let us hold you for once."*
+- She admits, for the first time, that her pain doesn't *have* to belong only to her.
+- **The fire.** The *Famous Last Words* shoot. Gerard's ankle. Pearl's left forearm, burned inside and out.
+- Hospital. She's calm, terrifyingly calm. She tells them the tour has to go on without her. Gerard, a very sensitive person, knows the calm is the worst sign of all.
+
+### PART FOUR — *Without Drums* (2007–2009)
+- The darkest part of her life, worse than childhood, because back then she could *do* something. Now she can't even hold a stick.
+- **"What am I without drums?"**
+- Skin grafts, physical therapy, the ugly arithmetic of recovery.
+- She goes back to finish the degree she dropped: audio production, the business she already ran for the band without a title.
+- Gerard on tour, falling apart in a new way. The phone call and the one-handed Sakamoto. He knows now.
+- Pearl starts producing small Jersey bands. Then a call comes: someone saw an old interview where she explained the band's sound, and wants her on a production.
+
+### PART FIVE — *Danger Days* (2009–2010 →)
+**Lucky real-history detail:** in real life, the drum seat went **empty in 2010**. The band went into *Danger Days* without a permanent drummer. That's the perfect door for Pearl to walk back through.
+- She returns first as **co-producer**, the woman who always knew what the band should sound like.
+- One night, alone in the studio, she sits behind the kit. Her left arm is weaker now and scarred. She rebuilds her grip and changes her technique. She plays.
+- She ends up doing both: producer and drummer.
+- Gerard and Pearl stop pretending.
+- **Final image**: a magazine cover line years later. Not "the greatest *female* drummer." Just: **"one of the greatest drummers in rock history."**
+
+---
+
+## 6. Motifs
+
+- **The mask.** Hides her face (口罩) → she draws on it, a private language → the scar makeup, a mask turned outward for the world → a **real scar** she can't take off → the final scenes, barefaced. The fake scar over her left eye foreshadows the real one on her left arm.
+- **The piano.** The instrument her parents forced on her. *Merry Christmas, Mr. Lawrence*, the one piece she chose. In that film **Bowie and Sakamoto** (her two gods in one frame) share a scene about tenderness breaking through a wall. She plays it for Gerard when she can't drum: reclaiming the thing they made her do, as a gift to someone she chose.
+- **"Drums never tell."** Her first lesson about drums, and what she unlearns. The band is the first thing in her life that *tells*, that says out loud *we're here*.
+- **Hands.** Drumsticks, Gerard's ink-stained hands, her burned arm, hands held in the dark.
+- **Mascots.** Her silly drawings for each member, which keep reappearing (taped in road cases, a tattoo someday?).
+
+---
+
+## 7. My recommendation on your open questions
+
+**Does she come back as a drummer or a producer?** Both, in that order. Producer first proves she's more than drums, which answers "what am I without drums?" Then she returns to drums because she *chooses* to, not because it's the only thing she has. That's how you get both endings you wanted: the strong independent woman with a career, *and* one of the greatest drummers in rock history.
+
+**When does Gerard realize?** On stage, the first show without her, when he turns to the drum riser out of habit and someone else is there. Then the phone call with the one-handed piano confirms it. He doesn't tell her until Part Five.
+
+**Does she forgive her family?** No. And the book doesn't punish her for it. Her peace comes from the family she chose, not the one she was born into.
+
+---
+
+## 8. Questions only you can answer
+1. **Heritage**: Chinese? Taiwanese? Mixed with what? This affects the language her parents use when they fight.
+2. **POV**: Mostly Pearl (close third person) with occasional Gerard chapters? That's what `chapter-01.md` does.
+3. **Ending**: Do Gerard and Pearl end up together openly, or keep it private from the world?
+4. **Title**: Working title *The Drum That Never Tells*. Alternatives: *Count In*, *Pearl*, *Black Parade, Silver Pen*.
