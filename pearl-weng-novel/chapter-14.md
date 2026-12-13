@@ -912,7 +912,7 @@ She didn't say anything for a while.
 
 "The folder."
 
-"I keep a folder." She'd never told anybody about the folder. Not even Gerard. Especially not Gerard. "Every interview. Two columns. Who asks me about the drums. Who asks me who I'm dating." She looked down at her knees. "When drums pass dating, I'll ask him. That's the deal. That's — I need to walk into it as the drummer. Not as his. Not *also*. Me."
+"I keep a folder." She'd told Gerard about the folder once, on a piano bench in the Valley, the night she said *not yet*. She'd never told anybody what she meant to do when it flipped. Not even Gerard. Especially not Gerard. "Every interview. Two columns. Who asks me about the drums. Who asks me who I'm dating." She looked down at her knees. "When drums pass dating, I'll ask him. That's the deal. That's — I need to walk into it as the drummer. Not as his. Not *also*. Me."
 
 Mikey thought about that for a long time. Mikey always thought about things for a long time.
 
