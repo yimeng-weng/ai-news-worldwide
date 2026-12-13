@@ -264,7 +264,7 @@ Not because they didn't care. She'd seen their faces: they cared. Because they u
 
 She lay on the couch cushions with the snow against the windows and the furnace ticking, half under a blanket that wasn't hers, next to a boy who threw up and then flew. She was twenty years old, and she thought she might have just found the first place in her life where she was allowed to be exactly as much as she was, and not one word more.
 
-Across the basement, under his own arm, Gerard was awake too. She could tell by his breathing. Neither of them said anything.
+Beside her, under his own arm, Gerard was awake too. She could tell by his breathing. Neither of them said anything.
 
 After a while, very quietly, so quietly she almost didn't hear it, he said into the dark:
 
