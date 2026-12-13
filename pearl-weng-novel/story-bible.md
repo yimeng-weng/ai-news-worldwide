@@ -186,3 +186,16 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 - **Clara** (fictional): a photographer, Gerard's girlfriend from October 2002. Kind, talented, not a villain. Pearl genuinely likes her.
 - **Pearl leaves home** in October 2002. Her father snaps the CD, and she catches his wrist for the first time. Her mother steps aside without a word. Pearl sleeps on the basement couch in Belleville, her fingertips touching Gerard's knuckles. Mikey sees and says nothing "for three more years."
 - **The band knows she left home but not why.** Part Three is when they learn everything.
+
+## 11. Running continuity (Part Two, as written)
+**Part Two chapters so far:** 6 The Room Upstairs · 7 The River
+- **Pearl's room**: above a laundromat on Kearny Avenue, $350 a month, 11×14 feet. The dryers hum from 6 a.m. to 10 p.m. Gerard gave her the paper moon lantern, and the oyster hangs over her mattress. It's the first lock that only she has the key to.
+- **Brian Schechter** (real, kept positive) makes her the band's negotiator: "You read everything. You tell me the numbers."
+- **Fictional label people:** Marty Kessler ("I'll wear one the day you do"), Dan Hollister (Reprise A&R; "the harmony on 'Early Sunsets'"), Patricia Lowe (Reprise business affairs, first woman in her department in 1979, a mirror of Pearl's mother), and Eli Sandler (the band's lawyer; "Kearny Public Library").
+- **The session-musician clause**: no session player without the unanimous written consent of all five members. Patricia Lowe wrote it in her own hand, and Pearl initialed it "P.W." **This pays off after the fire.**
+- **"The list"**: Pearl's running count of moments that weren't the right moment to speak up about Gerard's drinking.
+- **The river (Ch 7)**: Hoboken, Fourth and Sinatra, 4 a.m., in the rain. Gerard panics and hyperventilates. Pearl gives him her hands, tries counting, holds his face and calls his name, and then **the comfort kiss**, mouth to mouth, breathing out slowly into him until he holds the breath and his shaking dies "like a cymbal." Then foreheads together, counting breaths. **Gerard's side**: the noise stopped for the first time without a bottle, and that terrifies him, because he knows he grabs at anything that makes the noise stop. He folds it away. **Pearl's side**: the first thing she ever did without counting. Her hands shake. She would do it again "every time." It goes on the pile she can never examine. **The next day they call it "air,"** and neither believes it. The sober kiss later is the first one they both *choose*.
+- **The roof in Shanghai** at age eight: "I want them to hear me first." Gerard almost asks why, then doesn't.
+- **"Every time"**: Pearl's promise that he can call her any hour and she'll come.
+- **The orange bottle** is in her milk-crate drawer, next to the contract.
+- **Pearl promised not to tell** anyone about Gerard. She called Mikey and hung up. Clara: "He called you. Not me." / "He talks about you. I used to think it was just the band."
