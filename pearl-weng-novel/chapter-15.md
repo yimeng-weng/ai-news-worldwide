@@ -122,6 +122,8 @@ He'd thought about that on the drive in. He'd almost said something. He hadn't.
 
 The set was a black stage. That was all. A floor painted black, a black void all around it, and in the void, everywhere, the fire. They'd built it out of steel: tall columns, and long low bars set into the floor like gutters, and walls of pipe with rows of holes in them, all of it plumbed to tanks of gas outside in the loading dock, all of it running back along black-taped hoses to a board in the corner where a tall gray-haired man named Walt — another Walt, Gerard thought, the world was full of Walts — stood with his hand on a row of switches and his eyes on everything.
 
+At the very front of the stage, for Gerard, they'd built a black platform four feet high, like a pulpit, like a drum major's podium, so that he'd stand above the band and the fire would go up behind him. One of the floor bars ran along the foot of the drum riser, on the left, three feet from Pearl's hi-hat.
+
 There were extinguishers everywhere. Gerard counted them, because he knew who'd asked. Twelve. Red cylinders at the base of every column, and two men in fireproof suits standing in the dark at the edge of the stage, and a fire marshal from the city with a clipboard, and a medic in the corner with a kit the size of a suitcase.
 
 "All handled," said Brian, at his elbow, a little smugly. "Tell her I said so."
@@ -208,71 +210,43 @@ They did the song nineteen times.
 
 That was what she would remember afterward. Not the fire, not at first. The number. *Nineteen.* She'd kept count, because she always kept count, because counting was the thing her hands did while the rest of her did everything else.
 
-The first take was a disaster. Nobody knew where to stand. Frank walked into a camera. Ray couldn't hear the playback over the roar of the walls and came in a bar late. Gerard sang the whole thing with his eyes shut and wandered so far stage right that he nearly walked into a floor bar, and the man in the fireproof suit stepped out of the dark and put a gloved hand flat on his chest and steered him back, and Gerard opened his eyes and said, "Oh. Thanks, man," and the whole crew laughed.
+The first take was a disaster. Nobody knew where to stand. Frank walked into a camera. Ray couldn't hear the playback over the roar of the walls and came in a bar late. Gerard sang the whole thing with his eyes shut and nearly walked off the front of his platform, and the man in the fireproof suit stepped out of the dark and put a gloved hand flat on his back and steered him away from the edge, and Gerard opened his eyes and said, "Oh. Thanks, man," and the whole crew laughed.
 
 By the fifth take, they had it. By the tenth, it was beautiful.
 
 They weren't really playing. That was the thing about videos. The song came out of huge speakers at the edge of the stage, the real song, the one from the ballroom in the hills, and they played along on top of it. Mimed, really. But nobody in this band had ever known how to mime. They played it for real, full force, every take, the way they did on stage. Pearl played her actual kit, actually hitting it, with Hector's microphones turned off and the playback blasting, so that what you heard was the record and what you saw was her, playing it, live, as hard as she could.
 
-It was a big song. The biggest on the record. The one where the Patient finally stops being afraid. It built and built and built, and at the end it broke wide open, all of them at once, and Gerard at the front of the stage with his arms out, and the walls of fire going up behind them on the last chorus, all at once, *whump*, from the floor to the ceiling, with that roar you felt in your chest.
+It was a big song. The biggest on the record. The one where the Patient finally stops being afraid. It built and built and built, and at the end it broke wide open, all of them at once, and Gerard up on his platform at the front with his arms out, and the walls of fire going up behind them on the last chorus, all at once, *whump*, from the floor to the ceiling, with that roar you felt in your chest.
 
 It was the most alive she had ever felt.
 
-She couldn't explain it, then or later. The heat on her face. The light, orange and gold and moving, so that everything on that stage looked like it was underwater in a burning sea. The four of them in front of her in their black burned uniforms, silhouetted against the flames, Ray's hair, Frank's shoulders, Mikey planted like a tree. Gerard at the very front, white-haired, with his arms out, singing into a wall of fire as if he wanted it, as if he'd walked through worse and was daring it.
+She couldn't explain it, then or later. The heat on her face. The light, orange and gold and moving, so that everything on that stage looked like it was underwater in a burning sea. The four of them in front of her in their black burned uniforms, silhouetted against the flames, Ray's hair, Frank's shoulders, Mikey planted like a tree. Gerard at the very front, up on his black platform, white-haired, with his arms out, singing into a wall of fire as if he wanted it, as if he'd walked through worse and was daring it.
 
 And every take, at the bridge, he turned around.
 
-Every single take. He turned around at the mic, in the firelight, and found her on the riser, and she nodded. *Here.*
+Every single take. He turned around on the platform, in the firelight, and found her on the riser, and she nodded. *Here.*
 
 And every take, he grinned.
 
 *Eleven days*, she thought, on the seventh take. On the twelfth. On the fifteenth. *Ten. Nine.* She didn't care about anything. She was happier than she had ever been in her life.
 
-It was hot.
+It was hot. Of course it was hot. The heat came across the stage on every chorus like a hand pressed flat against her face. Between takes, they gave everyone water. The medic came around with a spray bottle and misted their faces. The makeup woman touched up Pearl's scar, which kept running. Ray took off his jacket between takes and stood in the cold air at the edge of the stage, steaming. Frank lay flat on his back on the concrete off-set with his arms out and said he was a starfish.
 
-She noticed that the way you notice weather. It was hot on her left side, where the wall was, even moved back two feet. The heat came across the stage at her on every chorus like a hand pressing against her arm and her cheek. She'd been in hot rooms before. She'd played Warped Tour in Texas in August with the mask on. She'd nearly passed out on day seventeen. Hot was just a number. You kept time through it.
+Pearl watched the fire the way she watched everything. Between every take she looked at Walt, at his hands on the board. She looked at the men in the silver suits. She looked at the floor bar that ran along the foot of her riser, on her left, a long steel gutter three feet from her hi-hat, and watched it go up on every chorus, knee-high, blue and then yellow, and drop again, clean, exactly where it was supposed to. She'd measured it with her eyes on the first take and it hadn't moved an inch since.
 
-Between takes, they gave everyone water. The medic came around with a spray bottle and misted their faces. The makeup woman touched up Pearl's scar, which kept running in the heat. Ray took off his jacket between takes and stood in the cold air at the edge of the stage, steaming. Frank lay flat on his back on the concrete off-set with his arms out and said he was a starfish.
+It was fine. It was all fine. They'd done this a hundred times. They had people for this.
 
-Pearl didn't take her jacket off. She'd have had to unbutton both rows. She didn't want to break the thing she was in, the long bright line of it, the count. She drank her water and went back to the throne.
-
-Take sixteen. Seventeen.
-
-Her left forearm was hot. Hotter than the rest of her. She noticed it the way you notice a sound in another room. The jacket was heavy black wool with a synthetic lining, and the left sleeve, the side that faced the wall, had gone stiff and very hot against her skin, and on the last chorus of take seventeen she thought she smelled something, faintly, under the gas and the smoke machine, like a hair dryer left on too long.
-
-She looked down at her sleeve. It looked fine. It looked like it had come out of a fire, because it was supposed to.
-
-"Okay," said the director, over the speakers. "That was gorgeous. Two more. Just two more and we've got it. Walt, can we get the walls up a hair earlier on the last chorus? I want the light on Gerard on the downbeat."
+"Okay," said the director, over the speakers, after the eighteenth take. "That was gorgeous. Last one. Let's make it the one. Walt, can we get the walls up a hair earlier on the last chorus? I want the light on Gerard on the downbeat."
 
 "I can give you a bar," said Walt.
 
-Take eighteen.
-
-It was hotter. She felt it. On the last chorus the wall went up a bar earlier, and the heat came across the stage and leaned on her whole left side, and her arm, inside the sleeve, went from hot to something else. A deep, bright, singing pressure, all along the inside of her forearm, from the wrist almost to the elbow.
-
-She kept playing.
-
-She'd kept playing through worse. She'd kept playing at eleven years old with her father's handprint on the back of her leg. She'd kept playing in a club in Jersey City at sixteen with a cracked rib. You kept time. That was the job. That was the one thing she had always, always been able to do, no matter what was happening to the girl in the corner: keep the time steady, so everybody else could hold onto it.
-
-The take ended. The walls dropped. The cold came back in.
-
-She looked at her sleeve.
-
-It looked fine.
-
-She flexed her left hand. It hurt, a bright hot ache all through the forearm, like a bad sunburn, like she'd leaned on a stove. It wasn't anything. It was a sunburn. Two more takes and they'd be done, and she'd put ice on it in the hotel, and in eleven days she'd be at a piano.
-
-"One more," said the director. "Last one. Let's make it the one."
-
-Gerard turned around at the mic and looked at her.
+Gerard turned around on his platform and looked at her across the dark stage.
 
 "You good?" he called. Over the hum of the playback speakers, in the dark between takes. He looked happy. He looked like a man who'd been told *Christmas*.
 
 "Good," said Pearl.
 
-That was what she said. *Good.* Not *okay*. She'd promised never to say *okay* when it wasn't true. She hadn't said okay.
-
-She would think about that word for a long time.
+It was true. She had never been better in her life.
 
 Take nineteen.
 
@@ -282,55 +256,51 @@ Take nineteen.
 
 He turned around at the bridge.
 
-He always turned around at the bridge. It was the best part of every take. He came to the end of the second chorus, and the song dropped out underneath him into the long held breath before it broke open, and he turned around at the mic, in the orange light, with the heat on his back, and looked for her.
+He always turned around at the bridge. It was the best part of every take. He came to the end of the second chorus, and the song dropped out underneath him into the long held breath before it broke open, and he turned around on the platform, four feet up, in the orange light, with the heat on his back, and looked for her.
 
-She was there. Of course she was there. On the riser behind him, a little to the left, where she always was, where she'd been every night for five years. Sticks up. Face lit gold by the fire. The open red line through her eye.
-
-She was playing. She was keeping perfect time. She was looking at him.
+She was there. Of course she was there. On the riser behind him, a little to the left, where she always was, where she'd been every night for five years. Sticks up. Face lit gold. The open red line through her eye.
 
 She nodded. *Here.*
 
-And her left arm was on fire.
+And then she smiled at him. Not the small nod. The other thing. The thing from the makeup trailer, warm and lit and almost shy, all the way up to her eyes. *Christmas.* Right there, in the middle of a take, in front of six cameras, just for him.
 
-He didn't understand it. That was the first thing. He saw it, and he didn't understand it, the way you see a word in a language you don't speak. There was fire on her arm. Not the set fire, not the walls, which were behind her and to the left and going up now on the last chorus, a bar early, the whole huge roaring sheet of them. A small fire. A separate one. Low and bluish and then yellow, crawling along the underside of her left sleeve, from the cuff toward the elbow, where the jacket faced the wall.
+He'd remember that for the rest of his life. That it was the last thing. That for one second, at the bridge of take nineteen, she was smiling at him.
 
-And she was playing.
+Then the floor bar at the foot of her riser made a sound.
 
-Her left arm was coming down on the hi-hat. Up. Down. In time. Perfect time. The sleeve was burning, and the arm inside the sleeve was coming down on the hi-hat on every eighth note, exactly, without a flicker, without a single beat dropped, and her face, above it, in the firelight, was completely calm.
+Not the *whump*. He knew the *whump* by now; he'd heard it a hundred times that day. This was something else. A crack, sharp, metallic, like a stick breaking, and then a hiss, loud enough to hear under the playback, a long tearing hiss like a tire letting go. And out of the floor, at the end of the bar nearest her hi-hat, where the hose met the steel, came fire.
 
-Completely blank.
+Not knee-high. Not blue. A sheet of it, yellow and white, man-high, *more*, boiling up out of the floor and rolling sideways across the riser toward her, the way a wave comes in sideways across a beach. It happened so fast. It happened in the space between one beat and the next.
 
-He knew that face.
+He saw her see it.
 
-He'd seen it in a dressing room in Newark, against a cinderblock wall. He'd seen it at a mirror with fourteen black stitches. She'd told him where she learned it. In a corner by a kitchen table, at five years old, with the newspaper pages turning behind her. *The bottom of the pool.*
+He saw her face go from smiling to something else in a quarter of a second. And he saw her do the only thing a body can do when fire comes at its face. Her left arm came up. Fast. Across her face, the stick still in her hand, her palm turned out. Not hitting. Not pushing. Just up. Between her face and it.
 
-She was at the bottom of the pool. She was burning, and she'd gone down there, where it didn't touch her, and she was keeping time.
+The same way her hand had gone up in a dressing room in Newark, against a cinderblock wall.
+
+The fire went over her arm.
+
+It was there and then it was gone, a second, less, rolling up and over and past her into the dark at the back of the riser, and Walt's voice was already roaring something from the board. But her sleeve was burning. The whole left sleeve of her black uniform, from the cuff to the elbow, was burning, yellow, and she was on her feet, the throne going over behind her, the stick gone, beating at her arm with her right hand and backing away into the cymbals, and he heard her. Over everything. Over the playback and the hiss and the roar.
+
+He heard Pearl Weng scream.
 
 He was already moving.
 
-He didn't decide to. He'd think about that later, in a hospital hallway: that his body had moved before he had, the way hers moved in Newark when the hand came toward her face. He dropped the mic. He heard it hit the stage, a huge amplified thud through the monitors, under the roar. He went for the riser.
+He didn't decide to. He'd think about that later, in a hospital hallway: that his body had moved before he had, the way hers had moved in Newark when the hand came toward her face. He didn't look down. He didn't think about the platform, or the four feet of dark between him and the stage, or the steel housing of the floor bar at the bottom of it. He didn't think about anything at all. He had never in his life been so afraid. Not on a bench by the Hudson with the skyline full of a gap. Not on a gravel lot in North Hollywood. For five years, every time he turned around, she'd been there, nodding. And he had just turned around, and she was on fire.
 
-The riser was eight feet back and two feet up. Between him and it, along the stage, ran one of the low floor bars, the long gutter of flame, knee-high. He didn't go around it. He jumped it.
+He jumped.
 
-He came down on the edge of the riser with his right foot, wrong, on the edge of the step, and felt his ankle go over sideways under him with a sound inside his body like a stick breaking. The pain came up his leg like a white wire. He didn't care. He fell forward onto his knees on the riser, onto the black carpet beside her kick drum, and he was shouting her name.
+He came down off the platform with his whole weight on his right foot, onto the edge of the steel housing, and felt his ankle fold over sideways under him with a sound inside his body like a stick breaking. The pain came up his leg like a white wire. He went down on one knee on the black stage.
 
-"*Pearl!*"
+He didn't care. He got up. He didn't know how. He went across the stage on a foot that wouldn't hold him, half running and half falling, and up onto the riser, onto his knees on the black carpet beside her kick drum, and grabbed her.
 
-She didn't hear him. The playback was too loud. The walls were too loud.
+The man in the silver suit got there in the same second, from the other side. A red cylinder. A white explosion of powder, cold, everywhere. Her sleeve went out.
 
-He grabbed her left wrist.
+Gerard had her left wrist in his hand. He was holding her arm out, away from her body, away from her face, and she was staring at it, and he was shouting her name.
 
-Her arm stopped.
+"*Pearl. Pearl.* Look at me. Don't look at it. Look at me."
 
-The hi-hat stopped. Mid-bar. For the first time in nineteen takes, in five years, in every show he'd ever played with her, Pearl Weng missed a beat.
-
-She looked down at him. At his hand on her wrist. And then, finally, at her sleeve.
-
-He watched her see it.
-
-He watched her come up. Up from the bottom of the pool, all at once, all that long way of water, in one second. He watched it reach her face.
-
-She screamed.
+She looked at him.
 
 ---
 
@@ -338,17 +308,21 @@ She screamed.
 
 Afterward, she would remember it in pieces, like a song heard through a wall.
 
+The hiss. She'd heard it before she saw anything. A wrong sound under the music, the way she'd hear a cracked cymbal from across a club, and her head had already started to turn toward it when the light changed.
+
+Her arm going up. She hadn't decided that. Her body had done it on its own, the way it had once against a cinderblock wall. Later, a doctor would look at her face, at the unburned skin of her cheek and her left eye, with the painted scar still running down it in the heat, and say *your arm took that for you. You'd have lost the eye.*
+
 The scream. Her own. She'd never heard herself make that sound. She hadn't known she could.
 
 Walt's voice, enormous, over everything, a voice like a foghorn: "*KILL IT. KILL IT. ALL OF IT. NOW.*" And the walls going down, all at once, *whump*, and the dark coming in, and the roar stopping so suddenly that the silence rang.
 
-A man in a silver suit, out of nowhere, on the riser, a red cylinder, a white explosion of powder, cold, everywhere, in her face, in her mouth, on her arm. The smell. She would never forget the smell. Wool and plastic and something underneath it that she would not let herself name.
+The white powder, cold, in her face, in her mouth, on her arm. The smell. She would never forget the smell. Wool and plastic and something underneath it that she would not let herself name.
 
 Gerard. Gerard on his knees beside her kick drum with his hand around her wrist, holding her arm out and away from her body, away from her face, his face white under the white hair and the extinguisher powder, saying her name over and over, *Pearl, Pearl, Pearl, I've got you, I've got you, don't look, don't look at it, look at me.*
 
 She looked at him.
 
-The medic. A woman with short gray hair and very fast hands, kneeling on her other side, cutting the sleeve away with heavy scissors, cutting it from the cuff to the shoulder in one long pull. *Water. I need water. Cool water, not ice, not ice, somebody get me the jugs. Somebody get me a hose.*
+The medic. A woman with short gray hair and very fast hands, kneeling on her other side, cutting what was left of the sleeve away with heavy scissors, cutting it from the cuff to the shoulder in one long pull. *Water. I need water. Cool water, not ice, not ice, somebody get me the jugs. Somebody get me a hose.*
 
 Water. Pouring over her arm. Cold. So cold. The relief of it was so huge that she made a sound she didn't recognize either.
 
@@ -384,6 +358,8 @@ Hector was at the edge of the riser, on his knees, holding her sticks. She'd dro
 
 She'd never seen Hector cry.
 
+Behind him, at the end of the floor bar, Walt was down on one knee in the dark with a flashlight, looking at the fitting where the hose met the steel, and saying, over and over, very quietly, to nobody, "It passed. It passed this morning. I checked it myself. It passed."
+
 "Gerard," said Ray suddenly. "Gee. Your foot."
 
 Gerard didn't look down. "It's fine."
@@ -394,11 +370,11 @@ Gerard didn't look down. "It's fine."
 
 She looked down at his foot, finally, over the edge of the riser. His right ankle, in its black boot, at an angle that made her stomach turn over.
 
-"You jumped," she said. Her voice came out strange and far away. "You jumped the floor bar."
+"You jumped," she said. Her voice came out strange and far away. "You jumped off the platform."
 
 "Yeah."
 
-"You could have —"
+"It's four feet. You could have —"
 
 "I know." He was still looking at her. Only at her. "I'd do it again. Every time. In. Two. Three. Four."
 
@@ -436,7 +412,7 @@ She told them.
 
 Gerard listened. He made himself listen to every word, the way Pearl listened to contracts, the way she'd listened to Ines in a control room at two in the morning, completely, with his whole body.
 
-The burns were on her left forearm. Inside and outside. The outside, the top of the arm, was second-degree: blistered, raw, terrible, but it would heal on its own, with time, with dressings, with scarring. The inside of the arm was worse. From the wrist almost to the elbow, where the burning sleeve lining had melted and stuck, the burn went all the way through the skin. Third-degree. Full thickness. That kind of burn didn't heal by itself. It needed grafts: skin taken from somewhere else on her body, her thigh probably, and laid over the wound, like a patch. She'd need surgery. Probably more than one. Weeks in the hospital. Then months of therapy. Splints. Pressure garments. Stretching, every day, because skin that heals from a burn like that wants to tighten, and pull, and if you let it, it pulls the wrist and the fingers with it.
+The burns were on her left forearm. Inside and outside. The outside, the top of the arm, was second-degree: blistered, raw, terrible, but it would heal on its own, with time, with dressings, with scarring. The inside of the arm was worse. From the wrist almost to the elbow, where she'd turned it toward the flame and the sleeve lining had melted and stuck, the burn went all the way through the skin. Third-degree. Full thickness. That kind of burn didn't heal by itself. It needed grafts: skin taken from somewhere else on her body, her thigh probably, and laid over the wound, like a patch. She'd need surgery. Probably more than one. Weeks in the hospital. Then months of therapy. Splints. Pressure garments. Stretching, every day, because skin that heals from a burn like that wants to tighten, and pull, and if you let it, it pulls the wrist and the fingers with it.
 
 "She's a drummer," said Gerard.
 
@@ -450,7 +426,7 @@ The doctor looked at him.
 
 Nobody said anything.
 
-"She was conscious when she came in," said the doctor. "The whole time. Most people with that kind of burn are screaming. She wasn't. She was very —" She hesitated, choosing the word. "Calm."
+"She was conscious when she came in," said the doctor. "The whole time. By the time she got to us, most people with that kind of burn are still screaming. She wasn't. She was very —" She hesitated, choosing the word. "Calm."
 
 Gerard closed his eyes.
 
@@ -518,7 +494,7 @@ She hadn't said *okay*.
 
 She'd found another word.
 
-And she'd found it, he realized, a long time before today. He thought back. To *I'm tired*, before the Newark show, in a soundcheck. To *it's a big show*, at a mirror, with fourteen stitches. To *good*, at the drum riser, last night, on take eighteen, with her sleeve already smoldering. *You good?* he'd called. *Good*, she'd said. Not *okay*. Never *okay*. She'd kept the promise perfectly, to the letter. She'd just learned every other word in the language that meant the same thing.
+And she'd found it, he realized, a long time before today. He thought back. To *I'm tired*, before the Newark show, in a soundcheck. To *it's a big show*, at a mirror, with fourteen stitches. To *it's nothing*, in a dozen dressing rooms, about a split thumb, a pulled shoulder, a phone that rang and rang and that she wouldn't answer. Not *okay*. Never *okay*. She'd kept the promise perfectly, to the letter. She'd just learned every other word in the language that meant the same thing.
 
 The calm was the worst part. He knew that the way he knew his own name. He'd seen her calm in a hundred conference rooms and it had always had someone behind it, deciding. This calm didn't have anyone behind it. She'd gone somewhere. Not to the bottom of the pool, not quite. He'd kept her out of there last night, with his voice, with his hand on her wrist. But somewhere else. Somewhere just as far down and just as quiet, where she could look at him from a hospital bed with her bare face and her ruined arm and say *they'll need a drummer* in the voice she used for page nineteen.
 
@@ -698,7 +674,7 @@ Gerard was still standing against the wall under the window, on his crutches, in
 
 "Watch me."
 
-"Gerard." She held his eyes. She made her voice the contract voice, the coldest one she had, the one that had made a man on the thirty-second floor of a glass tower in Midtown stop talking. "If you don't sign that, the tour gets canceled. The record dies. Everything we did in that house dies. The note dies. *Piano first.* Everything you drew on that wall. The Patient." She didn't blink. "And it'll be because of me. Because I couldn't keep time with my arm on fire. Is that what you want? Do you want me to carry that? On top of this?" She lifted her left arm, an inch off the pillow, in its white wrapping, and it hurt so much the room went gray at the edges, and she didn't let it show. "*Do you?*"
+"Gerard." She held his eyes. She made her voice the contract voice, the coldest one she had, the one that had made a man on the thirty-second floor of a glass tower in Midtown stop talking. "If you don't sign that, the tour gets canceled. The record dies. Everything we did in that house dies. The note dies. *Piano first.* Everything you drew on that wall. The Patient." She didn't blink. "And it'll be because of me. Because I was sitting next to a hose that broke. Is that what you want? Do you want me to carry that? On top of this?" She lifted her left arm, an inch off the pillow, in its white wrapping, and it hurt so much the room went gray at the edges, and she didn't let it show. "*Do you?*"
 
 He flinched.
 
@@ -772,7 +748,7 @@ The ball barely moved.
 
 "Good," said Deborah. "That's your baseline. That's what we're beating."
 
-Pearl looked at the ball in her hand. At her fingers, barely curved around it. At the hand that had held a stick for fourteen years, that had kept time through a cracked rib and her father's handprint and a burning sleeve. That could not, now, close around a foam ball the size of an orange.
+Pearl looked at the ball in her hand. At her fingers, barely curved around it. At the hand that had held a stick for fourteen years, that had kept time through a cracked rib and her father's handprint and nineteen takes in front of a wall of fire. That could not, now, close around a foam ball the size of an orange.
 
 She didn't say anything. She put the ball down.
 
