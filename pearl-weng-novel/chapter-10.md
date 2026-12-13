@@ -588,7 +588,7 @@ She walked over to the barricade. The security guy looked at her and moved out o
 
 "I have a band now." It came out in a rush. "We're terrible. We're so terrible. We play in my friend's garage in Edison, and the neighbors call the cops, like, every week. I'm the drummer. My parents still think I'm at violin." She took a breath. "I didn't play quieter. I wanted to tell you. I never played quieter. Not once."
 
-Pearl looked at her. At the home-cut wolf tail and the red line over her eye and the chewed-up stick with Pearl's tape still on it, two years later.
+Pearl looked at her. At the home-cut wolf tail and the red line over her eye and the gray-tipped stick, still in one piece, two years later.
 
 She thought about Patricia Lowe. *You make them print your answer.* She thought about a girl on a roof, eight years old, deciding something.
 
