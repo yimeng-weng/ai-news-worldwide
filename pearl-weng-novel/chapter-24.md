@@ -559,7 +559,7 @@ Pearl took it in the lounge, by the pinball machine, with ice on her wrist.
 
 Pearl looked out the window of the lounge at the side street. At the wall with no sign on it.
 
-She thought about a manila folder with three columns. *Asked about the band. Asked about the drums. Asked about the record.*
+She thought about a manila folder with three columns. *Asked about drums. Asked who I'm dating. Asked about the record.*
 
 She thought about *former drummer*.
 
