@@ -94,41 +94,37 @@ And she wanted him back. She hadn't known it could feel like this — like hunge
 
 She didn't put it down now.
 
-She reached for the hem of his T-shirt and pulled it up and over his head, and he let her, lifting his arms like a kid, and the shirt went somewhere behind him onto the floor, and then there he was. In the sun. His chest, pale, narrow, a little soft at the middle, a scatter of dark hair. A heart going so hard she could see it.
+She reached for the hem of his T-shirt and pulled it up and over his head, and he let her, lifting his arms like a kid, and the shirt went somewhere behind him onto the floor. His chest in the sun, pale, narrow, a scatter of dark hair. She put her right hand flat on it, the way she'd put it on a kick drum, and felt his heart going under her palm faster than any tempo she'd ever played.
 
-She put her hand flat on it. The right one. Like on a kick drum.
+"That's you," he said against her mouth, before she could ask. "It's always been you."
 
-It was going faster than any tempo she'd ever played.
+She kissed him so he'd stop talking. He laughed into it. And then he stopped laughing.
 
-"That's me?" she said. She hadn't meant to say it out loud.
+They didn't get to the bed in any order she could have written down afterward. He pulled her sweatshirt up and she lifted her arms the way he had, and it was gone, and the T-shirt under it, and his hands were on her back, on her bare shoulders, everywhere at once, and hers were on him, and she didn't know which of them was walking. The backs of her knees hit the mattress. She sat down hard in the sun and took him down with her by his belt. Shoes, somewhere. His jeans. Hers, which he got stuck at her ankles and swore at, and she laughed so hard she had to put her face in his shoulder, and he laughed too, and then neither of them was laughing, and his mouth was on her throat, and she'd forgotten what was funny.
 
-"That's you," said Gerard. "It's always been you. Every night. For eight years." He covered her hand with his. "You just never put your hand there before."
+And then he went still.
 
-She stood with her palm on his heart in the doorway and felt it hammering under her hand, and something in her chest broke open, very quietly, like a seed.
+His hand was on her left arm. On the top edge of the sleeve, above the elbow, where the beige fabric met her skin. It was the only thing she still had on.
 
-She kissed him again. Slower. Her hand still on his heart. She felt it change under her palm as she kissed him — felt it stumble, and catch, and go faster — and it was the most powerful thing she'd ever felt in her life. More than a sold-out room. More than sixty thousand people. One heart, under her hand, doing that because of her.
+He didn't move it.
 
-She took her hand away. She took hold of the top of her left sleeve.
+"Can I?" said Gerard.
 
-He went still.
+She stopped breathing.
 
----
+She'd planned this. On the walk down the hill, holding his hand, she'd planned exactly how she'd do it: herself, later, in the dark, with her back turned. A quick thing, efficient, like changing a drumhead. Off, and then don't look, and then it's done. In three years nobody had touched that sleeve but her, and the nurses, and Deborah, and every one of them had done it because they had to.
 
-She'd planned it on the walk home. She'd told him, in her head, a hundred times, how she'd do it. In the dark, probably. With her back turned. A quick thing, efficient, like changing a drumhead: off, and then don't look, and then it's done.
+She'd never once planned for somebody to ask.
 
-She didn't do it like that.
+He was waiting. His fingertips resting on the edge of it, not pulling. His face just above hers, open, patient, the way it had been at the bus stop in the snow. He would wait. She knew it the way she knew a tempo. If she said *no*, he'd take his hand away and kiss her and never mention it again. He'd waited eight and a half years for everything else.
 
-She did it in the doorway, in the sun, facing him. She rolled the beige sleeve down from above the elbow, an inch at a time, slowly, and pulled it off over her curled fingers and let it fall. And then she held her left arm out between them, palm up, in the light.
+The silence went on. One bar. Two. She didn't count them.
 
-"I'm going to show you," she said. Her voice was very quiet. "That's different from you seeing it. Do you understand?"
+"Yes," she said. It barely came out. She swallowed, and looked at him, and said it again, properly. "Yes. You can."
 
-"Yes."
+He rolled it down.
 
-"It's mine. It's still mine. I'm not giving it to you." She made herself look at him. "I'm showing you."
-
-"I understand."
-
-He looked.
+Slowly. An inch at a time. Over the tight place at the elbow, carefully, the way you'd ease a head off a drum that had been on too long. Down the forearm. Off, over her curled fingers. He set it on the floor beside the bed like it was something that mattered, and then he took her arm in both his hands and looked.
 
 She watched him look. She watched his eyes go from her wrist, the seam like a bracelet, up the smooth pale shining skin like the inside of a shell, to the ridged edge where the graft met the rest of her, the long uneven coastline of it, to the tight place at the elbow that pulled when she played. She watched for the thing she'd been afraid of for three years. The flinch. The pity. The face people made in hospitals.
 
@@ -140,7 +136,7 @@ Then he bent his head and kissed the inside of her wrist.
 
 On the seam. Very softly. The way you'd touch the head of a drum to find out if it was tuned.
 
-And then higher. And higher. Up the inside of her forearm, slowly, an inch at a time, the way she'd rolled the sleeve down. Every inch of the different skin. The smooth places and the ridged places and the coastline. All the way up to the tight place at the elbow.
+And then higher. And higher. Up the inside of her forearm, slowly, an inch at a time, the way he'd rolled the sleeve down. Every inch of the different skin. The smooth places and the ridged places and the coastline. All the way up to the tight place at the elbow.
 
 She'd stopped breathing somewhere around the middle. She noticed it when her lungs started to burn. She didn't start again. She couldn't. She put her right hand in his hair and held on.
 
@@ -154,7 +150,7 @@ She hadn't felt it start. It was just there, on her face, hot, in the sun, runni
 
 "I know."
 
-"Nobody's ever *looked*," she said. "Like that. Like it was mine." She was crying harder now and couldn't stop. "My whole life. Everybody who ever looked at me looked at me like I was something that had been done to them."
+"Nobody's ever *asked*," she said. "Nobody's ever looked like that. Like it was mine." She was crying harder now and couldn't stop. "My whole life. Everybody who ever looked at me looked at me like I was something that had been done to them."
 
 He didn't say anything. He took her face in his hands.
 
@@ -170,25 +166,19 @@ She'd said that to him. In the booth. On the talkback. In the producer voice.
 
 She heard it come back to her in his, and something she'd held up her whole life, since a corner in a kitchen in Shanghai with a hand on her shoulder heavy as a sandbag, quietly came down.
 
-She put her arms around his neck and held on.
-
-"Take me to bed," said Pearl.
+She put her arms around his neck and pulled him down into the sun with her.
 
 ---
 
 *Gerard.*
 
-The bed was full of sun.
+The bed was full of sun, and she was lying in it.
 
-He laid her down in it. He'd never in his life been so careful with anything. Not a drawing. Not a coin. Not his own sobriety. He laid her down in the light with her hair coming loose across the pillow, and her face wet, and her arm uncovered, and she looked up at him, and he understood, standing over her, that she was letting him see her. All of her. In daylight. On purpose.
+He propped himself on one arm beside her and looked. Her hair had come all the way loose across the pillow. Her face was wet. Her left arm lay bare on the sheet between them, and she wasn't hiding it, and she wasn't hiding anything else either. He watched her remember, for one second, that she could — watched her right hand start to move — and he watched her decide not to. She was letting him see her. All of her. In daylight. On purpose.
 
 He'd never been trusted with anything so big.
 
-She sat up. She took the bottom of her hooded sweatshirt in her right hand, and pulled it over her head, and dropped it over the side of the bed. Then the T-shirt underneath. She did it the way she did everything, without fuss, efficiently, the way she'd strip a kit. And then she stopped, and he watched her remember that she wasn't stripping a kit, and he watched her decide not to hide anyway.
-
-She sat in the sun and let him look at her.
-
-He looked. He couldn't have stopped. She was small, and strong, and he could see every year of drumming in her — in her shoulders, the long lean muscles of them; in her back, straight as a stick; in her hands, the calluses, the ridge along the side of her right index finger from eighteen years of 5Bs. He could see the places where her body had been told, a long time ago, to make itself small, and had refused. She was the most beautiful thing he'd ever seen. He'd seen her every day for eight and a half years and he'd never seen her.
+He couldn't have stopped looking. She was small, and strong, and he could see every year of drumming in her — in her shoulders, the long lean muscles of them; in her back, straight as a stick; in her hands, the calluses, the ridge along the side of her right index finger from eighteen years of 5Bs. He could see the places where her body had been told, a long time ago, to make itself small, and had refused. She was the most beautiful thing he'd ever seen. He'd seen her every day for eight and a half years and he'd never seen her.
 
 "Say something," said Pearl. She'd gone pink, all the way down her throat, in a way he'd never seen. "You're looking."
 
@@ -196,7 +186,7 @@ He looked. He couldn't have stopped. She was small, and strong, and he could see
 
 "I know. Say something anyway."
 
-He knelt on the bed in front of her.
+He touched her face.
 
 "I've drawn you forty-two times," he said. "I never got it. Not once." He shook his head slowly. "I thought it was your face I couldn't get. It wasn't. I just never got to see all of you." His voice cracked. "I'm never going to get this right either. I'm going to spend my whole life trying."
 
@@ -204,15 +194,15 @@ She looked at him for a long moment.
 
 "Good," said Pearl softly. "Then keep trying."
 
-She lay back in the sun and held out her hand.
+She reached up and pulled his mouth down to hers, and for a while neither of them said anything at all.
 
 ---
 
-He didn't start with her mouth.
+And then he left her mouth.
 
-He started with her feet.
+He went to her feet.
 
-He didn't decide to. He'd sat back on his heels at the end of the bed to take off his own shoes, and she'd stretched out, and her right foot had ended up against his knee, small and bare and cool, and he'd looked down at it, and suddenly that was where he wanted to begin.
+He didn't decide to. He'd moved down the bed to drag the sheet out of the tangle they'd made of it, and she'd stretched out in the sun, and her right foot had ended up against his knee, small and bare and cool, and he'd looked down at it, and suddenly that was where he wanted to begin.
 
 Her right foot. The one that played the kick. The one that had tapped the tempo on her mattress every night for four months while she fell asleep, *sixty, sixty, sixty*, so steady he'd learned to sleep to it.
 
@@ -598,39 +588,23 @@ She listened. Her right foot was lying on the sheet. Still.
 
 They lay in the dark.
 
-"Can I tell you something?" said Pearl.
+She didn't say anything else.
 
-"Anything."
+She reached across the inch of sheet and found him. His chest. His face. She knew it without seeing it, the way she knew where every drum was on a dark stage. His jaw, rough now. His mouth, which opened under her thumb.
 
-She didn't say it right away. She lay on her back and looked at the dark where the ceiling was and found the words, one at a time, the way she'd once found the notes of the Sakamoto at her desk in Hawthorne with the door locked.
+He said her name, very low.
 
-"My father raised me like a son," she said.
+She pulled him over to her.
 
-He didn't say anything. She felt him go very still beside her, listening.
+It was slow, in the dark. The slowest yet. No sun, no light, nothing to see. Only touch. His hands finding her by memory, as if he'd known her for years instead of hours — and he had, she thought; he'd known her for years. Only the sound of their breathing, and the sheet, and the city through the open window, and his name, and hers.
 
-"Not just — not just the hitting. He raised me like a son. *Stand up straight. Boys don't cry. Stand up like a son.* In Shanghainese. Every day. He wanted a boy and he got me, and he decided he'd make one out of what he got." She was quiet. "And my mother — my mother sat behind me at the piano and counted. And put me in ballet. And skirts. *A good daughter.* So I was a son for him and a daughter for her and I wasn't — " She stopped. "I wasn't anything for me. I didn't know what I was for me. I thought the drums were the only thing that was mine. And then the drums got taken and I thought I wasn't anything at all."
-
-"Pearl —"
-
-"Let me finish." She found his hand in the dark. "I didn't think anybody would ever want me. Like that. Not the drummer. Me. Whatever I was underneath the son and the daughter and the drummer and the producer. I didn't think there was anything under there. I thought if anybody ever got all the way down they'd find nothing. Just a girl in a corner, counting." She was holding his hand very tightly. "And today you got all the way down. And you looked. And you didn't find nothing."
-
-He didn't speak for a long time.
-
-When he did, his voice was so quiet she barely heard it.
-
-"I found you," he said.
-
-She turned her face toward him in the dark.
-
-"I found *you*," said Gerard. "Not a son. Not a daughter. Not the drummer. You. The one who laughs at Frank and cries during stretches and buys noodles three days early on purpose and circles the date on a bakery calendar before she knows. The one who kisses like she plays. The one who said *I love you* first because she couldn't stand to wait another second." His hand tightened on hers. "There's so much under there, Pearl. There's everything under there. I've been trying to draw it for eight years."
-
-She was crying again. Silently, this time, in the dark. He knew. He always knew. He moved the inch across the sheet and put his mouth on her wet eyelid, the left one, and then the right, and then her mouth.
-
-It was slow, in the dark. The slowest yet. No sun, no light, nothing to see. Only touch. Only the sound of their breathing, and the sheet, and the city through the open window, and his name, and hers. She couldn't see his face this time. She didn't need to. She knew exactly where he was. She'd always known exactly where he was. She'd been listening for him at the back of every room for eight and a half years.
+She couldn't see his face this time. She didn't need to. She knew exactly where he was. She'd always known exactly where he was. She'd been listening for him at the back of every room for eight and a half years.
 
 She wasn't at the back now.
 
 She wasn't anywhere but here.
+
+He whispered it against her neck, in the dark, the way she'd said it in the sun — *I love you* — and she said it back without having to find it first, like it had been lying at the top of her the whole time, waiting. She held on to him with both arms, the strong one and the light one, and held on, and held on, and didn't let go until it was over, and then for a long time after.
 
 Afterward she lay with her head on his chest in the dark and listened to his heart come down. Slow. Even. Like a clock in another room. And somewhere in the listening, without counting, without deciding, without the small start she'd woken with every morning of her life, she fell asleep.
 
@@ -676,7 +650,7 @@ She did her stretches sitting on the end of the bed, the way she always did. He 
 
 He kissed the side of her neck while she cried. She let him.
 
-When she was done she sat for a moment with her left hand in her lap. Then she reached over the side of the bed and picked up the beige sleeve from the floor where she'd dropped it in the doorway yesterday in the sun.
+When she was done she sat for a moment with her left hand in her lap. Then she reached over the side of the bed and picked up the beige sleeve from the floor beside the bed, where he'd set it down yesterday in the sun.
 
 She held it for a moment.
 
@@ -690,7 +664,7 @@ She didn't turn her back.
 
 That was all. That was the whole thing. She put it on facing him, and didn't turn her back, and looked at him while she did it.
 
-He thought it might be the most intimate thing that had happened in the last nineteen hours.
+Yesterday he'd asked to take it off. Today she put it on in front of him without being asked. He thought it might be the most intimate thing that had happened in the last nineteen hours.
 
 "Walk me in," said Pearl.
 
