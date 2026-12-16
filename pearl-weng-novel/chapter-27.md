@@ -146,7 +146,7 @@ Frank screamed.
 
 She'd known he would. She'd made Gerard promise to walk in with her anyway, side by side, through the side door, with her hand in his. Not behind her. Not in front. Beside. She'd walked into a hundred rooms ahead of him or behind him in eight years and never once next to him, holding hands, in daylight, where everybody could see.
 
-So they walked into the lounge together at ten in the morning, in Gerard's black T-shirt with the neck too wide, and Frank looked up from the pinball machine, and saw their hands, and screamed.
+So they walked into the lounge together at ten in the morning, her in his black T-shirt with the neck too wide, and Frank looked up from the pinball machine, and saw their hands, and screamed.
 
 It went on for some time.
 
