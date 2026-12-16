@@ -416,35 +416,137 @@ He knew that look. He'd seen it in the booth. Through the glass, at eleven at ni
 
 He swallowed. "I remember."
 
-She sat up. The sun was on her. On her shoulders, her bare arm, her hair. She looked down at him the way she looked at a kit before a take. Like she knew exactly what she was going to do with it.
+She sat up over him. The sun was on her. On her shoulders, her bare arm, her hair. She looked down at him the way she looked at a kit before a take. Like she knew exactly what she was going to do with it.
 
 "Move them," said Pearl.
 
 ---
 
-The second time was slower.
+He'd thought he knew what that would do to him.
 
-She was in charge. She'd said she would be, laughing, sitting up in the sun with her hair down around her shoulders — *my turn, I'm the producer* — and he'd let her, and he'd found out what it was like to be produced by Pearl Weng with nothing between them and no glass and no talkback. She was exactly as good at it as he'd always known she would be. She was patient. She listened. She found out what made him shake and did it again, *again*, the way she'd say it on the talkback, and watched his face while she did it, the line between her eyebrows, the listening face, until he couldn't stand it and said so, and she laughed and said *that's the take*.
+He'd had three years to imagine it. On the bus. In the stairwell in Ohio. Flat on his back in the band house with the ceiling fan going round. *Move them.* He'd imagined it a hundred ways, and in every one of them he'd been gentle, and in every one of them he'd been in control of himself.
 
-And then — halfway through, without warning — she stopped being in charge.
+He put his hands on her hips, and she said, in the producer voice, the talkback voice, very calmly, "Slower."
 
-He saw it happen. He saw her face change, above him, in the light. Saw the producer go out of it, and something else come in, something younger and more frightened and much more open. She put both her hands flat on his chest. Over his heart. And she looked down at him, and she wasn't directing anything anymore.
+And something in him went dark.
 
-"I don't want to be in charge," she said. Her voice was very small. "I thought I would. I always have to be. I don't want to." She was shaking. "I don't want to have to hold anything. Not today."
+He went slower. She watched him do it. She sat over him in the sun with her hair down and her face perfectly level and watched his hands, and then his face, and every time he found somewhere she wanted she said *there*, and every time he hurried she said *again* — the way she'd said it into his headphones forty times a night, *again, Gerard, closer* — and she watched him look at the ceiling the way he used to look at the floor.
 
-He sat up. He wrapped both arms around her. He held her against him, skin to skin, chest to chest, her face in his neck.
+"You're doing it on purpose," he said. His voice wasn't his.
 
-"Then don't," he said into her hair. "Let go. I've got it. I've got you."
+"I'm a producer." The corner of her mouth moved. "That's the take. Again."
 
-She let go.
+He did it again.
 
-He felt her do it. He felt every muscle in her back give up at once, like a held breath going out. She went soft against him, all of her, her arms around his neck and her face in his shoulder, and she let him hold her. All of her weight. Everything.
+She was good at this. Of course she was. She was good at everything that needed patience and listening, and she listened to him the way she listened to a room. She found the thing that made him shake and did it again, and again, and the line between her eyebrows deepened while she did it — the listening face. The face from the cover. The face twenty thousand people had watched at the back of a stage —
 
-Nobody had ever held all of her weight. He knew that without being told. He knew it the way he knew the sound of her kick through a stage floor.
+No.
 
-He held it.
+That was the thought that did it.
 
-They didn't say anything else for a long time. They didn't need to. There was only the sun moving across the floor, and the sound of their breathing finding each other, and her heart against his, and his name, once, very quietly, into his neck, like something she'd been keeping in a drawer for a very long time and had finally taken out.
+Not twenty thousand people. Not the cover. Not the photographer behind the kit, or Kate Morrow, or Curtis on the far side of a console, or a whole newsstand of strangers on Hillhurst picking her up off a rack this morning. They'd all seen the listening face. They'd all get to see it now, for the rest of her life, on every record and every cover.
+
+They'd never see this one.
+
+Pink all the way down her throat. Mouth open. Hair stuck to her wet cheek. Watching him like he was the only sound in the room. Nobody had ever seen this face. Not one person, in her whole life. Nobody ever would.
+
+*Mine.*
+
+It came up through him so hard and so fast he was ashamed of it before he'd finished thinking it.
+
+He knew better. He'd known better since a basement in Belleville. She belonged to herself. What had been done to her was hers. She'd told all of them so, years ago, with the whole band around her — *it's still mine* — and he'd said *keep it*, and he'd meant it. Her drums were hers. Her arm was hers. Her name on the record was hers. He'd spent eight and a half years learning how to stand next to her without once reaching for any of it, and he was proud of that. It was the one thing in his life he'd never screwed up.
+
+And he lay under her in the sun and wanted to eat her alive.
+
+He wanted to put his mouth on every inch of her until there wasn't an inch left that didn't know his name. He wanted to mark her somewhere nobody would ever see but him. He wanted to hear her make that sound again and again until she'd forgotten every other sound, and he wanted to be the only man on earth who had ever heard it, and he wanted it so badly it frightened him — the way the wanting at noon had frightened him, only worse. This one had teeth.
+
+She saw it.
+
+Of course she saw it. She read faces for a living. The back of his neck at the mic. The set of Ray's shoulders before a solo. Her hands went still on his chest.
+
+"What," she said. Not the producer voice.
+
+He shook his head. He couldn't say it. It was the wrong thing. Of all the things he could say to her, it was the one wrong thing.
+
+"Gerard. *What.*"
+
+"Nothing." His hands had closed on her hips. He made them open. "It's not — it's not a fair thing to think."
+
+She leaned down over him. Her hair fell around both their faces, and inside it the sun came through red.
+
+"Say it," said Pearl.
+
+"You're yours." It came out wrecked. "I know you're yours. I know. I've always — "
+
+"I know you know. Say it anyway."
+
+He looked up at her from an inch away, and he couldn't not.
+
+"Mine," he whispered. "This. You, like this. I want — " He shut his eyes. "I want this to be mine. Nobody else's. I know I don't get to — "
+
+She put her hand over his mouth.
+
+He opened his eyes. She was looking at him very seriously, the way she looked at a bar of music she was deciding whether to keep.
+
+Then she took her hand away and picked up his right hand — the one he drew with — and held it.
+
+"My drums are mine," said Pearl. Quietly. Each word set down like a stick on a snare head. "My arm is mine. What happened to me is mine. The record is mine. Nobody gets those. Not even you."
+
+"I know."
+
+"Listen to me." She brought his hand up between them and laid it on her face. Her hot cheek. Her open mouth. Then down, to her throat, where the pink went, and held it there so he could feel her pulse going wild under his palm. "This isn't any of those. Nobody's ever seen this. I didn't know it was there until today." Her eyes didn't leave his. "This one's yours. I'm giving it to you. Nobody else is ever going to see it."
+
+He couldn't breathe.
+
+"So take it," said Pearl.
+
+---
+
+He rolled her under him so fast she gasped.
+
+He caught her wrists — the right one hard, the left one gently, always gently — and pressed them into the pillow above her head, and this time neither of them laughed. She looked up at him with her hands held there and her hair everywhere and her chest rising and falling, and she didn't flinch, and she didn't look away, and she didn't ask him to let go.
+
+"Tell me if — " he started.
+
+"I'll tell you," she said. "I'm not telling you."
+
+He put his mouth on her throat.
+
+Not gently. Not the careful kisses from noon, the drumhead kisses, the *is this all right*. He kissed her throat like he'd been starving for eight and a half years and had only just been let in to the table, and she arched up off the bed into it and made the sound — that sound, the one nobody else would ever hear — and he thought *mine*, and this time he didn't stop himself thinking it.
+
+He found the place below her collarbone, on the left, where the neck of a T-shirt would sit. He put his mouth there and didn't lift it until he knew he'd left something. Until he knew that tomorrow, under the work lights, if her collar slipped, there'd be a mark on her. One she'd let him leave.
+
+She knew exactly what he was doing.
+
+"Yes," she said — to the ceiling, to the sun, to him. "Yes. *There.*"
+
+He let go of her wrists.
+
+Her hands came straight down into his hair, and then her nails went into his back, the right hand hard and the left hand light, and she pulled him down onto her with her whole strength — which was a lot; which was a decade of pedals and eighteen years of sticks — and that was it. That was the end of careful. He stopped being careful, and she stopped wanting him to be, and nothing that happened after that was slow.
+
+He couldn't have said afterward how long. He only knew what he kept. Her heels against the backs of his legs, holding him there. Her eyes, open the whole time, on his. The sun on her shoulders. The mark below her collarbone, darkening. Her left wrist, the seam like a bracelet, which he caught on its way past his face and kissed, hard, on the seam — and she cried out at that, at that of all things, and held on to him and didn't let go. Her mouth at his ear, saying his name. And then not his name. Saying *yours*. Once, very low, like the last line of a song she'd never let anybody hear her sing.
+
+And when it broke — for both of them, nearly together, the way the band came down on the one after a long fill, everybody at once, nobody counting — she said it again, right into his mouth, so he'd have it.
+
+*Yours.*
+
+---
+
+They lay in the wreck of the sheets with the sun gone round to the foot of the bed.
+
+He couldn't stop touching the mark. Very lightly, one fingertip, below her collarbone. She let him. She lay with her eyes half closed and her hair stuck to her neck and let him touch it like it was a word he'd written on her.
+
+"Frank's going to see that," she said eventually.
+
+"I'm sorry."
+
+"No you're not."
+
+"No," said Gerard. "I'm not."
+
+She opened her eyes and looked at him. Then — slowly, so he could watch her decide it — she took his hand and pressed his fingertip flat against the mark, hard, until it almost hurt, and held it there.
+
+"Good," said Pearl.
 
 ---
 
@@ -674,7 +776,11 @@ Yesterday he'd asked to take it off. Today she put it on in front of him without
 
 "Frank's going to scream for a very long time."
 
-"I know." She found the jeans. She found his T-shirt, the black one, the one she'd worn to the kitchen, and looked at it, and put it on instead of her own. It came halfway down her thighs over the jeans. She didn't seem to care. "Let him. He's been holding it in since 2003."
+"I know." She found the jeans. She found his T-shirt, the black one, the one she'd worn to the kitchen, and looked at it, and put it on instead of her own. It came halfway down her thighs over the jeans, and the neck of it was wide, and the mark showed — just — dark below her left collarbone. She looked at it in the mirror on the closet door. He waited for her to pull the collar straight.
+
+She didn't.
+
+"Let him. He's been holding it in since 2003."
 
 He sat on the edge of the bed in the morning light and watched her get dressed in his shirt, barefaced, her hair still down, her sleeve on, humming something under her breath that he realized after a moment was the closing song. The slow one. The one about coming home.
 
