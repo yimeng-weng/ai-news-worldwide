@@ -596,43 +596,95 @@ She looked back.
 
 ---
 
-She came into the kitchen in his black T-shirt.
+*Pearl.*
 
-It came down to her thighs. She hadn't put anything else on. She hadn't put the sleeve back on. She padded across the kitchen floor in bare feet with her hair down her back and her bare left arm and opened the refrigerator and took out a white takeout carton and two forks and turned around and found him leaning on the counter, in his jeans and nothing else, watching her.
+She came into the kitchen in his black T-shirt and nothing else.
 
-She stopped.
+She hadn't put the sleeve back on. She hadn't thought about it until she was halfway down the hall, and then she'd thought about it, and kept walking. Bare feet on the cold tile. Her hair down her back. His shirt, which smelled like him — turpentine and coffee and the cigarettes he'd quit — coming down to the middle of her thighs.
 
-The refrigerator door was still open behind her. The light from it was coming out cold and blue around her, around her legs, her bare feet, his T-shirt.
+She opened the refrigerator and bent to find the carton on the bottom shelf, and when she straightened up and turned around, he was there.
 
-He knew exactly what she was thinking. He was thinking it too.
+Leaning on the counter by the sink. Jeans, nothing else. Barefoot. Arms folded. Watching her.
+
+He'd been watching her bend over the bottom shelf. She could tell from his face.
+
+She didn't close the refrigerator.
+
+She stood in the cold blue light of it with the carton in her hand and looked at him. Really looked, the way she hadn't let herself for eight and a half years. The red hair wrecked from the pillow. The pale narrow chest. A mark at the base of his throat she didn't remember leaving — she must have, at some point in the afternoon. And when he shifted against the counter, turning a little toward the light, she saw his shoulders.
+
+Crescents. Small dark half-moons, four on one side, one on the other, where her nails had gone in. Four from the right hand, hard. One from the left, light.
+
+She'd done that.
+
+In the booth in Hollywood, at eleven at night, he'd left ten crescent marks in the padding of the wall, because she'd told him not to move his hands and he'd had to put them somewhere. She'd seen them the next morning and run her thumb over them while the engineer set up. She'd stood there and thought, *he did that because of me*, and filed it, and put it against a wall.
+
+Now they were on him. She'd made them. And nobody else was ever going to see those either.
+
+Something went through her that she didn't have a name for. Something hot and low and not at all polite. It was the thing she'd seen in his face at two in the afternoon — the thing he'd been ashamed of. She wasn't ashamed. She stood in the open refrigerator light and let herself think it, all the way through, for the first time in her life about anything that wasn't a drum.
+
+*Mine.*
+
+"You're letting the cold out," said Gerard. His voice was not steady.
+
+"I know."
+
+She took a fork out of the drawer. She opened the carton. She took one noodle, cold, glossy with sesame, and ate it, slowly, looking at him the whole time. She watched him watch her mouth. She watched his arms come unfolded and his hands find the edge of the counter behind him and grip it, on both sides, like the padding of a wall.
+
+She knew exactly what she was doing. She'd learned it at two o'clock this afternoon. She'd always been a fast learner.
+
+He knew it too. She saw him think of it at the same moment she did — saw it arrive in his face like a downbeat.
 
 A kitchen in a mansion in the hills in 2006. One in the morning. The refrigerator open. Him in front of it with a carton of sesame noodles, his hair just dyed, glowing like a match, and her coming in and saying *let me see*, and putting her hands on his burned scalp, and then kissing him so hard the carton hit the floor. Her backing him into the counter. Him lifting her onto it. The knife block rattling. And then him, with his hands shaking, slowing it down, bar by bar, and asking her.
 
 *Is this you asking?*
 
-And her, on the counter, with her hands under his shirt: *There's a number.*
+And her, on the counter, with her hands under his shirt, stopping. *There's a number.*
 
-She looked at him across the kitchen in the cold light of the refrigerator with the noodle carton in her hand. Her face was perfectly level. Perfectly serious. The producer face.
+She'd stopped it. She'd climbed down off that counter and picked the noodles up off the floor and gone to bed alone, and lain awake until five with her hands shaking, counting.
 
-Then she put the noodles down on the counter beside him, very carefully, so they wouldn't fall.
+She put the carton down on the counter beside his hip. Very carefully, so it wouldn't fall.
+
+Then she put both hands flat on his bare chest and pushed. Not hard. Just enough to put his back against the cabinets, the way she had four years ago.
 
 "No number," said Pearl.
 
-He reached for her.
+He made a sound she'd never heard before. She'd heard a lot of new sounds out of him today.
 
-She was already there.
+Then his hands were under the T-shirt, on her bare hips, and he'd turned them both and lifted her onto the counter in one movement — she was so light; he always forgot how light — and the knife block behind her rocked and rattled exactly the way it had in 2006, and she wrapped her legs around his waist and pulled him in by them, hard, and kissed him with her hands in his hair and the refrigerator still wide open, still humming, still pouring cold blue light across the floor and up her bare legs and his back.
 
-He lifted her onto the counter. She was so light. She wrapped her legs around him and her arms around his neck and kissed him with the refrigerator still open, still humming, still pouring cold blue light across the floor, and the knife block on the counter behind her rattled exactly the way it had four years ago, and she started laughing into his mouth and couldn't stop.
+The cold on her skin. His hands, hot. Both at once. She shivered and couldn't tell which one had done it.
 
-"Is this —" he said against her lips, laughing too, barely able to get it out. "Pearl. Is this you asking?"
+She found his shoulders. She found the crescents with her fingertips, one by one, four and one, and pressed. He hissed against her mouth.
 
-She pulled back. She held his face in her hands. Her eyes were full of light.
+"Those are mine," she said into it.
 
-"This is me asking," said Pearl.
+He went still for one second. Then he laughed — low, wrecked, delighted, right against her lips.
+
+"Yes," said Gerard. "They're yours."
+
+"Nobody sees them."
+
+"Nobody."
+
+"Good." She pressed again, harder, and felt him shake. She liked that. She'd never known she would like that. She was finding out a lot of things about herself today, and she was keeping every one.
+
+He pulled back an inch. Only one. His forehead against hers, his breath coming apart, his eyes on her mouth. And he asked it — the old question, the 2006 question, laughing and shaking and barely able to get it out.
+
+"Pearl. Is this you asking?"
+
+She took his face in both her hands and made him look at her. She let him see everything. The want. The *mine*. All of it. Nothing filed. Nothing against a wall.
+
+"This is me asking," said Pearl. "This is me taking. Come here."
+
+He came.
+
+Somewhere in the middle of it the refrigerator started to beep — the long flat alarm it made when the door had been open too long. She laughed into his neck. He didn't stop. Neither of them closed it. A fork went off the counter onto the tile. The knife block went over. The beeping went on and on, steady as a click track, and for once in her life Pearl Weng didn't play to it.
 
 The noodles stayed on the counter for a long time.
 
 ---
+
+*Gerard.*
 
 They ate them eventually. At nine at night, sitting on the kitchen floor with their backs against the cabinets, passing the carton back and forth, the refrigerator finally closed, the city lit up through the tall windows in the next room. She ate with her right hand. She held the carton with her left, lightly, the way she held things now, and he watched her do it and thought it was the most ordinary, extraordinary thing he'd ever seen.
 
