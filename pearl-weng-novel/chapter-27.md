@@ -146,11 +146,13 @@ Frank screamed.
 
 She'd known he would. She'd made Gerard promise to walk in with her anyway, side by side, through the side door, with her hand in his. Not behind her. Not in front. Beside. She'd walked into a hundred rooms ahead of him or behind him in eight years and never once next to him, holding hands, in daylight, where everybody could see.
 
-So they walked into the lounge together at ten in the morning, and Frank looked up from the pinball machine, and saw their hands, and screamed.
+So they walked into the lounge together at ten in the morning, in Gerard's black T-shirt with the neck too wide, and Frank looked up from the pinball machine, and saw their hands, and screamed.
 
 It went on for some time.
 
-It was a high, sustained, operatic scream, like a kettle that had been told it was going to be on the radio. He let go of the pinball machine and the ball went down the middle and he didn't care. He put both hands on top of his head. He spun around once in a full circle. He screamed the entire time.
+It was a high, sustained, operatic scream, like a kettle that had been told it was going to be on the radio. He let go of the pinball machine and the ball went down the middle and he didn't care. He put both hands on top of his head. He spun around once in a full circle, and on the way round his eyes landed on her collar, on the mark below it, and the scream went up half an octave. He screamed the entire time.
+
+Pearl didn't fix the collar.
 
 Ray, on the couch, didn't look up from his newspaper.
 
