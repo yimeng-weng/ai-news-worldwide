@@ -162,7 +162,7 @@ Frank stopped screaming. He stood in the middle of the lounge with his hands on 
 
 "Sorry," he said. "Sorry. I'm fine. I've been holding that in since 2003."
 
-"We know," said Ray. He turned a page. "Everybody's been holding it in since 2003. You're the only one who was going to scream." He looked up, finally, over the newspaper, at the two of them in the doorway. At their hands. His face did something slow and warm and enormous, like a sunrise in a time-lapse. "Morning, Weng."
+"We know," said Ray. He turned a page. "Everybody's been holding it in since 2003. You're the only one who was going to scream." He looked up, finally, over the newspaper, at the two of them in the doorway. At their hands. His face did something slow and warm and enormous, like a sunrise in a time-lapse. "Morning, Pearl."
 
 "Morning."
 
@@ -570,9 +570,9 @@ Not behind. Beside. In her black jeans and a black T-shirt, barefaced, her hair 
 
 He listened.
 
-Two thousand people, chanting. Not his name. Not the band's name. Something he couldn't make out at first, a short, two-syllable thing, over and over, and then he could.
+Two thousand people, chanting. Not his name. Not the band's name. Something he couldn't make out at first, one short word, over and over, and then he could.
 
-*WENG. WENG. WENG. WENG.*
+*PEARL. PEARL. PEARL. PEARL.*
 
 He looked at her.
 
@@ -730,7 +730,7 @@ She'd seen the headliners' trucks that morning, parked behind the main stage, an
 
 She hadn't known. She didn't read festival posters. She read setlists and stage plots and the weather.
 
-"They're closing tonight," said Frank. He looked at her face. "Weng. Are you okay? You look like you saw a —"
+"They're closing tonight," said Frank. He looked at her face. "Pearl. Are you okay? You look like you saw a —"
 
 "I'm fine," said Pearl.
 

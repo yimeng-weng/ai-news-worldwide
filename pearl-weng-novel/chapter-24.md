@@ -365,7 +365,7 @@ She reached up and wiped out the question mark with the side of her right fist.
 
 And under *DRUMS*, next to the opener, in her left hand, in letters that shook a little, that were crooked, that slanted the wrong way, that nobody else in the world would have recognized as her handwriting, she wrote:
 
-**WENG**
+**PEARL**
 
 She stepped back.
 
@@ -381,7 +381,7 @@ For a moment nobody said anything.
 
 Then Ray let go of Frank and stood up straight.
 
-"Weng," said Ray. His voice was thick. "We've wanted you back since a parking lot in Los Angeles. We didn't care if you came back as a drummer or a producer or a guy who brings coffee. We just wanted you in the room." He wiped his eyes with the heel of his hand. "But I'm not going to lie to the producer. That's not the old one. That's somebody new. And I want to make every record for the rest of my life with *her*."
+"Pearl," said Ray. His voice was thick. "We've wanted you back since a parking lot in Los Angeles. We didn't care if you came back as a drummer or a producer or a guy who brings coffee. We just wanted you in the room." He wiped his eyes with the heel of his hand. "But I'm not going to lie to the producer. That's not the old one. That's somebody new. And I want to make every record for the rest of my life with *her*."
 
 Frank was nodding so hard his whole body moved. He couldn't talk. He just kept nodding.
 

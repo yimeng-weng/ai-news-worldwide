@@ -478,7 +478,7 @@ Then he walked across the room and put his arms around her, very carefully, the 
 
 She let him. She put her right arm around his back. Except for one long minute on the landing the day before, she hadn't been held by anybody since a hospital bed in January. Frank held on the way he did everything, with his whole body. It was like being picked up.
 
-Ray came in behind him with a cooler. A real cooler, red, the kind you'd take to the beach. He set it down by the milk crate and opened the lid, and it was full of containers, stacked neatly, each one labeled in his careful capitals, *RAY'S CHICKEN (STILL NOT BURNT)*, *RAY'S RICE*, *RAY'S ATTEMPT AT SOUP (BE KIND)*. Then he stood up and looked at her, and his face crumpled all at once, the way it had crumpled outside a burn unit, and he put his big hand on top of her head, and held it there, and said, "You look like hell, Weng," and she laughed. She actually laughed. It surprised all of them.
+Ray came in behind him with a cooler. A real cooler, red, the kind you'd take to the beach. He set it down by the milk crate and opened the lid, and it was full of containers, stacked neatly, each one labeled in his careful capitals, *RAY'S CHICKEN (STILL NOT BURNT)*, *RAY'S RICE*, *RAY'S ATTEMPT AT SOUP (BE KIND)*. Then he stood up and looked at her, and his face crumpled all at once, the way it had crumpled outside a burn unit, and he put his big hand on top of her head, and held it there, and said, "You look like hell, Pearl," and she laughed. She actually laughed. It surprised all of them.
 
 Mikey came in last.
 

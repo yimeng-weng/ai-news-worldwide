@@ -530,7 +530,7 @@ Not *girl*. Not *female*. Not *former*. Not *also*. Not *Gerard*.
 
 She opened it.
 
-The piece was nine pages long. Four of them were photographs. The live room, from the back wall, from where the room mics stood: the kit tiny in the middle of all that wood and light. The whiteboard in the control room, with *PRODUCED BY* and two names, and the grid, and under *DRUMS*, in shaking left-handed capitals, *WENG*. Her hands on the faders, the right one flat, the left one resting. The band in the circle, playing, shot from above, from the iso booth window — Ray and Frank and Mikey and Pearl, a circle of four, with a microphone stand on the fourth side and the man at it out of focus, just a blur of red at the edge of the frame. Out of the frame.
+The piece was nine pages long. Four of them were photographs. The live room, from the back wall, from where the room mics stood: the kit tiny in the middle of all that wood and light. The whiteboard in the control room, with *PRODUCED BY* and two names, and the grid, and under *DRUMS*, in shaking left-handed capitals, *PEARL*. Her hands on the faders, the right one flat, the left one resting. The band in the circle, playing, shot from above, from the iso booth window — Ray and Frank and Mikey and Pearl, a circle of four, with a microphone stand on the fourth side and the man at it out of focus, just a blur of red at the edge of the frame. Out of the frame.
 
 She read the headline. *THE ROOM PLAYS TOO*. In big type. The same line, four years later, in a different magazine, by a different writer. No — the same magazine. She checked the spine. The same magazine. The same famous logo. Four years. Six years. Ohio.
 
