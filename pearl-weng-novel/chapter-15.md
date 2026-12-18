@@ -424,7 +424,7 @@ He put it back. He zipped the pocket. He held the bag on his lap the rest of the
 
 The emergency room was bright and loud and full, the way they always were. The TV in the corner was stuck on a cooking show. The chairs were bolted together in rows.
 
-They'd taken her straight through. They'd taken Gerard through another door, on a wheelchair, arguing. And the three of them stood in the middle of the waiting room in their black marching-band uniforms with extinguisher powder in their hair, looking at each other, and a woman at the window said, "Are you with the burn patient? I need someone to do her paperwork."
+They'd taken her straight through. They'd taken Gerard through another door, on a wheelchair, arguing. And the three of them stood in the middle of the waiting room in their black uniforms with extinguisher powder in their hair, looking at each other, and a woman at the window said, "Are you with the burn patient? I need someone to do her paperwork."
 
 Ray looked at the window. Then at Frank.
 
@@ -698,7 +698,7 @@ Ray took the knife and fork out of her hand without a word. He cut the chicken i
 
 "I know," said Ray. "Do it tomorrow."
 
-She looked at the fork. At Ray's big hand holding it. At the lion she'd drawn him in a van in Pennsylvania five years ago, with a guitar in one paw and a sandwich in the other, because he was the one who always made sure everyone ate.
+She looked at the fork. At Ray's big hand holding it. At the lion she'd drawn him in a van almost five years ago, with a guitar in one paw and a sandwich in the other, because he was the one who always made sure everyone ate.
 
 She opened her mouth.
 
