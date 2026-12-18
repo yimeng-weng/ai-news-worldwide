@@ -1008,6 +1008,110 @@ At the end of the ten minutes he didn't stop.
 
 She didn't tell him to.
 
+His hands went on past the elbow.
+
+Slowly. The same long stroke, the same tempo, seventy-two, but not stopping where Rosa's ten minutes stopped. Past the crook of her elbow, where the graft ended and her own skin began again, soft, warm, so different under his palm that he felt it like a key change. Up the inside of her upper arm. To the edge of the gray T-shirt's sleeve, his T-shirt, the old one with the hole in the shoulder, and under it, his fingers spread, to her shoulder, round and warm and still damp from the venue shower.
+
+She didn't open her eyes.
+
+But he heard her breathing change. He'd learned that breathing in a Belleville basement by the light of a melting Santa Claus, nine years ago. Short and light and careful, the breath of somebody crossing a floor that might creak. And now, under his hand, it went long. And then it caught.
+
+He stopped there, with his hand on her shoulder under the T-shirt, and waited.
+
+"The door," said Pearl, without opening her eyes.
+
+He reached behind him and slid the latch on the back-lounge door. It clicked. A small sound. In the bunks beyond it, ten feet away, behind a curtain and a thin plastic wall, Ray was asleep, and Frank, and Mikey, and the drum tech they'd brought on for the UK, and up front Hector was still talking to the driver about engines, his voice a low rumble under the rain.
+
+She opened her eyes and looked at him.
+
+The little reading light was behind her, over the couch, and it made a soft gold edge around her: her wet hair, her bare face, the curve of her cheek. Her eyes were very dark. She looked at him for a long moment, the one beat longer, the way she did, and then she took her legs off his lap, and turned, and came up onto her knees on the couch, and put one knee on either side of him, and sat down in his lap, facing him.
+
+The bus swayed on a long curve of the motorway. She swayed with it. Her hands came up to his face.
+
+"Everybody's asleep," he said. It came out hoarse.
+
+"So be quiet," said Pearl, and kissed him.
+
+---
+
+He'd thought he knew all the ways she kissed. On the beat and off it. Slow and then a flam. He'd thought, after a PATH train and a mattress under a paper moon and a bed in Los Feliz and three hundred mornings with the dryers coming on, that there was nothing left about her mouth he didn't know.
+
+He was wrong. There was this.
+
+This was a kiss she gave with her whole weight. Sitting in his lap with her knees pressed to his hips and her bare left arm, the one he'd just spent ten minutes learning all over again, wrapped around his neck. Nothing between them and the dark but his old T-shirt and the rain on the roof. She kissed him slowly, so slowly, open-mouthed and deep, the way you'd play a song you'd played a thousand times and suddenly heard for the first time. She took her time over his lower lip. She kissed the corner of his mouth, and then the other corner, as if she were evening them out. She drew back the width of a breath, so he could feel her smiling against him, and he chased her, he couldn't help it, he leaned up after her mouth like a plant after light, and she let him catch her.
+
+The bus hit a roundabout. The whole lounge tipped sideways, and she tipped with it, and their teeth knocked, and she laughed into his mouth, silently, her shoulders shaking, her forehead coming down against his, both of them stifling it, *shh, shh*, like kids in a church.
+
+"Shh," he whispered. "You'll wake Frank."
+
+"If I wake Frank," she whispered back, "Frank will never, ever, ever stop talking about it."
+
+"For the rest of our lives."
+
+"He'll put it in a song."
+
+"He'll put it on a *shirt*."
+
+She was laughing so hard and so silently that there were tears in her eyes. He held her face and kissed them off her eyelashes, one side and then the other, and the laughing went out of her slowly and turned into something else, something low and warm, and she pushed his shirt up with both hands.
+
+---
+
+*Pearl.*
+
+She'd always kept the time.
+
+That was the thing she thought, afterward, lying in the dark with the rain on the roof and the motorway going by under them. Her whole life, in every room, she'd been the one keeping the time. For her mother, at a piano, behind her. For a band, behind a singer. For herself, in a corner, by a kitchen table, *one two three four*, sixty beats to the minute, the slowest click there was, because if she was counting, she was somewhere, and if she was somewhere, she wasn't at the bottom of the pool.
+
+Tonight she let him keep it.
+
+She didn't decide to. She just noticed, somewhere in the dark, with his T-shirt gone from between them and her bare skin against his bare skin and his hands on her back holding her to him like something he'd been lent and couldn't believe he'd been trusted with, that she wasn't counting. That she hadn't been for a while. That the tempo in the back lounge of that bus was his, and it was slow, slower than she'd ever have played it, *seventy-two*, the tempo of a zombie love song and a needle going into his jaw, and he wasn't hurrying. He wasn't ever going to hurry. He had all the time in the world, and he was spending it on her.
+
+She let him.
+
+She let it be his. The tempo. The dark. The whole long slow rising thing that went through both of them like a song that starts with one piano note and keeps building and doesn't stop. She had to be quiet. They both did. That was the hardest part, and the best: the bunks ten feet away, the curtain, the plastic wall, and every sound she wanted to make held inside her, held in her chest, so that it had nowhere to go but into him. She put her mouth against his shoulder to keep it in. She held on. She felt him say her name into her neck once, only once, so low it was hardly a word, just breath with her shape in it, and that was the sound she'd remember. Not the rain. Not the motorway. That.
+
+He held her bare left arm the whole time. That was the other thing she'd remember. Not her waist, not her hip. Her arm. The ugly one. The one somebody had put on the internet in red. He held it in his hand, his palm over the graft, gently, the whole time, as if it were the part of her he most wanted to be sure of.
+
+She didn't count anything. Not once. Not even at the end, when it went through her like the last crash of a set, the one you let ring, the one that's still going when the lights come up, when the crowd's already turning for the doors and you're still sitting there with your sticks in the air, listening to it die. She didn't count how long it rang. She just let it.
+
+It rang a long time.
+
+---
+
+Afterward they lay on the back-lounge couch, which was too short for both of them and always had been, tangled under the scratchy bus blanket somebody had left there in Leeds. Her head on his chest. His heart under her ear, slowing. The rain on the roof, steady now, a brushes pattern, slow.
+
+Her left arm lay across his chest, bare. His hand was over it. His thumb moved on the graft, slow, toward her heart. Rosa's stroke. Seventy-two. He didn't know he was doing it.
+
+She knew. She let him.
+
+After a long time, she lifted her head and looked at him.
+
+His eyes were shut. His face in the dim light was soft and wrecked and young, younger than she'd seen it in years, the way it had looked asleep on her shoulder on a wet curb in Glasgow. His hair was stuck to his forehead. His mouth was swollen. There was a red mark on his shoulder in the shape of her teeth.
+
+She looked at the mark.
+
+She'd told him, in April, and in a hallway in August, and on this same couch not an hour ago: *my arm is mine. It isn't true. You can think it for ten minutes.* She'd meant all of it. She still did. Her drums were hers. Her arm was hers. What happened to her was hers.
+
+She put two fingers on the mark on his shoulder. The way she'd once touched a mark over her own heart, in the dark, above a laundromat, to check it was still there.
+
+"Mine," said Pearl.
+
+His eyes opened.
+
+He looked at her. He didn't say anything. He didn't have to. She watched it go into him, all the way down, the way *seven-forty* had once gone into her, on a mattress under a paper moon, with red eggs on the windowsill. She watched his eyes fill.
+
+"Say it again," he whispered.
+
+"No," said Pearl, and put her head back down on his chest, over his heart, and closed her eyes. "Once. I said it once. You'll have to remember."
+
+She felt him laugh, under her, silently, shaking, his arms coming around her.
+
+"I'll remember," he said into her hair. "Once is plenty. Once is the whole record."
+
+Outside, England went by in the dark. On the other side of the plastic wall, Frank turned over in his bunk and said something in his sleep that sounded like *pancakes*. Up front, Hector laughed at something the driver said. The rain kept time on the roof.
+
+Nobody was counting. Not even her.
+
 ---
 
 *Pearl.*

@@ -734,6 +734,286 @@ The man with the groceries slept through all of it.
 
 *Pearl.*
 
+*Kearny. The same night.*
+
+The laundromat was dark when they got there. The dryers had stopped at ten, the way they always did, and the whole building had that after-hours quiet she loved, a quiet with a hum still left in it, the warm smell of detergent coming up through the floorboards like breath.
+
+She went up the stairs first. She could hear him behind her, one step down, close. She could hear him breathing. He hadn't stopped breathing like that since Harrison.
+
+At the top she got the key in the lock on the second try. Her hand wasn't steady. That was new. Her hands were always steady.
+
+She opened the door and didn't turn the light on.
+
+The room was orange. The streetlight came in through the window over the pizzeria's back lot and lay across the floor in a long slant, across the mattress, up the wall, over the rows of postcards, two hundred and some cats looking down in the half-dark like an audience that had been told to be quiet. The paper moon hung from the ceiling, unlit, a pale round shape turning very slowly in the draft from the door.
+
+She heard him come in behind her. She heard the door close.
+
+She turned around and put him against it.
+
+She didn't plan it. Her hands did it. Flat on his chest, both of them, the left one in its sleeve, and she walked him back the one step until his shoulders met the door, and the door rattled in its frame, and he made a sound, low and surprised, like the air going out of him.
+
+She looked up at him.
+
+He was all angles in that light. The streetlight caught the side of his face and left the other side in the dark: the long line of his nose, the cheekbone, the mouth a little open, the hair falling over one eye where it always fell. His eyes were very wide and very dark. He was looking at her the way he'd looked at her on Nestor's couch when Cole said *who*, like a man watching something he couldn't believe he was allowed to see.
+
+His hands were at his sides. Open. Not touching her.
+
+He was waiting. He always waited. Five years of *you ask me*, of *not yet*, of a man who'd sat with his feet four inches from hers in a hotel corridor and not moved, who'd sat on a couch for three Sundays with his pen going through the paper and not stood up. Even now, with her hands on his chest and his back against her door, he was waiting for her to say.
+
+She took his right hand by the wrist and put it on her waist.
+
+Then the left one.
+
+She felt his fingers close. Not hard. Just closing, the way you close your hand around something you've been afraid of dropping. Through her shirt, through the thin cotton, she could feel the heat of each finger separately, and his thumbs, which found the bone at the top of her hips and stopped there, resting, as if they'd found the place they'd been looking for.
+
+"Pearl," he said. Barely a sound.
+
+She went up on her toes and kissed him.
+
+---
+
+It started slow.
+
+That was how she liked it. She'd known that about herself since a rec room in the Valley: she liked to start slow. To hear the room first. Her mouth on his, closed, still, just pressing, the way you'd press your palm flat on a drumhead before you play to feel how tight it's tuned. His lips were cold from outside. They tasted of the night air and, under it, very faintly, of the coffee he'd brought her at ten that morning, which was the most ridiculous thing in the world, and she felt the laugh start somewhere in her chest and didn't let it out.
+
+He didn't move. He let her.
+
+She drew back an eighth of an inch. Not away. Just enough to feel his breath come out against her mouth, shaky, warm. Then she kissed him again, a little to the side, the corner of his mouth. Then his lower lip, just his lower lip, holding it between hers for a second, softly, the way you'd hold a note.
+
+His hands tightened on her waist.
+
+She felt it go through him. She felt it through her palms on his chest, a shudder, as if a string in him had been plucked and was still ringing. His heart was going so hard under her right hand that she could have counted it. She didn't. She didn't want to know the number. She wanted to just *hear* it.
+
+She opened her mouth against his.
+
+And he answered. That was the only word for it. Like a call and response. Like the second voice coming in on a harmony nobody planned. His mouth opened under hers, slow, careful still, asking still, and she felt the warm first touch of his tongue against her lower lip, barely there, a question, and she answered that too.
+
+The kiss went deep.
+
+Not fast. Deep. Like going down into warm water. She stopped knowing where the door was. She stopped knowing where the room was. There was only his mouth, which was softer than it looked and moved against hers like it already knew every tempo she might want, slow and then slower, and the sound he made, low in his throat, when she slid her right hand up from his chest to his neck and felt his pulse under her fingers going like a snare roll. She kept her hand there. She wanted to feel it. She wanted to feel what she was doing to him.
+
+His hands moved. Up from her waist, slowly, along her sides, over her ribs, over the shirt. Every rib. One at a time. Like he was counting them, and she knew he wasn't counting them, because he never counted anything; counting was hers. He was just learning them. Learning her the way she'd once learned the bones of his back on this same mattress, by feel, in the dark, a year ago.
+
+She took a fistful of his shirt at the back and pulled him closer.
+
+He made a sound into her mouth that she would hear for days.
+
+---
+
+*Gerard.*
+
+He didn't know how long they stood against the door. He lost it. He lost everything.
+
+He'd kissed her before. In a rec room with four dead keys. On a bench by a black river, once, before it had a name. On this mattress, a year ago, when she'd told him *not all the way* and he'd said *yes* and meant it with his whole body. He'd kissed her a hundred times since, in the morning with the dryers coming on, at the door when he left on Tuesdays, quick and sweet and ordinary, a kiss you could give in front of Halina.
+
+This wasn't that.
+
+This was what happened when she'd sat at a board for three Sundays and let him watch her not need anybody, and then said, out loud, in a room, *the guy who brings the coffee*. When she'd put her mouth by his ear on a train and said it again. He'd been holding something in his chest since ten o'clock that morning, since Cole's cup went down by her right hand, and now she'd put him against her own door and opened her mouth and let it all out of him at once.
+
+She kissed the way she played. He'd thought that once before and it was still true. On the beat, steady, sure, for a long time. And then, when he'd started to trust it, a little ahead. A little behind. A flam across the bar line. Her mouth would slow down until he was almost begging for her, and then her teeth would close, very lightly, on his lower lip, and pull, and let go, and he'd hear himself make a sound he'd never made in his life.
+
+He let go of her waist. He put his hands on her face.
+
+Both sides. His palms on her jaw, his fingers in the hair behind her ears, the short hair, grown out now past her collar, soft. He held her face and kissed her back the way he'd wanted to for three weeks. For three years. For seven. He kissed her like he'd been starving and somebody had finally put a plate in front of him, and he didn't care if it was too much, he couldn't care, and she didn't pull away. She came up onto her toes, and her right hand was in his hair now, at the back of his head, closing, holding him there, and her sleeved left hand was flat against his chest over his heart, pressing, as if she were holding a door shut or holding one open, and he couldn't tell which, and he didn't care.
+
+He walked her backward.
+
+Three steps. Four. Off the door, across the floor, through the bar of streetlight that lay across the boards, and he felt it go across his face, orange, warm, and saw it light her up for one second: eyes shut, lashes dark on her cheeks, her mouth red and wet and open against his, a flush all down her throat, her face bare. Then the backs of her knees met the edge of the mattress, and she went down, and took him with her.
+
+They ended up on their knees. Facing each other. In the middle of the mattress, in the dark under the paper moon, her knees between his, both of them breathing like they'd run up the stairs instead of climbed them.
+
+She looked at him. Her eyes were open now, very black, the pupils so wide there was almost nothing else.
+
+"Okay?" he said. His voice was wrecked.
+
+"Don't ask me that." She was breathing hard. "Not tonight. Not every two minutes." She took his face in both her hands, one bare and warm, one in the sleeve. "If I want you to stop, I'll stop you. You know I will. I'm very good at it."
+
+He laughed. It came out shaking.
+
+"You're the *best* at it," he said.
+
+"So stop asking." And she pulled his mouth back down to hers.
+
+---
+
+*Pearl.*
+
+She got her hands under his shirt.
+
+She'd wanted to since the train. Since before. Since Nestor's, if she was honest; since she'd heard his pen go through the paper and known exactly what his face was doing on the couch behind her without turning around. She slid her right hand up under the hem of his T-shirt at the back and laid it flat on his skin.
+
+He was warm. He jumped anyway. Her fingers were cold from outside, and she felt every muscle in his back go tight under her hand and then, slowly, let go.
+
+She ran her hand up his spine.
+
+She knew his spine. She'd learned it a year ago on this mattress, and before that, for five years, from behind a drum kit, the long line of his back under a wet shirt in a hundred hot clubs, the way it bent when he sang the low notes and straightened when he went for the high ones. She'd known his back better than his face for most of her life. She ran her fingers up it one knob at a time, slowly, and she started to count them, out of habit, *one, two, three*, and he kissed her neck, right under her ear, at the hinge of her jaw, and she lost the count at four.
+
+She didn't start again.
+
+She pushed his shirt up. He understood. He sat back on his heels and pulled it off over his head, one-handed, the way men did, and dropped it somewhere off the mattress, and knelt there in front of her in the orange light.
+
+She looked at him.
+
+She didn't hurry. She'd seen him without a shirt a hundred times. In vans and on buses and in dressing rooms, peeling off a soaked stage shirt, it had never meant anything. She'd never let herself *look*. Now she did. Pale, in that light, almost silver. Thin. Thinner than he'd been on the road; he'd been drawing too much and eating too little. The long collarbones. The narrow chest rising and falling fast, the ribs showing a little with each breath. His hands, the ink still on them from the pen, resting on his thighs, open, not reaching, waiting.
+
+And his face. Watching her look at him. Not hiding from it. Letting her.
+
+She put her bare hand flat in the middle of his chest. She felt his heart come up into her palm.
+
+"There," she said, without knowing what she meant.
+
+He put his hand over hers. He held it there. Then he slid his other hand to the hem of her shirt, at her side, and stopped, his fingers just under the edge of it, against her skin.
+
+He didn't ask. She'd told him not to. He just waited, with his hand there, and looked at her.
+
+She lifted her right arm.
+
+He took her shirt off the way he'd once painted a scar onto her face, slowly, with total attention, as if it were the most important thing he would ever do with his hands. Over her right arm. Then, carefully, so carefully, down along the left, over the sleeve, easing the cotton past her elbow and her wrist and her curled fingers without catching anything, without pulling, without once letting the fabric drag on the graft underneath. Then he put it down on the floor beside the mattress, folded, which made her laugh, a small helpless sound in the dark.
+
+"You *folded* it."
+
+"I didn't want to just throw it," he said, and she saw that he meant it, and something in her chest went over like a cymbal stand.
+
+She knelt there in her bra and her jeans and the beige sleeve on her left arm, in the streetlight, and let him look.
+
+He looked at her the way he'd looked at her listening face from Nestor's couch. Like she was something he wanted to get right. His eyes went everywhere. Her shoulders. Her throat. The pale skin over her breastbone, where her heart was going so hard she was sure he could see it. The faint white scar at the base of her left thumb, which she'd told a school nurse came from a car door. Her stomach, which was tight, and shaking a little, because she was cold, and because she wasn't.
+
+Nobody had ever looked at her like this. Everybody who'd ever looked at her had looked at her like she was a problem, or a girl, or a story. *The girl in the band.* *The rumored girlfriend.* *The burn.*
+
+He was looking at her like she was a song he'd heard once in another room, and had been trying to find again his whole life.
+
+"You're shaking," he said softly.
+
+"So are you."
+
+"I know."
+
+He leaned in and kissed her collarbone.
+
+Just there. The left one. Slow and open-mouthed, his breath hot on her skin, and then the hollow at the base of her throat, and then the right collarbone, as if he were evening them out, and she put her hand in his hair and held on and let her head go back and looked up at the paper moon turning slowly over them in the dark, and didn't think about anything at all.
+
+---
+
+*Gerard.*
+
+He could have stayed there forever. At her throat. At the place where her pulse was.
+
+He'd thought about this place for years. On buses, in the dark, with his eyes shut. The hollow under her jaw, where her pulse showed when she was counting in, where he'd seen it jump on a thousand stages over his shoulder, a tiny beat under the skin, the only part of her that ever gave away how hard she was working. He put his mouth on it now and felt it go under his lips, fast, *fast*, faster than she ever played, and he thought, *I did that*, and the thought went through him like a current.
+
+And then the other thing came. The thing from the couch. The thing from three Sundays of a twenty-three-year-old with a jaw leaning on her console.
+
+It came up from the bottom of him and he couldn't stop it.
+
+He kissed her throat harder. He felt her gasp. He opened his mouth against the side of her neck, under her ear, and held it there, and pulled, slowly, the way he'd never let himself do, not once, not with her. He felt her whole body go still under his hands and then arch, up, toward him, her hand fisting in his hair, not to pull him away. To keep him there.
+
+He made himself stop. He made himself lift his head. He was breathing like he'd been underwater.
+
+"Sorry," he said. "I — sorry. That'll show. I didn't —"
+
+She was looking at him with her lips parted and her eyes half shut and a flush gone all the way down to her chest.
+
+"You wanted to," she said.
+
+He couldn't lie to her. He'd never been able to.
+
+"Yes."
+
+"Because of him."
+
+"Because of — yes. No. Because of *you*." He shut his eyes. "Because you said it in a room and I've been — I wanted there to be something. On you. That nobody else put there. I know that's —" He stopped. "I know. You're yours. I *know*."
+
+She was quiet for a moment.
+
+Then she took his hand, his right hand, in her bare one, and moved it. Slowly. Down from her neck. Over her collarbone. And laid it flat on her chest, just under the left collarbone, high on the pale skin over her heart, where her bra strap began. A place a T-shirt would cover. A place nobody would ever see.
+
+"Here," said Pearl.
+
+He opened his eyes.
+
+"Not on my neck," she said. Her voice was very low and very steady, and her heart was going under his palm like it was trying to get out. "Not for Cole. Not for the PATH train. Not for anybody to see." She held his hand there. "Here. Where nobody sees it but me. Where I'll know it's there, every time I get dressed, all week, and nobody else on earth will."
+
+He stared at her.
+
+"I'm not giving you my neck," she said. "I'm giving you this. Because I decided." Her mouth moved at the corner, the smallest thing. "So take it."
+
+He bent his head.
+
+He kissed the place she'd shown him. Slowly. Openly. And then he did what she'd given him leave to do, and he did it for a long time, his mouth on her skin over her heart, and he felt her hand come up and cradle the back of his head and hold him there, and he heard her make a sound, high and soft, a sound she'd never let him hear before, and felt it in his chest like a note held so long it stopped being a note and became a room.
+
+When he lifted his head, there was a dark mark on her skin in the orange light. Over her heart. Under the strap.
+
+She looked down at it. She touched it with two fingers, curious, the way she'd touch a drumhead to see how it had taken the tuning.
+
+"There," she said. And she smiled at him, the real one, and he thought he might actually die.
+
+---
+
+*Pearl.*
+
+They went down onto the mattress.
+
+She didn't know who did it. Both of them. They went down sideways, tangled, her back on the sheet and him over her, propped on his forearms so his weight wouldn't touch her left arm, which was the first thing he always did, every time, without thinking, even now, even like this. Skin to skin from the waist up. He was hot. She hadn't known a person could be so hot. She pulled him down until there was no space between them at all and felt his heart going against hers, out of time, two drummers who'd never rehearsed, and then, slowly, without either of them trying, falling in.
+
+She kissed him. He kissed her. She lost track of which was which.
+
+His hand slid down her side, over her ribs, over her hip, and stopped at the waistband of her jeans. Just resting. His thumb moving very slowly on the bare skin above the denim, back and forth, the way he'd moved it across her knuckles on a piano in a rec room four years ago, before anything.
+
+She felt it everywhere.
+
+She felt it all the way down. She arched up into his hand without deciding to, and heard herself make the sound again, and felt him shudder above her at the sound of it, his forehead coming down against hers, his breath breaking.
+
+And she knew, right then, with his thumb on her hip and his heart against hers, that if she didn't say it now, she wouldn't say it at all.
+
+She wanted to not say it. She wanted it so badly her hands shook.
+
+"Gerard."
+
+He stopped. Instantly. All of him. His hand went still on her hip. He didn't lift his forehead from hers, but he stopped moving, and she felt the effort it cost him go through his whole body like a held breath.
+
+"Not all the way," she whispered. "Not tonight."
+
+"Okay." It came out of him ragged. "Okay. Yes."
+
+"I want to." Her voice cracked. She made herself keep going. "I want you to know that. I want to *so* much, I can't — but I said, a year ago, on this mattress. After I ask. When I'm —" She swallowed. "When nobody can put a word in front of my name but me. I want to come to you as *that*. Not as the girl who used to play drums. Not yet. I'm close. I'm so close. But not yet."
+
+He lifted his head. He looked down at her in the streetlight.
+
+His face was wrecked. His mouth was red and his hair was in his eyes and his chest was heaving and his whole body was shaking with the stopping. And he was smiling at her. Not a brave smile. A real one. Wet-eyed and helpless and so open she could have walked straight into it.
+
+"Then I'll wait for the number," he said. The thing he'd said a year ago.
+
+"You're very annoying when you're good."
+
+"I learned it from a drummer."
+
+She laughed. She couldn't help it. She laughed with her whole body, under him, and he laughed too, and he put his face down into her neck, careful of the mark he'd almost made there, and they lay there laughing and shaking and holding on to each other in the orange dark with the paper moon going round and the two hundred cats on the wall looking politely away.
+
+Afterward they lay on their sides, facing each other, the way they had the first night. Her knee between his. His hand flat on her back, not moving, just there. Her sleeved left arm folded between their chests, against his heart, where he always put it, because he knew it ached at night and his body was warm.
+
+She could feel the mark under her bra strap. A small hot place over her heart. She kept touching it in the dark, with two fingers, to check it was still there.
+
+"Stop that," he murmured, half asleep. "You'll make it worse."
+
+"I'm counting it."
+
+"You can't count a hickey."
+
+"I can count anything," said Pearl, and felt him laugh against her forehead, and closed her eyes.
+
+Just before she fell asleep, very quietly, into his chest, so quietly she wasn't sure he'd hear:
+
+"The guy who brings the coffee."
+
+His hand moved on her back. Slow. Once.
+
+"Every day," he said. "For the rest of your life. Black. From the place by the PATH." He was quiet. "I'm going to bring you coffee until you're ninety, Pearl Weng."
+
+She didn't answer. She didn't need to. She was asleep before he finished the sentence, with her hand over the mark, and he lay awake for a long time afterward, listening to her breathe, and didn't count anything at all.
+
+---
+
+*Pearl.*
+
 *Kearny. Autumn 2008 – Spring 2009.*
 
 Brian kept his word.
