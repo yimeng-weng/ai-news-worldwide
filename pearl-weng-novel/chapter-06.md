@@ -316,6 +316,490 @@ She picked up the pen. Her hand, she noticed with some surprise, was not quite s
 
 ---
 
+Gerard noticed in the fourth song.
+
+Not because she was late. She was never late. She played the whole set in Hoboken that Thursday the way she always played, dead center of every beat, the fills clean, the kick like a door shutting in another room. Nobody in the club could have heard anything wrong, because there wasn't anything wrong to hear.
+
+It was what she did between songs.
+
+Every night for a year and a half, in the four seconds between the end of one song and the count-in of the next, Pearl did the same three things. She wiped her right palm on her thigh. She touched the edge of the floor tom with two fingers, as if checking it was still there. She looked up at the back of his head. He'd never told her he knew about the third one. He'd only found out because of a mirror behind a bar in Allentown.
+
+That night, after the fourth song, she did the first two. Then she didn't look up. She closed her eyes.
+
+She kept them closed for the whole four seconds, and then she opened them and counted in the fifth song, and it was perfect.
+
+He watched her in the gaps after that. Five, six, seven. Eyes closed every time. Above the mask, her forehead was wet. Pearl didn't sweat on stage. She ran cool. It was a joke in the van; Frank came off soaked to the skin and she came off looking like she'd been reading in a library. Tonight there was a dark line all the way around the top edge of the mask where it was soaking through.
+
+At the end of the set she didn't come out from behind the kit. She sat there while the house lights came up, sticks across her knees, and the crowd went out past her into the rain, and the bar staff started stacking chairs. She sat there until Ray had his amp half packed. Then she got up, slowly, like a much older person, and took the snare off its stand, and started breaking down.
+
+Gerard went over.
+
+"Hey," he said.
+
+"Hey." She didn't look at him. She was loosening a wing nut. Her fingers slipped on it twice.
+
+"You okay?"
+
+"Fine."
+
+He stood there. She got the wing nut off. She put it in the little tin where the wing nuts went, and missed the tin, and it rolled away across the stage, and she watched it go, and didn't go after it.
+
+Pearl always went after the wing nut.
+
+---
+
+The load-out at that club was up the back stairs to the alley. Fourteen concrete steps, steep, with an iron rail, and the van double-parked at the top with the hazards on and the rain coming down sideways under the streetlight.
+
+She took the snare case. She always took the snare case. Frank tried to take it from her at the bottom of the stairs, cheerfully, the way he sometimes did, and she said "No" the way she always said it, and went up first.
+
+Gerard was behind her with the floor tom.
+
+He was watching her feet, because there was nothing else to watch. Step. Step. On the sixth step her right hand went out to the rail, which it had never done before, not once, not in a year and a half of stairs. On the eighth step she stopped.
+
+She just stood there. Snare case in her left hand. Right hand on the rail. Head down.
+
+"Pearl."
+
+She didn't answer. He watched her knees bend, slowly, not like a fall, like somebody who'd decided to sit down and was doing it carefully. She sat on the eighth step with the snare case across her lap, in the rain coming down the stairwell, and put her forehead down against the top of the case.
+
+He put the floor tom down on the step below. He didn't remember deciding to. He was beside her on the step, crouching, and he said her name again, and she said, into the snare case, very clearly:
+
+"Give me a minute."
+
+"Pearl —"
+
+"I'm fine. The step was wet. Give me one minute."
+
+He didn't think about it. That was the thing he'd remember afterward, for years: he didn't think. If he'd thought, he'd never have done it, because she didn't let anybody touch her, everybody knew that, it was the first rule of Pearl, a year and a half and he could count on one hand the times he'd touched her at all.
+
+He put the back of his hand against her forehead, just above the mask.
+
+It was like touching a radiator.
+
+He took his hand away. He put it back, palm this time, flat, as if the first time might have been a mistake. Then the side of her neck. Her skin was dry and burning and her pulse was going under his fingers like something trying to get out.
+
+She hadn't moved. She hadn't flinched. She hadn't pulled away or said *don't* or gone still in that way she went still. She'd just let him.
+
+That was when he got scared. Not at the heat. At the fact that she let him.
+
+"Pearl. Jesus Christ. You're on *fire*."
+
+"It's a hundred and three," she said, into the snare case. "Maybe four. I took something before the show. It wears off after two hours." She lifted her head. Above the mask, her eyes were glassy and very calm. "It wore off in the fourth song."
+
+He stared at her.
+
+"You *knew*? You played the whole —"
+
+"It's a Thursday," said Pearl, as if that explained it. "Brian had the guy from the paper coming." She put her hand back on the rail. "I'm going to get the bus. There's one to Kearny. You take the van."
+
+"You're not getting a *bus*."
+
+"I've got the bus schedule." She stood up. She did it in a way he'd never seen anybody stand up: in three stages, like counting it out. Rail. Knee. Up. She stood on the eighth step for about two seconds. Then the color went out of the strip of face above the mask, all at once, like a light being switched off, and her hand slipped on the wet rail, and he caught her by the elbow and the back of the coat and sat her down again before he'd finished being afraid.
+
+"*Frank!*" he yelled down the stairs. "*Ray!*"
+
+---
+
+Frank would remember the stairs for a long time, but what he'd remember longest was the stairs in Kearny.
+
+They got her into the van. That part was fast. Ray took the snare case out of her lap like he was taking a baby from somebody who was falling asleep, and Mikey already had the side door open, and Gerard more or less carried her the last six steps, with her protesting the whole way in a voice that sounded perfectly normal, perfectly reasonable, like someone asking a waiter for the check. *I can walk. I can walk. Put me down, Gerard, I can walk.* She couldn't walk.
+
+They put her in the middle bench with Gerard's coat over her. She shivered so hard under it that Frank could hear her teeth.
+
+"Hospital," said Ray, at the wheel. "Hoboken's got one, it's like ten blocks —"
+
+"No."
+
+It came out of the coat, flat, final.
+
+"Pearl —"
+
+"I don't need a hospital. I need my room." A pause while her teeth went. "I know what this is. I know how it goes. Take me home and I'll show you." Another pause. "Please."
+
+None of them had ever heard her say please. Not like that. Not like it was the last thing in her pocket.
+
+Ray looked at Gerard in the rearview mirror. Gerard looked at the coat. Ray put the van in drive and turned toward Kearny.
+
+The van smelled like wet gear and the cigarette Frank had wanted all night and hadn't had. The windshield wipers went back and forth. Nobody said anything for a while. Then Frank, because he was Frank and he couldn't stand it, turned around in the passenger seat and looked at the coat.
+
+"Pearl," he said. "You know what, I'm not even mad. That was like, top five. The bridge on the new one. You did the thing with the hats. You played the whole set at a hundred and four degrees and you did the *thing with the hats*."
+
+From under the coat, after a long time: "A hundred and three."
+
+"Oh, okay. Sorry. *Only* a hundred and three."
+
+Something under the coat might have been a laugh. Or the shivering. He couldn't tell.
+
+---
+
+Then the stairs in Kearny.
+
+The door to the room above the laundromat was at the top of a straight, narrow flight of nineteen wooden steps, steep as a ladder, with no rail at all, just a wall on each side close enough to touch both. Frank had carried a milk crate of records up those stairs in October. He'd had to turn sideways.
+
+They got her out of the van and as far as the bottom step. Then she stopped, and put her hand on the wall, and looked up at the nineteen steps the way you'd look at a mountain.
+
+"I'll carry you," said Ray. Ray could have. Ray could have carried all of them.
+
+"No."
+
+"Pearl, come on, you can't —"
+
+"I said no." Not loud. She never got loud. She just said it, and it landed in the narrow stairwell like a stick on a rim, and Ray took his hands back.
+
+And then Pearl Weng did a thing Frank never, ever forgot.
+
+She turned around and sat down on the bottom step. Facing out. Facing them. And then she put her hands flat on the step behind her and lifted herself up onto the second step. Sitting. And then the third. Backward, one step at a time, on her hands and the seat of her jeans, with her face very white and very calm above the mask, counting under her breath.
+
+"What are you —" said Frank.
+
+"If I'm already sitting down," said Pearl, "I can't fall down." Fourth step. "It's simple." Fifth.
+
+Nobody said anything.
+
+Gerard went up first. Not ahead of her. Behind her, above her, backward, one step higher than she was every time, with his arms out on either side of her, not touching her, his hands open a few inches from her shoulders the whole way up, the way you'd walk behind a kid on a bike the first time without the training wheels. Ray came after, at her feet, carrying the snare case, because she'd said *the snare comes up, it doesn't stay in the van overnight, somebody will steal it*. Mikey came last, with the bag of sticks.
+
+Frank stood at the bottom of the stairs and watched.
+
+Nineteen steps. It took her almost four minutes. She counted every one under her breath. Around the twelfth she stopped for a long time with her head back against Gerard's knees, the only time she touched him, eyes shut, breathing fast and shallow. Then she said "Thirteen," and went on.
+
+Frank had grown up sick. He knew every kind of being carried. Being carried to the car. Being carried by an orderly. Being carried up to bed when you'd fallen asleep in front of the TV with a fever, and pretending you were still asleep so nobody would put you down. He'd been carried his whole childhood. He'd hated every minute of it and he'd have given anything, at seven, at nine, to have been strong enough to say *no*.
+
+He'd never seen anybody who'd rather go up nineteen stairs on their hands than be picked up.
+
+He thought: *Somebody taught her that.*
+
+He didn't know who. He didn't know anything about her, really, he realized, standing at the bottom of the stairs in the wet. A year and a half. He didn't know where she was from, exactly, or what had happened in October that had put her on the Ways' couch for nine days with a duffel bag. She never said. You didn't ask. It was the first rule of Pearl.
+
+He went up the stairs after them.
+
+---
+
+The room was cold. It was always cold; the radiator clanked and hissed all winter and never did much. Gerard got her onto the mattress. She was shaking too hard now to undo her own boots, so Mikey crouched and did them, without a word, the laces first and then the boots, and set them side by side by the wall with the toes lined up, which was how she left them.
+
+She lay on her side with Gerard's coat still over her and pointed at the milk crate by the window.
+
+"Bottom," she said. "Under the records. Ziploc."
+
+Frank got it.
+
+It was a gallon Ziploc bag. He held it up under the paper moon and the four of them looked at it.
+
+It was a kit. That was the only word for it. A glass thermometer in a plastic case. A digital one, the kind with the beep. Two bottles of Tylenol, two of Advil, a box of the decongestant you had to ask the pharmacist for. A packet of oral rehydration salts with the instructions in a language Frank didn't read and a stranger's handwriting in English underneath. Cough drops. A roll of masking tape. A black Sharpie.
+
+Every bottle had a strip of masking tape on it, and on every strip, in small square capitals, something written.
+
+*TYLENOL. EVERY 4 HRS. NOT MORE THAN 6 IN 24.*
+
+*ADVIL. EVERY 6. WITH FOOD. ALTERNATE W/ TYLENOL. 2 HRS APART.*
+
+*SALTS: 1 PACKET, 1 LITER. DRINK ALL OF IT EVEN IF YOU DON'T WANT IT.*
+
+And on the thermometer case, on its own strip of tape, written larger than the rest, gone soft and gray at the edges from being handled:
+
+*IF 104: GO.*
+
+Underneath that, smaller, a phone number. A cab company.
+
+Frank read it twice. He felt something go cold in the back of his neck, worse than the van, worse than the stairs.
+
+"Go where?" he said.
+
+"Hospital." From the mattress. Her eyes were closed. "The ER. It's on the back. The number. They come in ten minutes, even at four a.m."
+
+"By *yourself*?"
+
+She didn't answer that. She didn't have to. It was right there on the tape.
+
+Gerard was sitting on the floor by the mattress with his back against the wall. He hadn't taken his eyes off the bag.
+
+"How do you know all this?" he said. "The hours. The two hours apart." His voice was very quiet. "Pearl. How many times have you done this?"
+
+A long pause. The radiator clanked.
+
+"Enough," said Pearl. "It's fine. I'm good at it."
+
+"Who looked after you?"
+
+"I did."
+
+Nobody said anything.
+
+Then she opened her eyes and looked at them, all four of them, standing around her mattress in the first room in her life with a lock only she had the key to. Four wet men in an eleven-by-fourteen room. She looked at them the way she looked at a contract, finding the number.
+
+"Tylenol now," she said. "Advil at one. Tylenol at three. It breaks around four. It always breaks around four. If it doesn't break by five, or if it goes to a hundred and four, I go." She closed her eyes again. "That's all. You can go home. Thank you for the ride. I mean it."
+
+Ray was already filling a glass at the little sink.
+
+"Okay," he said. "We'll do it like that."
+
+"You can go home, Ray."
+
+"Yeah," said Ray. "No."
+
+---
+
+What Frank noticed, later, was how fast they split it up, without talking about it. Like a band. Like the first time they'd ever played "Early Sunsets" all the way through without stopping, nobody counting it off but Pearl, everybody just knowing where they went.
+
+Ray went to the CVS on Kearny Avenue with Frank's money and his own, and came back forty minutes later wet to the knees with three bags. Gatorade in four colors because he didn't know which one she'd want. Saltines. A heating pad. A second blanket, fleece, printed with cartoon penguins in scarves, the only one they had. A bag of clementines. A box of mac and cheese and a small pot, because she didn't have a pot, he'd checked.
+
+Then he looked at the radiator. He listened to it for a minute, with his head on one side, the way he listened to a guitar that was out. Then he went down to the van and came back with a flathead screwdriver and a coffee can, and knelt in front of the radiator, and opened the little valve at the top, and let it hiss and spit into the can for a long time until water came out instead of air. Then he closed it.
+
+Twenty minutes later the room was warm. Actually warm. For the first time since October.
+
+Pearl, on the mattress, under the coat and the penguins, opened her eyes and looked at the radiator. She didn't say anything. But Frank saw her look at Ray, and he saw Ray see it, and Ray just shrugged and wiped his hands on his jeans and said, "Air in the pipes. Old buildings," and went to boil water for the mac and cheese.
+
+Mikey didn't stay in the room.
+
+He went out and sat on the top step of the stairs, just outside the door, with the door half open. Frank went out to him around midnight.
+
+"You coming in?"
+
+"No." Mikey had his knees up and his elbows on them. "She doesn't want everybody looking at her. Somebody should be out here." He paused. "So she knows she can say get out, and there's still somebody."
+
+Frank sat down next to him.
+
+"Mikey. Do you know what happened? In October?"
+
+Mikey didn't answer for a long time.
+
+"I know she knocked on the door at four in the morning," he said finally. "I know she had a bag." He looked at the stairwell. "Don't ask her who, Frank. Whatever you do. If you ask her who, she'll say thank you very much and she'll go. She'll go somewhere we can't find her."
+
+Frank looked at him.
+
+"Okay," he said.
+
+He went back in and sat down on the floor at the end of the mattress, as far from her face as he could get in eleven by fourteen. He found a pen in his jacket and turned over the set list from the show, the one he'd peeled off the floor and stuffed in his pocket, and on the back, in the light of the paper moon, he drew a grid.
+
+TIME. TEMP. WHAT. Three columns. He wrote: *11:40. 103.6. TYLENOL x2. RAY'S GATORADE (BLUE).*
+
+He didn't talk. That was the thing. Frank Iero, who talked through movies, talked in his sleep, talked to people's dogs, talked through the national anthem at a hockey game once until a man in front of them turned around: Frank sat at the end of Pearl's mattress for six hours and didn't say a word, because he'd watched her flinch in the van every time somebody's voice went up, and he'd understood, somewhere in the middle of the Pulaski Skyway, that being quiet was the only thing he had that she'd take.
+
+---
+
+The fever came the way it always came: in a wave, in the dark, with the room going far away.
+
+She knew the shape of it. She'd known it since she was fifteen.
+
+It was February, that first time. Hawthorne. She'd been sick for two days, in her room at the top of the stairs, and on the second night it went up so high that the ceiling started to breathe.
+
+Her father didn't come up. He'd come to the door once, the first day, and looked at her in bed at four in the afternoon and said, in the language of the house, *A son doesn't lie down in the daytime*. And then he'd gone back downstairs.
+
+Her mother came up once a day. She didn't come in. She left things on the top step outside the door, the way you'd leave food for a cat you weren't allowed to keep: a glass of water, a bowl of rice porridge going cold, two of the strong pills from the Chinese pharmacy in Fort Lee wrapped in a twist of paper. Pearl would hear her set them down. Then the stairs, going back. Her mother never knocked. Pearl understood that too. If her mother came in, he'd know. If her mother came in, there would be a conversation in the kitchen afterward, about softness, about how girls were ruined, about how *this* was why.
+
+So Pearl took the pills, and lay there, and learned.
+
+The strong pills worked. That was the first thing. Forty minutes after, the ceiling would stop breathing, and the sweat would come, and she'd feel almost human, almost cool. And she'd think: *it's over*.
+
+It wasn't over. Two hours. Almost exactly two hours. Then the cold would come back up from her feet, and the shaking, and by the third hour she'd be back where she'd started, or higher.
+
+She started to count.
+
+She'd always counted. Since five, in a corner by a kitchen table. But this was the first time she counted *time*. She'd look at the clock radio when she took the pills: 9:14. She'd count. She'd write it on the inside of her left wrist in ballpoint, the numbers going down her arm toward the elbow as the night went on: *9:14 PILL. 9:55 BETTER. 11:20 COLD AGAIN.* Two hours. Every time. The fever had a tempo. It was slow and it was terrible and it was absolutely regular, and once she knew the tempo, she could play inside it.
+
+On the third night, the glass thermometer said a hundred and four and something. She couldn't read the something. The line kept moving.
+
+She lay there and thought about it the way she'd think about a fill she couldn't land. Calmly. From the outside.
+
+Her mother had gone to bed. Her father had gone to bed. Nobody was going to come up the stairs. She'd known that since five. If she wanted somebody to come, she'd have to be the somebody.
+
+So she practiced standing up.
+
+The first time, the room went black and she sat down hard on the edge of the bed. She waited. She counted sixty. The second time, she got all the way up, and the floor tipped like the deck of a ship, and she sat down again. Sixty. The third time, she held on to the desk, and stood, and counted to thirty standing, and didn't fall.
+
+Three tries. She remembered that. Three tries to stand at a hundred and four. Sixty between each one.
+
+She put on everything she owned. Two sweaters. Her school coat. A hat. She took twenty dollars from inside the hollowed-out *Pride and Prejudice* on her shelf, where she kept the money nobody knew about. She went down the stairs in her socks, carrying her shoes, counting the steps so she'd know which ones creaked. She called a cab from the kitchen phone in the dark, in a whisper, in English. The man said ten minutes.
+
+She sat on the front step in the cold to wait. She was afraid if she sat inside she'd lie down. She counted the whole ten minutes. Six hundred. She could feel each number holding her up, like a rung.
+
+The hospital in Paterson said it was pneumonia. Left lung. A nurse with a gold cross on a chain put a needle in her hand for the drip and asked, gently, *Where are your parents, honey?*
+
+*Asleep,* said Pearl.
+
+The nurse looked at her for a long moment. Then she went and made a phone call.
+
+Her father came at seven in the morning. He was dressed for work. He signed where they pointed. He drove her home without speaking, and the radio was off, and the heater was off, and at the last red light before their street, without looking at her, he said one thing.
+
+*Don't do that again.*
+
+She'd understood him perfectly. He didn't mean *don't get sick*. He meant *don't let anybody see*.
+
+She never did, after that. She got sick four more times before she left that house. Every time, she did it the way she'd learned: the pills, the clock, the numbers down her wrist, the three tries to stand. She bought her own thermometer. She bought the masking tape. She wrote the labels in the order she'd need them, so that if she ever got too sick to think, the labels would think for her.
+
+The last label she wrote was the one on the thermometer. *IF 104: GO.*
+
+It was the most important one. It was the one that meant nobody would ever have to come.
+
+---
+
+She woke up and the room was warm.
+
+That was wrong. The room was never warm. She lay very still and tried to find the number. The clock radio said 1:52.
+
+*Advil at one.* She'd missed it. She'd slept through. The panic came up through the fever, sharp, white —
+
+"You took it."
+
+Gerard's voice. Quiet. From the window.
+
+He was sitting on the floor under the window, facing the glass. His back was to her. He'd been sitting like that, she realized, slowly, for a long time. She remembered now. Around midnight she'd said *I can't sleep with people looking at me*, and Ray had gone out to the stairs with Mikey, and Frank had gone down to the very end of the mattress and turned his back and started writing something, and Gerard had said, *Can I sit by the window? Facing the window. I won't look.*
+
+And she'd said *fine*, because she was too tired to say anything else.
+
+"Ray gave you the Advil at one," he said, to the window. "With the mac and cheese. You ate four bites. You told him the cheese was the wrong color. You don't remember."
+
+She didn't.
+
+"It's on Frank's chart," he said. "He's keeping a chart. On the back of the set list. He's been doing it all night. I didn't know he could be quiet for that long. None of us did. I think he's in pain."
+
+From the end of the mattress, Frank, very softly, without turning around: "Shut up."
+
+She looked at Gerard's back.
+
+He was in a T-shirt. His coat was on her. He was sitting cross-legged on the bare floor under the window with his shoulders hunched and his hair in his face, and in front of him, the window glass, black with night, the pizzeria's back lot dark beyond it.
+
+And in the black glass, very faintly, she could see the room. The paper moon. The mattress. Herself, under the penguins.
+
+He could see her too. In the glass. If he looked.
+
+She watched him not look. She watched him lower his eyes, every time they drifted up, to his own hands in his lap. Every time. Down. Over and over. As if it were costing him something.
+
+"Gerard."
+
+"Yeah."
+
+"Are you still there?" She knew he was. She could see him. She didn't know why she asked.
+
+"Yes."
+
+"Don't turn around."
+
+"I won't."
+
+She closed her eyes. She said something else, she thought, after that. Something in the wrong language. She could hear her own voice saying it, a long way off, soft, in the language of the lane. A word with two syllables. She said it more than once.
+
+He didn't turn around.
+
+---
+
+He didn't understand any of it. It was all in Chinese, or something like it. Low and quick and slurred with fever, the words running together. She was asleep, or not quite asleep. She was talking to somebody.
+
+Then she said a word over and over. Two syllables, soft. Not the way she said anything, ever. The way a kid says a word.
+
+He didn't know what it meant. He knew, without knowing how he knew, that it was a person. That she was asking for somebody. And that the somebody wasn't in this country, or wasn't anywhere anymore.
+
+He sat with his back to her and looked at his hands and didn't turn around. It was the hardest thing he'd ever done. Harder than the stage. Harder than the stairs. He wanted to turn around so badly his neck hurt. He wanted to go and kneel by the mattress and put his hand on her forehead again and say *I'm here, it's me, it's Gerard*, which wasn't the name she was asking for and wouldn't help.
+
+She'd said *don't turn around*.
+
+So he didn't. He gave her the only thing she'd asked for. A person in the room who didn't look.
+
+There was a flask in the inside pocket of the coat she was wearing. He knew it was there. He thought about it once, around two. Then he thought: *It's on her*. And he didn't think about it again.
+
+He thought about Clara, once. He should call. He didn't have a phone. Pearl had a phone, the ugly beige one by the door. He didn't get up.
+
+At ten past four, behind him, the breathing changed.
+
+He heard it go. Long and slow and deep, and then a sound like somebody setting down something heavy. Then the rustle of her pushing the penguin blanket off.
+
+"Frank," said Pearl. Her voice was hoarse. "Temp."
+
+The beep of the digital thermometer. A pause.
+
+"A hundred point one," said Frank, in a voice that wobbled all the way through. He wrote something. Gerard heard the pen scratch, and scratch, and keep scratching.
+
+"Four-ten," said Pearl. "Told you. It always breaks at four."
+
+"You did," said Frank. "You did tell us." And then, in a rush, unable to hold it one second longer: "I drew a lightning bolt. On the chart. Next to it. I'm sorry. I had to."
+
+Gerard heard her breathe out. It might have been a laugh.
+
+---
+
+At five, it was getting light.
+
+The window went from black to gray to the color of dishwater. The pizzeria's back lot came up out of the dark, the dumpster, the stacked crates, a cat on the fence. The dryers hadn't started yet. Frank was asleep, sitting up, against the end wall, with the chart on his knee. On the landing, through the half-open door, Gerard could see Ray asleep on the top step with his head on the CVS bag, and Mikey beside him, awake, reading a paperback by the stairwell bulb.
+
+Gerard hadn't moved. His legs had gone dead hours ago.
+
+"Gerard," said Pearl, behind him. Her voice was rough, and tired, and her own again.
+
+"Yeah."
+
+"You can turn around now."
+
+He didn't, for a second. He didn't trust it.
+
+Then he did.
+
+She was sitting up against the wall on the mattress, with his coat around her shoulders and the penguins on her knees. Her face was blotchy and pale and damp, her hair stuck flat on one side, the mask off for the first time all night, folded small on the floor beside her. She looked about fifteen. She looked exhausted. She was looking straight at him.
+
+He looked back. He didn't say anything. He let himself look.
+
+"You said if it hit a hundred and four," he said finally, "you'd go. By yourself. In a cab."
+
+"Yes."
+
+"You've done that."
+
+"Yes."
+
+He waited.
+
+"How old were you?" he said. "The first time."
+
+She looked at him for a long time. Out on the landing, Mikey turned a page.
+
+"Fifteen," said Pearl.
+
+That was all. She didn't say anything else, and he didn't ask anything else. He knew, without Mikey having to tell him, that if he asked one more question she'd thank him very much and he'd never see this room again.
+
+He just nodded, slowly, and kept looking at her. Fifteen. A girl in two sweaters on a front step in February, counting.
+
+After a while she put her hand in the pocket of his coat, and found the flask, and took it out, and looked at it. Then she looked at him.
+
+He didn't say anything. Neither did she.
+
+She put it on the floor beside the mattress, next to the folded mask, and pushed it a little way toward him, across the boards, and left it there. Then she lay back down, and pulled the penguins up, and turned her face to the wall, and slept.
+
+He didn't pick it up. Not then. He'd pick it up later, in the van, and he'd drink from it on the way home, and he'd hate himself, and he'd tell nobody. But not then. Then, he sat on the floor and watched her sleep in the gray light with her back to him, until the dryers started up below them at six and the whole room began to hum.
+
+---
+
+On Monday she was at rehearsal at seven sharp.
+
+Nobody said anything. That was the agreement. Nobody had made it, but everybody kept it. Ray said, "Hey." Frank said, "Hey, Pearl." Mikey nodded. Gerard, at the microphone, looked up once, and then down at his lyric sheet.
+
+She sat down behind the kit.
+
+On the floor tom, lined up neatly in the middle of the head, there were three things.
+
+A digital thermometer, new, still in the package, with a strip of masking tape across it in Ray's big round handwriting: *THIS ONE'S BETTER. TRUST ME.*
+
+Frank's chart from Thursday night, the back of the set list, folded in quarters. TIME. TEMP. WHAT. Every hour from eleven-forty until five. The lightning bolt at four-ten. And at the bottom, added later, in Frank's terrible capitals: *FOR YOUR FILE. (YOU HAVE A FILE, RIGHT? YOU SEEM LIKE YOU HAVE A FILE.)*
+
+And her own Ziploc bag. The one from the milk crate. Somebody had gone up and gotten it while she was asleep on Friday, and brought it back on Sunday, and she hadn't noticed it was gone.
+
+Everything was still in it. The bottles. The salts. The labels. Nobody had touched her labels.
+
+Except one.
+
+On the glass thermometer case, under her own *IF 104: GO.*, in soft gray letters gone fuzzy from years in her hands, there was a new strip of masking tape. The handwriting was small and slanted and full of ink, the handwriting of somebody who drew more than he wrote.
+
+*CALL FIRST.*
+
+And under it, four phone numbers. The Ways' house. Ray's mom's. Frank's cell. Brian's.
+
+Pearl looked at it for a long time. Long enough that Ray stopped tuning.
+
+She didn't peel it off.
+
+She put the bag in her stick bag, in the inside pocket, where she kept the things that mattered. She put Frank's chart in her back pocket. She put the thermometer on top of her amp, where she'd see it.
+
+Then she picked up her sticks and clicked them together four times over her head, and they played.
+
+---
+
 They signed in May.
 
 All five of them, in Eli Sandler's office, at the long table, one after another. Gerard first, with a flourish, a little drunk. He'd had a drink at lunch with Clara to celebrate, and then another one, and Pearl had smelled it on him in the elevator again and said nothing again. Then Ray, very carefully, his tongue between his teeth. Then Mikey, quickly, as if he were afraid the pen would change its mind. Then Frank, who signed his name and then drew a small lightning bolt next to it, and Eli Sandler sighed and let him.

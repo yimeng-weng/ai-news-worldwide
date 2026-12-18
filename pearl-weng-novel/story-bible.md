@@ -200,6 +200,21 @@ The core is "the loud one and the one who never was": Frank knows hospitals and 
 - **Ch 21, Kearny, same night as the PATH kiss (Oct 2008):** the long touching-and-kissing scene in the room above the laundromat. Shirts off; he folds hers. The mark under her left collarbone, over her heart ("Where nobody sees it but me… So take it"). She stops it at the waistband: "Not all the way. Not tonight… When nobody can put a word in front of my name but me." It repeats the Ch 18 lines ("Then I'll wait for the number"). The coffee promise: "until you're ninety." Their first time is still Ch 26.
 - **Ch 27, the bus in the north of England, spring 2011 (after Rosa's ten minutes):** his hands go past the elbow. "The door" (he slides the latch). She gets into his lap, and a roundabout makes them laugh silently ("He'll put it on a *shirt*"). Pearl POV: she lets him keep the time and doesn't count. She bites his shoulder to stay quiet; he says her name once, into her neck. He holds her bare arm the whole time. It is rendered without describing the act. Afterward, the reversal: she touches the mark on his shoulder and says "Mine." "Say it again." / "No. Once… You'll have to remember." / "Once is the whole record."
 
+- **Ch 6, Hoboken → Kearny, a Thursday in April 2003 (the fever; user request).** It deliberately doesn't echo the Ch 4 dentist scene.
+  - **The show:** Pearl plays a whole set at about 103°F, having timed her pill to last two hours. Gerard notices in the fourth song: she closes her eyes between songs instead of looking up at him, and she doesn't go after a dropped wing nut.
+  - **The stairs:** on the club's back stairs she sits down on the 8th step ("Give me a minute"). Gerard touches her forehead without thinking, and she *doesn't flinch*, which is what scares him. She can't stand up.
+  - **The van:** she refuses the hospital ("Please").
+  - **Kearny:** she refuses to be carried up the 19 rail-less steps and goes up them *backward, sitting*, counting ("If I'm already sitting down, I can't fall down"). Gerard climbs behind her with his hands out, not touching her.
+  - **The Ziploc kit:** masking-tape labels in her capitals, ending with **IF 104: GO.** and a cab number. "Who looked after you?" / "I did."
+  - **Each of them:**
+    - Ray bleeds the radiator, so the room is warm for the first time, and does the CVS run (penguin blanket).
+    - Mikey sits outside on the top step, "so she knows she can say get out and there's still somebody," and tells Frank: "Don't ask her who."
+    - Frank is silent for six hours and keeps a TIME/TEMP/WHAT chart on the back of the set list, with a lightning bolt at 4:10.
+    - Gerard sits facing the window and never looks, even though he can see her reflection in it. She asks "Don't turn around"; she calls for 外婆 in Shanghainese and he doesn't understand.
+  - **Her backstory (Pearl POV):** she was 15, in February, in Hawthorne. Her father: "A son doesn't lie down in the daytime." Her mother leaves pills on the top step and never comes in. Pearl learns the fever's two-hour tempo, writes times down her wrist, and needs three tries to stand. She takes $20 from *Pride and Prejudice*, calls a cab and sits on the front step counting to 600. It's pneumonia (Paterson). Her father: "Don't do that again," meaning *don't let anybody see*.
+  - **The fever breaks at 4:10.** At 5 a.m.: "You can turn around now." / "How old were you?" / "Fifteen." She finds his flask in the coat pocket and pushes it back across the floor. He drinks from it later in the van.
+  - **Monday:** on her floor tom are Ray's thermometer, Frank's chart ("FOR YOUR FILE") and her own kit with a new label in Gerard's hand: **CALL FIRST** and four numbers. She doesn't peel it off.
+
 ## 9. Still open
 - **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
 
