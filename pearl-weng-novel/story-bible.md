@@ -169,6 +169,15 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 4. **Title**: *The Drum That Never Tells*.
 5. **Day 365 = "not yet"** (her reason: *also*). The slow burn continues through *The Black Parade*. After the fire he realizes "behind, not beside," and the final ask is hers.
 
+## 8b. Frank–Pearl thread (to strengthen across the book; user request)
+The core is "the loud one and the one who never was": Frank knows hospitals and Pearl knows forms; they work as a team at "the window." "My angel" starts in Ch 4. Candidate beats to add (proposed, not yet written):
+- Ch 5/6: Frank shows up at the record store to "buy" things and talks for an hour; she gives him her shift's mixtape.
+- Ch 10 (Warped 2004): heat, a split hand, Pearl tapes his fingers between sets; Frank teaches her to stagedive (she refuses, then does it once).
+- Ch 13 (Newark): Frank physically steps between Pearl and her father (bible note); afterward he hands her the lucky $2 bill back.
+- Ch 14 (the mansion): Frank and Pearl ghost-hunt at 3 a.m. with a tape recorder; she proves the ghost is a reverb tail, and he keeps the tape anyway.
+- Ch 17–20 (Kearny years): Frank visits on off days and drives her to PT; he brings his loud side-project demo and asks her to tear it apart; she becomes his first real production note.
+- Ch 22+: Frank as "Producer Pearl / Drummer Pearl" hype man; the $2 bill on her console at the record release.
+
 ## 9. Still open
 - **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
 
@@ -184,6 +193,19 @@ The rule of the book: **their bodies know before their heads do.** Touch comes f
 - **The mask marks so far**: heart-monitor line (audition), unlit match (first show), sun with a line through it (*Bullets* drum tracking).
 - **Mascots**: Ray, a lion holding a sandwich. Frank, a mohawk dog (kept over his heart). Mikey, a heron with glasses (kept in his wallet). Gerard, a scruffy cat with a raincloud and a hidden sun (taped inside his road case). Pearl, an oyster with a hidden pearl, drawn by Gerard (taped inside her kick drum case).
 - **Pearl's harmony** on "Early Sunsets Over Monroeville" (fictional).
+- **The tooth (Ch 4, *Bullets* week, May 2002; added in revision).** This is the user's account of a real event, written as fiction; I couldn't confirm it on Wikipedia. Gerard has had an abscessed lower-left molar since Allentown (Feb 9). He has no insurance and hides it, chewing on the right.
+  - **Night 3, motel walkway under the ice machine:** Pearl noticed in February ("I count everything") and gives him **her mask full of ice**. He says "I can do five days," and she recognizes her own sentence: "Okay… But you tell me. Not Ray. Not Mikey. Me." / "Because I won't make a face."
+  - **Day 4:** he can't open his jaw to sing. Pearl confiscates the ibuprofen (10 pills vs. the label's 6) and writes dose times on her wrist: "You're gonna be my clock." / "I'm already your clock." The van-and-bottle scene ("It helps") now happens with the ice mask on his face.
+  - **2 a.m.:** he's on the bathroom floor, swollen into the eye. Her first touch is the back of her hand on his forehead (Auntie Zhou). "Ray. Keys." Frank: "I know hospitals."
+  - **Saturday May 18, 2002, Frank POV:** five places that can't fix it (Newburgh ER, a New Windsor urgent care, Cornwall, Middletown, Poughkeepsie). Pearl does the forms (immigration office since age 10). At Middletown the receptionist calls it "ER shopping"; Frank explodes, and Pearl puts a hand on his arm: "Frank. Sit." Then at the window: "We're not asking for medication…" Pearl: "If you get loud, they win… It's useful. Just not at the window." Frank thinks: *it's you and me, then.*
+  - **Poughkeepsie:** Pearl presses **合谷** on Gerard's hand ("It gives the pain somewhere else to go") and plays a soft shuffle on the chair arm. **Frank sees his dad's hospital tray table and cries behind the van.** Mikey feeds Gerard a milkshake. Geoff quietly gives them the room through Wednesday for free.
+  - **The dentist:** Pearl calls all 31 yellow-pages dentists, then their **home numbers from the white pages**. **Dr. Morris Feld** (fictional, 74, Cornwall-on-Hudson, white house with green shutters) answers: "His mother?" / "His drummer." / "I'm not polite. I'm organized."
+  - **Money on the bed:** Ray $41, Mikey $23, Frank $16 + his **lucky $2 bill** (from his grandpa, carried in the hospital as a kid), and Pearl $98 from her record-store sock ("A loan… I'll write it down"). She writes *G 0*, then crosses out the whole entry.
+  - **In the chair:** Mikey says "Pearl" for who goes in. Gerard grabs her hand at the needle and she counts **in the tempo of *Early Sunsets* (72 bpm)** until his heart matches hers. **"She didn't let go"** is the first time he feels the thing he'll name years later. "That's my snare hand." / "I've got another one" (quiet foreshadowing of the left arm). Feld returns the $2 bill and $20 for gas.
+  - **In the van:** "Peawl. You'w my clock." / "He's high." / "He's numb." / "I'm *both*."
+  - **1 a.m., Frank and Pearl under the ice machine:** "You didn't know you were doing it." 外婆 tapping on the headboard; "Drummers' grandkids." **This is the origin of Frank's "my angel":** "like the ones in the windows at church… with the sword… they just show up and stand between you and the bad thing." / "I'm not anybody's angel." / "Too late… forever."
+  - **Pearl's realization:** she held someone else's pain without taking it ("held the other end"), and it didn't feel like losing anything.
+  - Vocals resume Monday; Geoff hears something new in his voice: "It sounds like it hurts." / "It did." **Early Sunsets moves to the eighth night.** The curb scene now notes that her touches were "a job," while his head on her shoulder is the first time he touches her.
 - **Alicia** (fictional): a 14-year-old Asian girl at a Hoboken show. They traded sticks: "Don't let anybody tell you to play quieter." **Bring her back later**, maybe as a drummer in her own band by the end of the book.
 - **Kyle Brennan** (fictional): drummer of Cold Iron Union. "Pretty good for a girl." Pearl played his whole Asbury Park set after he passed out on pills. His quote afterward: "She's the best drummer in New Jersey."
 - **Clara** (fictional): a photographer, Gerard's girlfriend from October 2002. Kind, talented, not a villain. Pearl genuinely likes her.
