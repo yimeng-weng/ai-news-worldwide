@@ -215,6 +215,14 @@ The core is "the loud one and the one who never was": Frank knows hospitals and 
   - **The fever breaks at 4:10.** At 5 a.m.: "You can turn around now." / "How old were you?" / "Fifteen." She finds his flask in the coat pocket and pushes it back across the floor. He drinks from it later in the van.
   - **Monday:** on her floor tom are Ray's thermometer, Frank's chart ("FOR YOUR FILE") and her own kit with a new label in Gerard's hand: **CALL FIRST** and four numbers. She doesn't peel it off.
 
+- **Ch 27, Los Feliz, a Sunday in September 2010 (101°F, Santa Anas; Gerard → Pearl → Gerard → Pearl; user request).**
+  - **The donor site:** the split-thickness graft for her arm came from her left thigh (Ch 15). On her thigh it's a pale, straight-edged rectangle "like a page laid on her skin," the color of milky tea. Nobody has seen it since the hospital. She hasn't worn shorts in five months of LA heat. In Ch 26 Gerard kissed her *right* leg (the kick foot) and only glimpsed the left.
+  - **The scene:** she falls asleep with the sheet kicked off; he's drawing her and his pencil stops. "It wasn't the day." Pearl: "This is just what it cost… It's the only thing anybody ever took from me that grew back." She rolls over and lets him see it: "Come here."
+  - **Gerard kneels by the bed** and kisses the scar's edge, the seam, then the middle. "Can you feel that?" / "Differently. Less. And more. Like a kick drum through a floor."
+  - **His possessiveness, out loud:** "Nobody gets this one… They got the arm." Pearl doesn't say "it's mine"; she says **"Nobody."** Her bare left hand (the graft) lies over his hand on the donor site: "This one stays in this room. With you."
+  - **"Don't be careful today":** after a month of everyone treating her as fragile because of the photos, the sex is hot, loud and not careful. It's rendered without describing the act.
+  - **Afterward:** she'll keep wearing jeans "because it's ours." He won't draw it: "I don't want it anywhere but here."
+
 ## 9. Still open
 - **POV**: Mostly Pearl (close third person) with occasional Gerard sections? That's what `chapter-01.md` does.
 

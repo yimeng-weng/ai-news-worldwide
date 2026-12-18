@@ -654,6 +654,208 @@ She read it at the board, all the way through, twice. Then she laughed out loud,
 
 ---
 
+*Gerard.*
+
+*Los Feliz. September 2010.*
+
+It was a hundred and one degrees on the second Sunday in September, and she was wearing jeans.
+
+He'd noticed it in June, and in July, and he'd let it go. In August, when the Santa Anas came early and the whole city smelled like hot stone and eucalyptus and somebody's brush fire in the hills, he'd watched her walk down to the studio every morning in black jeans and the beige sleeve with her face shining, and he'd let that go too.
+
+Five months. He'd never once seen her in shorts. Not on the porch. Not in the courtyard by the fountain, where the woman downstairs sat in a bathing suit with her feet in the water every afternoon. Not even in the apartment, with the blinds down, with nobody to see her but him.
+
+He knew why. He'd known since April.
+
+He'd seen it the first afternoon, in the sun. For about a second. He'd started at her kick foot, her right, and gone up, and up, and she'd taken his face in both hands before he'd ever gotten to the left side of her, and said *come up here*, and he'd gone. But on the way, in that bed full of light, with her bare and not hiding, he'd seen it at the edge of his eye, high on the outside of her left thigh. A long pale shape. Straight-edged. Like a page laid on her skin.
+
+He hadn't said anything. It wasn't the day. And she'd never mentioned it, in five months, and so neither had he.
+
+That Sunday she fell asleep in the afternoon, which she never did. The studio had run until three in the morning and the heat had flattened her. She lay on top of the sheet on her side with the ceiling fan turning over her and the blinds down and the light coming through them in gold stripes, in his old white T-shirt and nothing else much, and for once, in her sleep, she'd kicked the sheet all the way off.
+
+He sat in the chair by the window with his sketchbook, the way he did, and drew her.
+
+He'd gotten better. He'd drawn her forty-two times before April and thrown every one of them away. Since April he'd drawn her almost every day and kept them all. Her hands. Her back. Her face, finally, listening, at the board. He drew the stripe of gold across her ribs. The curve of her hip under the T-shirt. The long line of her legs, one drawn up, one straight.
+
+His pencil stopped at the left thigh.
+
+There it was, in the striped light. A rectangle, more or less, a little longer than his hand, a little wider than three fingers, running down the outside of her thigh toward the knee. The edges were straight, too straight for anything that had happened by accident; they looked ruled. The skin inside them was smoother than the skin around it, and paler, the color of milky tea, with a faint shine where the light hit it, like the inside of a shell.
+
+He knew what it was. Frank had told him, in 2006, in a hallway outside the burn unit at four in the morning, with his face in his hands. *They took the skin from her leg. For the arm. She has two now. Two wounds. And everybody only asks about one.*
+
+Four years. The whole world had looked at her arm. Magazines. A photographer in a car outside the kitchen window, a month ago, with a long lens. A website that had run it in red. *SHOCKING.* Every one of them had looked at the arm and decided what it meant.
+
+Nobody had ever looked at this.
+
+He sat very still with the pencil not moving and looked at it, and he felt the thing come up in him that always came up, from the very bottom, older than he was. The thing he'd felt in the booth with her hands on his, and on a PATH train with her mouth by his ear, and in a bed in April when she'd said *this one's yours*.
+
+Not the arm. The arm was hers, and the world had stolen a picture of it.
+
+This, the world had never seen. Nobody had. Not a photographer. Not a fan. Not Frank, who'd only been told.
+
+He realized he'd been holding his breath.
+
+When he looked up, her eyes were open.
+
+---
+
+*Pearl.*
+
+She knew exactly what he was looking at. She'd known before she was all the way awake. You know where somebody's eyes are on you. She'd known since she was five.
+
+She didn't move. She didn't reach for the sheet. She lay on her side in the gold stripes and looked at him over the top of her own shoulder, and he looked back, with the sketchbook in his lap and his pencil stopped.
+
+"You've seen it before," she said.
+
+"Once. In April. For a second."
+
+"You didn't say anything."
+
+"It wasn't the day."
+
+She looked at the ceiling fan going round.
+
+"That's where they took it from," she said. "For the arm."
+
+"I know. Frank told me."
+
+"Frank wasn't supposed to tell anybody." There was no heat in it. She looked down at her own leg, at the pale ruled shape on it. "Nobody's seen it. Not since the hospital. The nurses. Deborah, once, to check the healing. Me, in the mirror, when I get out of the shower." She paused. "I don't look at it long."
+
+"Why?"
+
+She thought about it. She thought about it honestly, the way she'd think about a mix.
+
+"Because the arm's the story," she said. "The arm's what happened. Everybody asks about the arm." She touched the edge of the rectangle with one finger, the straight edge, the way you'd touch the edge of a table in the dark to find where you were. "This is just what it cost. They took it so the arm could live. It hurt more than the arm did, those first two weeks. Nobody asked. It wasn't the story. I didn't tell anybody, so nobody knew to ask."
+
+He didn't say anything.
+
+"It grew back," she said. "They said it would and it did. Two weeks. It's the only thing anybody ever took from me that grew back." She was quiet. "I never thought about that before. Just now."
+
+He put the sketchbook down on the floor. He didn't get up. He just sat there in the chair by the window and looked at her, and she could see him wanting. She'd learned his face by then. Every expression it had. And this was the one she'd seen in the booth, and on the train, and in April: something that came up out of him from somewhere he didn't seem to control, and that he held still, every time, his hands open on his knees, waiting.
+
+He always waited. She'd never once had to stop him.
+
+She looked down at her leg in the striped light. At the part of her that had paid, and grown back, and never been looked at by anybody but her, in a mirror, briefly, on the way to somewhere else.
+
+Her legs had been other people's business before. A long time ago. In a kitchen. The backs of them, with the flat of a hand, until she learned to stand straight. She'd been fourteen before she'd worn a skirt to school without counting the minutes till she could take it off. Twenty-five before she'd let anybody see her body at all, and then it was a nurse, with a clipboard, asking for a number.
+
+She was twenty-nine. It was a hundred and one degrees. And there was a man in a chair by her window who had waited five months to look at the one part of her nobody had ever taken a picture of, and was still waiting.
+
+She rolled onto her back. She drew up her right knee, and left the left one straight, in the gold, where he could see all of it.
+
+"Come here," said Pearl.
+
+---
+
+*Gerard.*
+
+He knelt on the floor by the bed. He didn't climb onto it. He wanted to be low. He wanted to be beside it, the way you'd kneel by something.
+
+He put his hand on her knee first. Her left knee. Just resting. Her skin was hot from the afternoon, hotter than his palm. He felt her breathe in.
+
+Then he bent his head and put his mouth on the edge of it.
+
+The bottom edge, just above her knee, where the ruled line ran across. He kissed it the way he'd once kissed the edge of the graft on her wrist in a hallway, carefully, his lips on the line itself, half on the old skin and half on the new. He felt the difference with his mouth before he could have seen it. Her own skin, soft, with the tiny give of everything alive. And then, across the line, something smoother. Tighter. Cooler, almost, even in the heat. Like the difference between a drumhead and the wood of the shell.
+
+He heard her breath catch above him.
+
+He went slowly. He went the way he went everywhere with her, by inches, but this time he went *along* it instead of up. The whole bottom edge, from the inside corner to the outside. Then up the long outer side, the straight line toward her hip, his mouth on the seam, the place where she ended and the place that had grown back met each other. Every inch of the line. As if he were tracing it. As if he were drawing it with his mouth, the way he'd have drawn it with a pencil, if she'd let him draw it, which she hadn't yet, which she might never.
+
+Her hand came down into his hair.
+
+Not to stop him. She never stopped him. She held on.
+
+Then he kissed the middle of it.
+
+Open-mouthed. Slow. The whole flat of the pale smooth skin, where the light came through the blinds in a gold stripe right across it. He felt the shine of it under his lips. He felt her whole leg go tight under his hand, and then, slowly, as he stayed there, go loose. Give. Fall open a little toward him, the knee turning out, like a door somebody had decided not to hold shut anymore.
+
+"Can you feel that?" he said against her. He didn't know. He'd never asked. He'd never asked anyone that, about anything.
+
+"Yes." Her voice was strange. "Differently. Less. And more." A breath. "Like a kick drum through a floor. You don't hear it. You feel where it is."
+
+He kissed her again, in the middle of the stripe of light. Longer. He let his mouth stay. He let his breath go out against the smooth skin and felt her shiver under it, all the way down to her foot, and heard her make a sound, low, half his name.
+
+And he thought it. The thing. Not the word this time. Something worse. Something without any words in it at all. Something like: *the whole world has seen her arm, and the whole world can go to hell, because nobody has ever seen this but me, and nobody ever will, and I would kill to keep it that way*.
+
+It frightened him. It always did. He lifted his head.
+
+She was up on her elbows, looking down at him. Her face was flushed under the gold stripes. Her hair had come loose from its knot and was stuck to her neck. Her mouth was open. And she was looking at him with no question in her face at all. Just looking. Letting him see her see him, on his knees by her bed with his mouth wet from her skin.
+
+"Say it," she said. "Whatever it is. I can see it. Say it."
+
+"Nobody gets this one," he said. His voice came out rough. "They got the arm. They put it on the internet in red. They'll never get this. Not a photographer. Not a stage." He put his hand flat over the pale shape on her thigh, covering it, the whole of it under his palm, as if he could hide it from the entire world with one hand. "Nobody."
+
+He waited for her to say *it's mine*. She had every right. She'd said it in April, and in a hallway, and she'd been right both times.
+
+She didn't say it.
+
+"Nobody," said Pearl.
+
+She put her own hand over his. Her left hand. The bare one. The graft lying across the back of his knuckles, on top of the place they'd taken it from. Her arm and where it came from, both, under one hand of his, and her hand over all of it.
+
+"I thought about putting it on a stage, too. Someday. The arm," she said. "I told you. When I decide." She looked at their hands, stacked on her leg in the stripe of sun. "Not this one. Not ever. This one stays in this room." She took a breath. "With you."
+
+He couldn't say anything. He bent his head and kissed her knuckles where they lay over his, and then turned his hand over under hers so their palms met, on her thigh, and held on.
+
+---
+
+*Pearl.*
+
+She pulled him up by the hair, finally, because she couldn't stand it anymore, and he came up laughing, breathless, his knees cracking on the floorboards, and fell onto the bed beside her, and the bed was too hot and the sheet was somewhere on the floor and the fan was pushing the hot air around without cooling anything, and she didn't care.
+
+He was careful. He was always careful. He went to slide his arm under her left side, the way he always did, so his weight would never be on her arm.
+
+"No," she said.
+
+He stopped. He looked at her.
+
+"Not today." She took his face in both hands. "Don't be careful today. A man in a car put my arm on the internet like it was going to break. Everybody's been careful with me for a month. Frank. Brian. The label. *You*." She held his face still. "I'm not going to break, Gerard. I never was. Don't be careful."
+
+She watched it go into him. The thing he always held still. She watched him decide to stop holding it.
+
+He kissed her like he'd been waiting four years to do it without asking. Hard, and deep, and not careful. His hand on her left thigh, where his mouth had been, gripping. Not gently. Holding on. Like it was his. And she let it be. She arched up into him and dragged his shirt off over his head and heard it rip at the collar and didn't care about that either.
+
+It was nothing like April. In April it had been slow, and sunlit, and she'd cried. This was the heat. This was a hundred and one degrees and the Santa Anas rattling the blinds and both of them slick with sweat and laughing at it, and then not laughing, and his name coming out of her loud, as loud as she wanted, because there was nobody in the whole building on a Sunday afternoon in September but the woman downstairs with her feet in the fountain, and if she heard, let her.
+
+He didn't treat her like something that would break. He treated her like she was his, and like she'd chosen to be, and like he knew exactly how much that was worth. And she held on to him with both hands, the bare left one and the right one, the one the world had seen and the one it hadn't, and didn't count anything, and didn't need to.
+
+At the end he said her name against her throat like it hurt him. She felt his hand still on her thigh. Right on it. Over the place that had grown back.
+
+---
+
+Afterward they lay on the bare mattress in the heat with the fan going round and the stripes of light gone orange, getting longer, crossing the room. She was on her back. He was on his side, propped on an elbow, and his free hand lay on her leg, on the pale shape, not moving, just resting there, his thumb on the straight edge of it.
+
+She looked at the ceiling.
+
+"I'm going to wear jeans tomorrow," she said.
+
+"I know."
+
+"It's going to be a hundred again. Hector says."
+
+"I know."
+
+"I'm going to wear them anyway." She turned her head on the pillow and looked at him. "Not because of anybody. Not because I'm hiding it. Because it's ours. And I don't want a single person on that hill to look at my leg and wonder."
+
+His thumb moved, once, along the edge.
+
+"Okay," he said.
+
+"You can draw it," she said. "If you want. For the sketchbook. You stopped. I saw you."
+
+He was quiet for a long time.
+
+"No," he said finally. "I'm not going to draw it."
+
+"Why?"
+
+"Because I'd keep it. And somebody'd see it one day. Frank. Somebody." He looked at his hand on her leg. "I don't want it anywhere but here."
+
+She looked at him for a long moment, in the orange light, with the fan going.
+
+Then she put her hand over his on her thigh again, and closed her eyes, and slept for the second time that afternoon, which she had never in her life done before, with the hot wind rattling the blinds and his hand on the one part of her that nobody but the two of them would ever see.
+
+---
+
 *Pearl.*
 
 *Los Angeles. Monday, November 22, 2010.*
