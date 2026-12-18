@@ -302,7 +302,7 @@ Before that it had been 外婆.
 
 Every year, on this day, in the shared kitchen out in the lane, her grandmother had made a bowl of long-life noodles. One noodle. A single one, pulled by hand, coiled in the bowl like a rope in the hold of a ship, in broth with a fried egg on top and a little green from the scallions. You weren't allowed to bite it through. You had to eat it all in one piece, slurping, without breaking it, because if you broke it you broke the long life, and 外婆 would sit across the table with her chin on her hand and laugh at her until she got it right. And two eggs, boiled and dyed red, sitting on a saucer, bright as a pair of lanterns.
 
-And at twenty to eight in the evening, 外婆 would look up at the clock on the kitchen wall, and say, in the language of the lane:
+And at a quarter past seven in the evening, 外婆 would look up at the clock on the kitchen wall, and say, in the language of the lane:
 
 *迭个辰光，侬来了。*
 
@@ -310,7 +310,7 @@ And at twenty to eight in the evening, 外婆 would look up at the clock on the 
 
 That was all. She never said anything about the hallway, or the bench, or the window at the end of it, or the cigarette. She'd told that story once, when Pearl was seven, and never again. On the birthdays she only said the part about the hour. As if that was the part that counted.
 
-They left Shanghai in the spring she was nine. That summer, in the new house in Hawthorne, nobody made noodles. Nobody said anything about the hour. Her mother didn't mention it; her father never had. Pearl waited all day, and at twenty to eight she went and stood in the kitchen, in front of the clock on the stove, and watched the minute go past, and then went upstairs.
+They left Shanghai in the spring she was nine. That summer, in the new house in Hawthorne, nobody made noodles. Nobody said anything about the hour. Her mother didn't mention it; her father never had. Pearl waited all day, and at a quarter past seven she went and stood in the kitchen, in front of the clock on the stove, and watched the minute go past, and then went upstairs.
 
 She'd done it every year since. Every single one. She'd never told anyone. She was twenty-seven today.
 
@@ -324,7 +324,7 @@ At seven-thirty they took a break. The horn players went out to the sidewalk to 
 
 Pearl stayed at the board.
 
-At twenty to eight she looked up at the clock over the control room door. A cheap round one, with a crack across the glass and a bakery's name on the face, from when the building was a bakery.
+At a quarter past seven she looked up at the clock over the control room door. A cheap round one, with a crack across the glass and a bakery's name on the face, from when the building was a bakery.
 
 She watched the minute go past.
 
@@ -406,11 +406,11 @@ She sat cross-legged on the mattress with the bowl in her lap, in the light from
 
 When she got to the end, she put the bowl down on the floor beside the mattress.
 
-"My grandmother made it," she said. "Every year. Until I was nine." She looked at the red eggs on the saucer. "And she'd look at the clock. At twenty to eight. That's when I was born. Seven-forty in the evening." Her voice was very quiet. "And she'd say, *at this hour, you came*. Every year. That was the whole — that was all she said. *At this hour, you came.*"
+"My grandmother made it," she said. "Every year. Until I was nine." She looked at the red eggs on the saucer. "And she'd look at the clock. At a quarter past seven. That's when I was born. Seven-fifteen in the evening." Her voice was very quiet. "And she'd say, *at this hour, you came*. Every year. That was the whole — that was all she said. *At this hour, you came.*"
 
 She told him the rest. The hospital. The hallway. The bench, and the thermos of tea, and her father at the window at the end of it, smoking, and the nurse coming out. The cigarette going out on the sill. The coat. The stairs.
 
-She told him that since she was nine, every year, on this day, at twenty to eight, wherever she was, she'd looked at a clock and watched the minute go past. Alone. A kitchen. A band room. A van. A riser in the desert. A mattress. Tonight, a cracked clock over a door on Newark Avenue, with seven horn players smoking on the sidewalk.
+She told him that since she was nine, every year, on this day, at a quarter past seven, wherever she was, she'd looked at a clock and watched the minute go past. Alone. A kitchen. A band room. A van. A riser in the desert. A mattress. Tonight, a cracked clock over a door on Newark Avenue, with seven horn players smoking on the sidewalk.
 
 "Nobody knew," she said. "I never told anybody. Not because it was a secret. There just wasn't anybody to tell."
 
@@ -418,7 +418,7 @@ Gerard sat on the floor beside the mattress, with his back against the wall, and
 
 Then he heard what she'd said. The time.
 
-"Seven-forty," he said.
+"Seven-fifteen," he said.
 
 "Yes."
 
@@ -430,7 +430,7 @@ He started to laugh. He couldn't help it. It came out of him like the noodle had
 
 "What," said Pearl. "*What*."
 
-"Pearl." He took his hands away. "Seven-forty in the evening. That's when we went on. Half the nights. For five years. Every club, every opener, every Warped Tour stage, every theater on the first tour where we were second on the bill. Doors at seven, us at seven-forty." He was laughing and he could feel his eyes going too. "You've been counting us in at the minute you were born. For five *years*. In front of thousands of people. Every single time I turned around to see if you were there, you were sitting at the exact —"
+"Pearl." He took his hands away. "Seven-fifteen in the evening. That's when we went on. Half the nights. For five years. Every club, every opener, every Warped Tour stage, every theater on the first tour where we were second on the bill. Doors at seven, us at seven-fifteen." He was laughing and he could feel his eyes going too. "You've been counting us in at the minute you were born. For five *years*. In front of thousands of people. Every single time I turned around to see if you were there, you were sitting at the exact —"
 
 He stopped.
 
@@ -450,11 +450,11 @@ She put her face in her hands.
 
 He got up off the floor and sat down on the mattress beside her, beside, not behind, and put his arm around her, and she turned into him and put her wet face into his neck, and they sat there a long time under the paper moon with the red eggs on the windowsill and the broth going cold in the pot.
 
-"Next year," he said into her hair, "I'll be there at seven-forty."
+"Next year," he said into her hair, "I'll be there at seven-fifteen."
 
 "You'll be on tour."
 
-"Then I'll call. Seven-forty, wherever you are. Your time." He felt her breath catch against his throat. "And the year after that. And the one after that. Every year, I'll call you at seven-forty and say *at this hour, you came*." He stopped. "I don't know how to say it. The way she said it. You'll have to teach me."
+"Then I'll call. Seven-fifteen, wherever you are. Your time." He felt her breath catch against his throat. "And the year after that. And the one after that. Every year, I'll call you at seven-fifteen and say *at this hour, you came*." He stopped. "I don't know how to say it. The way she said it. You'll have to teach me."
 
 She was quiet against him for a long time.
 
@@ -468,7 +468,7 @@ They did it eleven times before he got it right.
 
 ---
 
-On Sunday, at Nestor's, at twenty to eight in the evening, the door of the control room opened.
+On Sunday, at Nestor's, at a quarter past seven in the evening, the door of the control room opened.
 
 Frank came in first, walking very carefully, holding a cake out in front of him with both hands like a bomb. It was a gas-station cake, a supermarket sheet cake from the Exxon on Route 21, white frosting with a blue border, and on it, in shaky red gel letters that sloped downhill: *HAPPY BIRTHDAY PEARL.*
 

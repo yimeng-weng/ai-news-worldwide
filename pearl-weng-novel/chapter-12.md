@@ -402,7 +402,7 @@ She'd handle it. She was good at handling things. She'd been handling this one s
 
 *Shanghai, 1981.*
 
-She was born in the summer, in a hospital in Yangpu District, at twenty to eight in the evening, after nineteen hours.
+She was born in the summer, in a hospital in Yangpu District, at a quarter past seven in the evening, after nineteen hours.
 
 She didn't remember it, of course. She knew it the way you know the stories of your own beginning: in pieces, from other people, years later. Most of it she had from her grandmother, her mother's mother, her 外婆, who had been in the hallway that night on a wooden bench with a thermos of tea.
 

@@ -1098,7 +1098,7 @@ She put two fingers on the mark on his shoulder. The way she'd once touched a ma
 
 His eyes opened.
 
-He looked at her. He didn't say anything. He didn't have to. She watched it go into him, all the way down, the way *seven-forty* had once gone into her, on a mattress under a paper moon, with red eggs on the windowsill. She watched his eyes fill.
+He looked at her. He didn't say anything. He didn't have to. She watched it go into him, all the way down, the way *seven-fifteen* had once gone into her, on a mattress under a paper moon, with red eggs on the windowsill. She watched his eyes fill.
 
 "Say it again," he whispered.
 
