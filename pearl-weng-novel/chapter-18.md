@@ -556,7 +556,7 @@ Gerard sat down next to her.
 
 Not across the table. Not behind her, reading over her shoulder. Next to her, on the bench, close enough that their arms touched, so that he was looking at the form from the same side she was.
 
-She looked at it. Two pages. Name. Address. Date of birth: she wrote *07/26/1981* without looking at it, the way you write a thing that has never meant anything. Beside her, Gerard's eyes stopped on it, and stayed a beat too long, and moved on. *Previous enrollment at this institution: Yes / No.* She checked *yes*. *Dates of previous enrollment.* She wrote *2000–2001* in her small careful handwriting, with her right hand. *Program of study.* She wrote *Sound Recording / Audio Production*. *Intended enrollment status.* She looked at it for a while. *Full-time / Part-time.*
+She looked at it. Two pages. Name. Address. Date of birth: she wrote *08/04/1981* without looking at it, the way you write a thing that has never meant anything. Beside her, Gerard's eyes stopped on it, and stayed a beat too long, and moved on. *Previous enrollment at this institution: Yes / No.* She checked *yes*. *Dates of previous enrollment.* She wrote *2000–2001* in her small careful handwriting, with her right hand. *Program of study.* She wrote *Sound Recording / Audio Production*. *Intended enrollment status.* She looked at it for a while. *Full-time / Part-time.*
 
 "I don't know if I can do full-time," she said. "Deborah's three days a week. Joan's two. I don't know if I can — I don't know what I can do yet."
 

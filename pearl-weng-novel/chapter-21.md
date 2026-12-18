@@ -292,7 +292,7 @@ He wanted to draw her the way she looked when she wasn't looking at anyone at al
 
 *Pearl.*
 
-*Jersey City. Saturday, July 26, 2008.*
+*Jersey City. Monday, August 4, 2008.*
 
 Nobody knew.
 
@@ -314,13 +314,13 @@ They left Shanghai in the spring she was nine. That summer, in the new house in 
 
 She'd done it every year since. Every single one. She'd never told anyone. She was twenty-seven today.
 
-She'd been thirteen in a band room. Twenty-one in a van outside Pittsburgh, on a gas-station curb, with a hot dog. Twenty-three at a Warped Tour stop in the desert, with seven stitches painted over her eye, on a riser, counting in the second song at the exact minute, and nobody knew why she'd smiled. Twenty-six on a mattress above the laundromat, with the blinds down and her arm in a beige sleeve, sixteen days after a stairwell in Ohio, watching the minute go past on the clock radio and feeling nothing at all.
+She'd been thirteen in a band room. Twenty-one in a van outside Pittsburgh, on a gas-station curb, with a hot dog. Twenty-three at a Warped Tour stop in the desert, with seven stitches painted over her eye, on a riser, counting in the second song at the exact minute, and nobody knew why she'd smiled. Twenty-six on a mattress above the laundromat, with the blinds down and her arm in a beige sleeve, twenty-five days after a stairwell in Ohio, watching the minute go past on the clock radio and feeling nothing at all.
 
 Today she was at Nestor's.
 
 A ska band from Hoboken with seven horn players, which was too many horn players for Room One, which was too small for a ska band. Nestor was in heaven. He'd put down his salsa trombone twenty years ago and never stopped mourning it, and he spent the whole afternoon on a stool by the door of the live room, conducting the brass section with a pencil and saying *no, no, mijo, from the chest*, while Pearl rode the faders and tried to find a place in the mix to put seven horns where they wouldn't fight.
 
-At seven-thirty they took a break. The horn players went out to the sidewalk to smoke. Nestor went to the bodega.
+At seven they took a break. The horn players went out to the sidewalk to smoke. Nestor went to the bodega.
 
 Pearl stayed at the board.
 
@@ -334,13 +334,13 @@ Then the horn section came back in, smelling of smoke and loud with it, and she 
 
 ---
 
-She got home at twenty to eleven. The laundromat was dark. Halina's lights were off upstairs, which was unusual for a Saturday; Halina was usually up until midnight with the radio and the books.
+She got home at twenty to eleven. The laundromat was dark. Halina's lights were off upstairs, which was unusual; Halina was usually up until midnight with the radio and the books.
 
 There was a light on in Pearl's window.
 
 She stopped on the sidewalk and looked at it.
 
-Gerard was in San Diego. He'd been in San Diego since Wednesday, at the comic convention, at the publisher's booth, signing. He'd called her Thursday night from a hotel room with the sound of a party through the wall, sounding tired and happy and a little lost, and said he'd be back Monday.
+Gerard was in Oregon. He'd been in Oregon since Friday, at the publisher's offices outside Portland, going through the second series page by page with his editor. He'd called her Saturday night from a hotel room with the rain on the window, sounding tired and happy and a little lost, and said he'd be back Wednesday.
 
 She went up the stairs.
 
@@ -352,7 +352,7 @@ He turned around.
 
 "Hi," he said. "Halina let me in. She said she'd be at her sister's tonight. She was very — she winked. She doesn't usually wink." He looked down at the spoon. "Are you hungry?"
 
-"You're in San Diego."
+"You're in Oregon."
 
 "I left this morning. First flight." He looked at the pot. "I wasn't going to miss it."
 
@@ -382,9 +382,9 @@ Pearl came into the room. She closed the door behind her. She took the saucer ou
 
 He'd carried the date for eleven months.
 
-He'd seen it on the form, at Halina's steel table, in her small careful handwriting, upside down from where he was sitting and then not upside down, because he'd leaned. *07/26/1981.* And he'd done the arithmetic right there on the bench, before she turned the page and stopped at the box at the bottom and turned to him and said his name and everything else happened.
+He'd seen it on the form, at Halina's steel table, in her small careful handwriting, upside down from where he was sitting and then not upside down, because he'd leaned. *08/04/1981.* And he'd done the arithmetic right there on the bench, before she turned the page and stopped at the box at the bottom and turned to him and said his name and everything else happened.
 
-July twenty-sixth. Sixteen days after Columbus.
+August fourth. Twenty-five days after Columbus.
 
 She'd turned twenty-six alone. On the mattress. With the blinds down. While he was on a bus somewhere in the middle of the country, drawing a cat on a postcard. He'd gone back afterward and found the night in his sketchbook, by the date. It was a cat on a Ferris wheel, at a state fair, alone at the top, looking down. He'd mailed it from a gas station. It had gotten to her three days after.
 
@@ -468,7 +468,7 @@ They did it eleven times before he got it right.
 
 ---
 
-On Sunday, at Nestor's, at a quarter past seven in the evening, the door of the control room opened.
+The next Sunday, at Nestor's, at a quarter past seven in the evening, the door of the control room opened.
 
 Frank came in first, walking very carefully, holding a cake out in front of him with both hands like a bomb. It was a gas-station cake, a supermarket sheet cake from the Exxon on Route 21, white frosting with a blue border, and on it, in shaky red gel letters that sloped downhill: *HAPPY BIRTHDAY PEARL.*
 
@@ -498,7 +498,7 @@ When it was over, Pearl looked at the cake. At the downhill letters. At the bott
 
 "I'm getting it tattooed."
 
-She cut the cake. Five pieces, then seven, because Benny had come in from the parking lot, holding a bottle of wine with a bow on it, saying *I was in the neighborhood*, which he was not, and then the singer from the ska band, who had left his phone, and stayed.
+She cut the cake. Five pieces, then seven, because Benny had come in from the parking lot, holding a bottle of wine with a bow on it, saying *I was in the neighborhood*, which he was not, and then the bass player from the afternoon's band, who had left his phone, and stayed.
 
 At the end of the night, when everyone had gone, Gerard stood in the doorway with her bag on his shoulder and watched her stand alone in the empty control room and look up at the clock over the door. The cracked one, with the bakery's name on it.
 
