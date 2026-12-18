@@ -204,7 +204,7 @@ The core is "the loud one and the one who never was": Frank knows hospitals and 
   - **The show:** Pearl plays a whole set at about 103°F, having timed her pill to last two hours. Gerard notices in the fourth song: she closes her eyes between songs instead of looking up at him, and she doesn't go after a dropped wing nut.
   - **The stairs:** on the club's back stairs she sits down on the 8th step ("Give me a minute"). Gerard touches her forehead without thinking, and she *doesn't flinch*, which is what scares him. She can't stand up.
   - **The van:** she refuses the hospital ("Please").
-  - **Kearny:** she refuses to be carried up the 19 rail-less steps and goes up them *backward, sitting*, counting ("If I'm already sitting down, I can't fall down"). Gerard climbs behind her with his hands out, not touching her.
+  - **Kearny:** her knees go on the sidewalk, and Gerard picks her up without asking. She doesn't fight it: an arm around his neck, her head on his shoulder. She only says "The snare. It can't stay in the van." She silently counts the 19 steps until he says "Four more." Frank sees that she has never been carried in her life.
   - **The Ziploc kit:** masking-tape labels in her capitals, ending with **IF 104: GO.** and a cab number. "Who looked after you?" / "I did."
   - **Each of them:**
     - Ray bleeds the radiator, so the room is warm for the first time, and does the CVS run (penguin blanket).

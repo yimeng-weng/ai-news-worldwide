@@ -402,7 +402,7 @@ He stared at her.
 
 Frank would remember the stairs for a long time, but what he'd remember longest was the stairs in Kearny.
 
-They got her into the van. That part was fast. Ray took the snare case out of her lap like he was taking a baby from somebody who was falling asleep, and Mikey already had the side door open, and Gerard more or less carried her the last six steps, with her protesting the whole way in a voice that sounded perfectly normal, perfectly reasonable, like someone asking a waiter for the check. *I can walk. I can walk. Put me down, Gerard, I can walk.* She couldn't walk.
+They got her into the van. That part was fast. Ray took the snare case out of her lap like he was taking a baby from somebody who was falling asleep, and Mikey already had the side door open, and Gerard more or less carried her the last six steps. She said *I can walk*, once, in a voice that sounded perfectly reasonable, like someone asking a waiter for the check. Then she stopped saying it, and put her hand on his arm, and let him.
 
 They put her in the middle bench with Gerard's coat over her. She shivered so hard under it that Frank could hear her teeth.
 
@@ -436,45 +436,39 @@ Then the stairs in Kearny.
 
 The door to the room above the laundromat was at the top of a straight, narrow flight of nineteen wooden steps, steep as a ladder, with no rail at all, just a wall on each side close enough to touch both. Frank had carried a milk crate of records up those stairs in October. He'd had to turn sideways.
 
-They got her out of the van and as far as the bottom step. Then she stopped, and put her hand on the wall, and looked up at the nineteen steps the way you'd look at a mountain.
+Gerard got out of the van first and held the side door. Pearl came out of the coat slowly, and put her feet on the sidewalk, and stood, and Frank watched her look up at the lit doorway and the nineteen steps beyond it, and watched her face go very still above the mask, the way it went still when she was doing math.
 
-"I'll carry you," said Ray. Ray could have. Ray could have carried all of them.
+She took one step toward the door. Her knees went.
 
-"No."
+Gerard didn't ask. He was just there, one arm behind her back and one under her knees, and then she was off the ground, and the coat was trailing, and he was turning sideways into the narrow stairwell with her.
 
-"Pearl, come on, you can't —"
+She didn't fight it. That was what Frank would remember. Pearl, who took the snare case every night of her life, who'd never once let any of them carry so much as her stick bag, put her arm up around Gerard's neck without a word and let her head go down against his shoulder and closed her eyes.
 
-"I said no." Not loud. She never got loud. She just said it, and it landed in the narrow stairwell like a stick on a rim, and Ray took his hands back.
+"The snare," she said, into his collar. "Somebody bring the snare. It can't stay in the van."
 
-And then Pearl Weng did a thing Frank never, ever forgot.
+"Got it," said Ray, behind them, already holding it.
 
-She turned around and sat down on the bottom step. Facing out. Facing them. And then she put her hands flat on the step behind her and lifted herself up onto the second step. Sitting. And then the third. Backward, one step at a time, on her hands and the seat of her jeans, with her face very white and very calm above the mask, counting under her breath.
+Gerard went up slowly. The stairs were too narrow for two people side by side, let alone a person carrying another person; his shoulder scraped the wall the whole way, and he had to find each step with his foot without looking down. Frank went up behind him with his hands out, not touching, just there, in case. He could see Pearl's face over Gerard's shoulder. Her eyes were shut. Her lips were moving under the mask.
 
-"What are you —" said Frank.
+She was counting the steps.
 
-"If I'm already sitting down," said Pearl, "I can't fall down." Fourth step. "It's simple." Fifth.
+Not out loud. Just her lips. *Eleven. Twelve. Thirteen.* Even now. Even being carried. As if somebody had to keep track, and it had always been her, and she didn't know how to stop.
 
-Nobody said anything.
+Gerard must have felt it, against his neck. Around the fifteenth step he said, very low, not to Frank, "Four more," and her lips stopped moving.
 
-Gerard went up first. Not ahead of her. Behind her, above her, backward, one step higher than she was every time, with his arms out on either side of her, not touching her, his hands open a few inches from her shoulders the whole way up, the way you'd walk behind a kid on a bike the first time without the training wheels. Ray came after, at her feet, carrying the snare case, because she'd said *the snare comes up, it doesn't stay in the van overnight, somebody will steal it*. Mikey came last, with the bag of sticks.
+Frank had grown up sick. He knew every kind of being carried. Being carried to the car. Being carried by an orderly. Being carried up to bed after falling asleep in front of the TV with a fever, and pretending you were still asleep so nobody would put you down. He'd spent his whole childhood being carried, by people who'd been carrying him since before he could remember.
 
-Frank stood at the bottom of the stairs and watched.
+Watching her on the stairs, he understood that she'd never been carried in her life. Not once. She didn't know where to put her hands. She held on to Gerard the way you'd hold on to a railing in a moving train, carefully, politely, like it might be taken away.
 
-Nineteen steps. It took her almost four minutes. She counted every one under her breath. Around the twelfth she stopped for a long time with her head back against Gerard's knees, the only time she touched him, eyes shut, breathing fast and shallow. Then she said "Thirteen," and went on.
+He thought: *Somebody taught her she had to carry everything herself.*
 
-Frank had grown up sick. He knew every kind of being carried. Being carried to the car. Being carried by an orderly. Being carried up to bed when you'd fallen asleep in front of the TV with a fever, and pretending you were still asleep so nobody would put you down. He'd been carried his whole childhood. He'd hated every minute of it and he'd have given anything, at seven, at nine, to have been strong enough to say *no*.
+He didn't know who. He didn't know anything about her, really, he realized, on the stairs, in the wet. A year and a half. He didn't know where she was from, exactly, or what had happened in October that had put her on the Ways' couch for nine days with a duffel bag. She never said. You didn't ask. It was the first rule of Pearl.
 
-He'd never seen anybody who'd rather go up nineteen stairs on their hands than be picked up.
-
-He thought: *Somebody taught her that.*
-
-He didn't know who. He didn't know anything about her, really, he realized, standing at the bottom of the stairs in the wet. A year and a half. He didn't know where she was from, exactly, or what had happened in October that had put her on the Ways' couch for nine days with a duffel bag. She never said. You didn't ask. It was the first rule of Pearl.
-
-He went up the stairs after them.
+At the top, Mikey reached past them all with her key, which he'd found in her coat pocket in the van without being told, and opened the door.
 
 ---
 
-The room was cold. It was always cold; the radiator clanked and hissed all winter and never did much. Gerard got her onto the mattress. She was shaking too hard now to undo her own boots, so Mikey crouched and did them, without a word, the laces first and then the boots, and set them side by side by the wall with the toes lined up, which was how she left them.
+The room was cold. It was always cold; the radiator clanked and hissed all winter and never did much. Gerard put her down on the mattress, carefully, the way you'd set down something you'd been told not to drop. She was shaking too hard now to undo her own boots, so Mikey crouched and did them, without a word, the laces first and then the boots, and set them side by side by the wall with the toes lined up, which was how she left them.
 
 She lay on her side with Gerard's coat still over her and pointed at the milk crate by the window.
 
