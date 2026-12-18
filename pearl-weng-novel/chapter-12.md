@@ -4,9 +4,333 @@
 
 # Chapter Twelve — The Language of the House
 
-*Shanghai, 1981 – Newark, New Jersey, November 2005.*
+*The road, 2005 – Shanghai, 1981 – Newark, New Jersey, November 2005.*
 
 ---
+
+*Gerard.*
+
+*A hotel in Germany. February 2005.*
+
+It was Lou's rooming list that did it. Lou's rooming list, and a hotel in Hamburg that had given them half a floor of a long beige corridor with the doors facing each other in pairs, like teeth.
+
+Gerard was in 414. Pearl was in 415.
+
+He found out at four in the morning, when he opened his door to put the room-service tray out, and the door across the hall opened at exactly the same moment, and there she was, in a gray T-shirt and sweatpants and socks, holding her boots, to put them out for polishing because the sign said you could and she'd never once in her life had someone polish her boots.
+
+They looked at each other across six feet of carpet.
+
+It was ten at night in New Jersey. Neither of them had slept since Newark Airport.
+
+"Hey," he said.
+
+"Hey."
+
+He should have closed the door. He knew that. It had been two months since Day 367, since a rec room in the Valley with four dead keys, since he'd asked her *will you be with me* and she'd said *not yet*, and he'd said *next time, you ask me*. He'd meant it. He'd made it a rule. He didn't push. He didn't knock. He didn't stand in hallways at four in the morning, being available.
+
+He didn't close the door.
+
+She put the boots down on the mat outside her room, side by side, very neatly. Then she didn't go back in either.
+
+After a while she sat down. Right there, on the floor, in her own doorway, with her back against the frame and her knees up, the door propped open against her shoulder.
+
+So he sat down in his.
+
+The corridor was very quiet. Somewhere a long way off an ice machine dropped a load of ice, and they both turned their heads at the sound, at the exact same time, and then looked at each other and almost laughed.
+
+"Ice machine," said Pearl.
+
+"I know what an ice machine sounds like."
+
+"I know you know."
+
+They talked in whispers. About nothing, at first. About the show, and the sound guy at the venue who'd called her *junge Dame* all through soundcheck until she'd asked him, in very slow, very polite English, to move the overhead mic three centimeters, and he'd stopped. About the parade drawings, the hospital bed on wheels, which had turned into forty pages in a month. *Piano first*, she'd said, at Christmas. He'd written it on a yellow sticky note and stuck it on the inside cover of every sketchbook since.
+
+He stretched his legs out across the carpet, the way you do when you've been sitting a while.
+
+His socks reached just past the middle of the hall. Past the place where the pattern in the carpet changed, from his side's brown diamonds to her side's.
+
+He saw her look at them.
+
+She looked at them for a long time. Then she stretched her own legs out, slowly, across the carpet toward his. Her feet stopped on her side of the pattern.
+
+Four inches. He could see it. Four inches of beige carpet between her socks and his.
+
+Neither of them moved.
+
+He talked. He couldn't stop talking. He told her about the first comic he'd ever drawn, at nine, about a dog who was secretly a detective, and she told him about a radio her grandmother used to keep on the windowsill in the lane, that only got one station, and how the station played opera in the mornings and the weather at night, and how she'd fallen asleep to the weather in Shanghai every night until she was nine. *Light rain in the evening. Wind from the southeast.* And all the time, all the time, he could feel the four inches like a held note. He could feel exactly where her feet were with his eyes shut.
+
+He could have moved one inch. One. And she'd have known what it meant, and so would he.
+
+*Next time, you ask me.*
+
+He didn't move.
+
+"Are you counting?" he said, at around five.
+
+She looked at him.
+
+"Days," he said. "The way you used to. Up and down."
+
+"No." She was quiet. "I stopped counting at Christmas. I told you."
+
+"You're counting something."
+
+She didn't answer. Which was an answer. Pearl Weng never lied to him; she just stopped talking at the exact place the truth started.
+
+"I know about the folder," he said softly. "I don't know the number. I don't want to know the number. I just want you to know that I know there's one."
+
+She looked at the four inches of carpet.
+
+"It's not a game," she said.
+
+"I know it's not."
+
+"It's not about you." Then, quieter, so quiet he almost didn't hear it, the way he'd once said *thunder* into the dark: "It's not *not* about you."
+
+He put his head back against the doorframe and shut his eyes, because if he didn't he was going to cross the hall, and he'd made a rule.
+
+At six the light in the window at the end of the corridor went from black to gray. A housekeeping cart started up somewhere around the corner, one wheel squeaking.
+
+Pearl pulled her feet back. She stood up. She stood there a moment in the doorway, in her socks, looking down at him.
+
+"Goodnight, Gerard."
+
+"It's morning."
+
+"I know what time it is," she said, and the corner of her mouth went up, and she closed her door.
+
+He sat there in his doorway a long time. He didn't pull his feet in. They were still there, past the middle of the hall, on her side of the pattern, when the housekeeping cart came around the corner and the woman pushing it stopped and looked down at him and said something kind in German he didn't understand.
+
+---
+
+*Pearl.*
+
+On the other side of the door, she sat on the floor with her back against it.
+
+Four inches.
+
+She knew exactly. She'd measured it with her eyes, the way she measured everything: the distance from her snare to his heel on a stage, the length of a held breath at the bridge. Four inches of beige hotel carpet.
+
+If he'd moved one, she would have let him. She knew that about herself now, sitting there with her back against the door and her heart going like a double-kick pattern. She would have let him. And then she'd have hated it, in a week, or a month, because it would have been him reaching across and her letting him, and she had been let and taken her whole life. She'd told him what she wanted. She wanted to walk into it as herself. On her own feet. Not in somebody's caption. Not across a hallway at five in the morning because it was dark and she was tired and he was right there.
+
+He hadn't moved.
+
+He'd sat there for two hours with his feet past the middle of the hall and not moved one inch, because she'd asked him not to, in a rec room in the Valley, two months ago.
+
+She put her hand flat on the carpet beside her, on her side of the door. She didn't know why. It was warm from the heating pipes under the floor.
+
+The folder was in her stick bag, in the inside pocket, with the vulture and the track listing. She didn't take it out. She knew the number. Nineteen to nine. Still losing. Still ten to make up.
+
+*It's not* not *about you.*
+
+She'd said it out loud. She couldn't believe she'd said it out loud.
+
+She sat with her back against the door and listened to him, on the other side of the hall, not going to bed either. She could hear him. Just. Through two doors and six feet of carpet, the faint sound of a pen on paper.
+
+At seven, she heard his door close. She went to bed then, and slept until two in the afternoon, and dreamed about the weather in Shanghai.
+
+---
+
+*Gerard.*
+
+*A festival in England. August 2005.*
+
+The drummer from the Swedish band watched her whole set from the side of the stage.
+
+Gerard noticed him in the second song. You couldn't not notice him. He was about six-foot-four, with white-blond hair down to his shoulders and a leather vest over nothing and a laugh you could hear over a diesel generator, and he stood at the edge of the wings, behind the monitor desk, with his arms folded, and didn't look at anybody but her. Not once. Not at Gerard, not at Frank throwing himself off the riser in the fourth song, not at the field of thirty thousand people in front of them going out of their minds in the rain. Just Pearl.
+
+Gerard sang the whole set with a quarter of his brain on the side of the stage.
+
+After, while the crew struck the kit, he watched the Swede walk straight to the riser. Not to the band. Not to Gerard, which was what usually happened when another band's guy came over after a set: a handshake, *great show, man*, a comment about the singing. The Swede walked past Gerard like he was a mic stand and went straight to the riser, to Pearl, who was sitting on her throne with a towel around her neck, wiping her sticks, and crouched down in front of her so their faces were level.
+
+And said something.
+
+Gerard didn't hear what. He saw Pearl's face, though.
+
+She lit up.
+
+There was no other word for it. He'd seen her face do a lot of things in three and a half years, and he'd seen it do this maybe four times. Her whole face opened, like a window somebody had thrown up in summer. She leaned forward on the throne. She pointed at her ride cymbal with the tip of her stick. She said something fast, and the Swede laughed his generator laugh and said something back, and she laughed too, out loud, and pulled the ride stand toward her so he could see it better.
+
+Gerard went to catering.
+
+He got a plate. He put food on it. He sat at a long trestle table under a white tent, in his wet black suit, with his plate, and from there, if you sat at the end of the bench, you could see straight across the backstage compound to the riser in the truck dock. Where Hector had stopped striking the kit and was standing at a polite distance with his arms folded, the way he did. Where Pearl was showing the Swede her ride cymbal. Where the Swede was playing it, now, a couple of bars, just the bell and the bow, while she watched his hand and said something and he did it again, differently.
+
+They talked for forty minutes. Gerard didn't eat anything.
+
+It wasn't that she was laughing. She laughed with Frank all the time; Frank had made it his life's work. It wasn't even the vest. It was her face. It was that some guy from a band nobody in America had heard of had walked across a truck dock and crouched down in front of her and asked her the one thing, the one thing every journalist on two continents had failed to ask her for a year and a half, and he'd watched her light up like he'd handed her something.
+
+And he had no right.
+
+None. He'd made sure of it. *Next time, you ask me.* He'd sat in a hotel corridor in Cologne for two hours with his feet four inches from hers and not moved, because she'd asked him not to. He wasn't her boyfriend. He wasn't anything that had a word. He was a guy who'd said *not yet* was fine, and meant it, and you didn't get to sit in a tent hating a six-foot-four Swede for asking a drummer about her ride cymbal. That wasn't a thing a decent person got to feel.
+
+He felt it anyway. He felt it in his teeth.
+
+Frank sat down across from him with a plate of chips.
+
+"You're doing the face," said Frank.
+
+"What face."
+
+"The face." Frank ate a chip. "The one where you want to eat somebody. You did it at that A&R guy in 2003. The one who called her *sweetheart*." He looked over his shoulder at the truck dock, and back. "He's asking about the ride, man. I went by. That's all he's asking about. It's like a forty-minute ride conversation. I almost died of boredom in the first thirty seconds."
+
+"I know."
+
+"So stop doing the face."
+
+"I can't," said Gerard, honestly, and Frank looked at him for a long moment with his chip halfway to his mouth, and then put the chip down and didn't say anything else, which for Frank was a kind of tenderness.
+
+---
+
+She found him on the bus, at one in the morning, in the back lounge, with the lights off and his sketchbook on his knees.
+
+He wasn't drawing. He'd been not drawing for an hour.
+
+She sat down next to him on the couch. Not across. Next to. She pulled her knees up and put her socked feet on the edge of the cushion, and the bus pulled out of the compound onto a road somewhere in the dark English countryside, and they swayed together on the turn.
+
+"He asked about the ride," she said.
+
+"I saw."
+
+"Nobody asks about the ride." She was looking out the window at the black hedges going past. Her voice was warm and a little amazed, still. "Nobody. In a year and a half. He wanted to know why it washes in the chorus but it's dry in the verse. I told him it's the same cymbal. It's where you hit it. The bell for the verse, and the bow, way out near the edge, for the chorus, with the shoulder of the stick, and you let it ring." She shook her head. "He'd been trying to figure it out from the side of the stage for three songs."
+
+Gerard didn't say anything for a while.
+
+"I could ask about the ride," he said.
+
+She turned her head and looked at him.
+
+"You don't know anything about the ride."
+
+"You hit it with the tip in the verses," said Gerard, looking at his sketchbook, at the blank page, "right next to the bell, so it's dry and it ticks. Like a clock. And in the chorus you move out to the edge and use the shoulder and it opens up and you let it ring under me. And at the bridge of the fourth song, right before I come back in, you go back to the bell. One hit. Like a door closing. So I know where I am." He swallowed. "And you lean back a little. When you let it ring. You tip your head back. Every time."
+
+The bus went over a bump.
+
+Pearl didn't say anything. He felt her looking at him in the dark. He didn't look back. He couldn't. He kept his eyes on the blank page.
+
+"He's going in the first column," she said, finally.
+
+"What's the first column?"
+
+"*Asked about drums.*"
+
+"He's not a magazine."
+
+"I know. I'm putting him in anyway." She was quiet. Then: "Where would you go?"
+
+He thought about it. He thought about the folder in her stick bag that he'd never seen, with its two columns and its number he didn't know and didn't want to.
+
+"I don't think I have a column," he said.
+
+She didn't answer that. But after a while, somewhere on a motorway in the dark, she let her head go down sideways onto his shoulder, the way his had gone onto hers on a wet curb in Glasgow, and stayed there.
+
+He sat very still. He didn't move his shoulder for two hours. He'd gotten good at not moving.
+
+---
+
+*Pearl.*
+
+*Hollywood. October 2005.*
+
+The party was at a house in the hills that belonged to somebody nobody could name, after a television awards show that none of them had been nominated for. The label wanted them there. There were people to be photographed next to.
+
+Pearl stood by the pool with a can of Coke and her back to a hedge, which was where she stood at parties, and watched Gerard be photographed next to people.
+
+He was good at it now. He hadn't been, once. Once he'd needed a drink in each hand to stand in a room like this. Now he stood in it with a bottle of water and his sleeves pushed up and talked to everybody, and listened, and was kind, and every twenty minutes his eyes went across the room, over the heads, and found her by the hedge, and checked, and went back.
+
+Every twenty minutes. She'd timed it. Of course she had.
+
+There was a girl from a cable show about vampires. Pearl knew who she was because Frank had made everybody watch an episode on the bus, for the irony. She was very pretty, with dark lipstick and a lot of hair, and she'd been drifting toward Gerard across the room for half an hour, and now she arrived, and said something, and he laughed, and a photographer stepped up with a flash.
+
+The girl put her hand on Gerard's chest, and leaned in, and kissed him on the cheek for the camera.
+
+The flash went. Once, twice.
+
+She left a mark. Dark red. A perfect half-moon of lipstick on his cheekbone, right where — Pearl could see it from across the pool — right where he'd have painted the end of her scar, if she'd been the one standing there.
+
+Pearl put her Coke down on a glass table. She walked around the hedge and through a gate and down a set of stone steps to the place where the cars were parked, in the dark, with the city spread out below, and stood next to a stranger's silver car with her arms folded, and counted.
+
+She didn't count anything. She just counted. One, two, three, four. One, two, three, four. Sixty beats to the minute, the slowest click on the metronome, the one she'd used at twelve when her hands shook too much to play anything faster.
+
+She was fine.
+
+She was *completely* —
+
+Somebody came down the steps behind her. Not Gerard. She knew his feet. Lighter, slower. A pair of headphones around a neck.
+
+Mikey stood next to her against the stranger's car. He didn't say anything. He looked out at the city, at the lights going all the way to the black line of the ocean.
+
+After a while he took one side of his headphones off and held it out.
+
+She took it.
+
+It was the Smiths. Of course it was.
+
+"It's lipstick," said Mikey, after the first song.
+
+"I know what it is."
+
+"I'm just saying. It's lipstick. It comes off."
+
+"Mikey."
+
+"Okay." He was quiet. "I'm just saying. He's been looking at the hedge every twenty minutes."
+
+"I *know*," said Pearl, and heard her own voice crack on it, and shut her mouth.
+
+Mikey didn't say anything else.
+
+Halfway through the second song, there were feet on the steps again. Fast. Too fast for a staircase in the dark. And then Gerard was there, at the bottom, out of breath, looking along the row of cars until he found them.
+
+His cheek was red. Not lipstick-red. Scrubbed-red. He'd wiped it off with the cuff of his shirt so hard he'd taken a layer of skin with it, and the cuff was still smeared dark, and he hadn't noticed.
+
+Mikey took his earbud out. He handed Pearl the whole headphones, very gently, and walked back up the steps, past his brother, without a word, and put a hand on his shoulder going by.
+
+Gerard stood at the bottom of the steps.
+
+"I didn't know she was going to do that," he said.
+
+"You don't owe me that," said Pearl. She heard how it came out. Flat and polite. The voice she used on promoters. "You don't owe me anything. You can kiss anybody you want. We're not —"
+
+"I know we're not." He came closer. One step. Not all the way. "I know. I'm telling you anyway."
+
+She looked at his cheek. At the raw red patch on the bone where the half-moon had been.
+
+"You took your skin off," she said.
+
+"I wanted it off."
+
+"It's *lipstick*. It comes off with water. You didn't have to —"
+
+"I wanted it *off*," said Gerard, and his voice wasn't steady, and he didn't try to make it steady. "It was on the wrong side of my face. That's — that's where your scar ends. When I paint it. That's where I put the bloom." He stopped. "I couldn't stand there with somebody else's mouth on it."
+
+Pearl stood against the stranger's silver car with Mikey's headphones in her hands, still playing, a man singing very small and far away.
+
+She wanted to cross the four feet of gravel between them so badly that she put her hand flat on the cold roof of the car behind her to stop herself.
+
+*Not yet.* She'd said it. She'd meant it. She still meant it. Forty to thirty-two. Still losing. She wasn't going to walk into it in somebody's parking lot because a girl from television had left a mark on him and he'd scrubbed it off.
+
+But she let go of the car.
+
+She reached out, with her right hand, and touched his cheek. Very lightly. The raw place. With the backs of her fingers, the way she'd once touched his forehead on a motel bathroom floor in Newburgh, the first time she'd ever touched him at all.
+
+He shut his eyes.
+
+"Put something on that," she said. "Hector has a kit."
+
+"Okay."
+
+"You idiot."
+
+"Okay," said Gerard. He didn't open his eyes. He didn't move. He stood there under her hand in the dark in the hills above Los Angeles like a man standing under rain after a long drought, and she held it there, one second, two, three, four, sixty beats to the minute, the slowest click on the metronome.
+
+Then she took her hand back and went up the steps.
+
+In the van, later, she put her forehead against the cold window and didn't look at him. She didn't have to. She knew exactly where he was. She always did.
+
+---
+
+*Pearl.*
 
 *Kearny, New Jersey. November 2005.*
 
@@ -78,7 +402,7 @@ She'd handle it. She was good at handling things. She'd been handling this one s
 
 *Shanghai, 1981.*
 
-She was born in the winter, in a hospital in Yangpu District, at four in the morning, after nineteen hours.
+She was born in the summer, in a hospital in Yangpu District, at twenty to eight in the evening, after nineteen hours.
 
 She didn't remember it, of course. She knew it the way you know the stories of your own beginning: in pieces, from other people, years later. Most of it she had from her grandmother, her mother's mother, her 外婆, who had been in the hallway that night on a wooden bench with a thermos of tea.
 
@@ -246,7 +570,7 @@ She'd handle it.
 
 ---
 
-*Shanghai, 1987.*
+*Shanghai, 1988.*
 
 There was a woman across the lane named Auntie Zhou, who worked nights as a nurse at the hospital on Changyang Road, and who was the first person who ever taught Pearl how to keep a man alive.
 
@@ -278,7 +602,7 @@ He'd never asked where.
 
 ---
 
-*Shanghai, 1988.*
+*Shanghai, 1989.*
 
 The roof was the night of the mathematics competition.
 
@@ -334,7 +658,7 @@ Years later, in a stuffy band room in New Jersey, she would hit a snare drum for
 
 ---
 
-*Shanghai, 1990.*
+*Shanghai, 1991.*
 
 They left in the spring, when she was nine.
 

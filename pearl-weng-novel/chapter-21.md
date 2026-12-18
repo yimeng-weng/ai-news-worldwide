@@ -268,6 +268,8 @@ He had never drawn Pearl's face.
 
 He'd tried once. In 2002, in the Belleville basement, when she was asleep on the couch with her mask pulled down. He'd gotten as far as the line of her jaw and stopped, and closed the sketchbook, and sat there with his heart going, feeling like he'd been about to take something that wasn't his. He'd drawn her an oyster instead. A small scowling oyster with its shell clamped shut. And he'd never tried again.
 
+Her hands, yes. He'd drawn her hands since that same winter. There was a page of them in the back of every sketchbook he'd owned for six years, the right one easy and the left one wrong, and then, on a bus outside Cleveland, finally right. After the fire he'd kept drawing the left one the way it used to be, for months, out of stubbornness. Then one night he'd stopped, and drawn it the way it was, curled, with the graft, and that had been right too. But her face, never.
+
 He looked down at the sketchbook in his lap. At the page of the comic he was supposed to be finishing.
 
 He turned to a fresh page.
@@ -285,6 +287,224 @@ He drew it that night, in Belleville, at the kitchen table, and threw it away. A
 None of them were right. All of them were her face turned toward him. He kept drawing her the way she looked *at him*.
 
 He wanted to draw her the way she looked when she wasn't looking at anyone at all.
+
+---
+
+*Pearl.*
+
+*Jersey City. Saturday, July 26, 2008.*
+
+Nobody knew.
+
+Brian knew, technically. It was on page one of every contract she'd ever signed, in a box, next to her Social Security number. The college knew. The DMV knew. The burn unit in Los Angeles had known, eventually, after somebody called Brian. It was a number in boxes. It had never been anything else, not since she was nine.
+
+Before that it had been 外婆.
+
+Every year, on this day, in the shared kitchen out in the lane, her grandmother had made a bowl of long-life noodles. One noodle. A single one, pulled by hand, coiled in the bowl like a rope in the hold of a ship, in broth with a fried egg on top and a little green from the scallions. You weren't allowed to bite it through. You had to eat it all in one piece, slurping, without breaking it, because if you broke it you broke the long life, and 外婆 would sit across the table with her chin on her hand and laugh at her until she got it right. And two eggs, boiled and dyed red, sitting on a saucer, bright as a pair of lanterns.
+
+And at twenty to eight in the evening, 外婆 would look up at the clock on the kitchen wall, and say, in the language of the lane:
+
+*迭个辰光，侬来了。*
+
+*At this hour, you came.*
+
+That was all. She never said anything about the hallway, or the bench, or the window at the end of it, or the cigarette. She'd told that story once, when Pearl was seven, and never again. On the birthdays she only said the part about the hour. As if that was the part that counted.
+
+They left Shanghai in the spring she was nine. That summer, in the new house in Hawthorne, nobody made noodles. Nobody said anything about the hour. Her mother didn't mention it; her father never had. Pearl waited all day, and at twenty to eight she went and stood in the kitchen, in front of the clock on the stove, and watched the minute go past, and then went upstairs.
+
+She'd done it every year since. Every single one. She'd never told anyone. She was twenty-seven today.
+
+She'd been thirteen in a band room. Twenty-one in a van outside Pittsburgh, on a gas-station curb, with a hot dog. Twenty-three at a Warped Tour stop in the desert, with seven stitches painted over her eye, on a riser, counting in the second song at the exact minute, and nobody knew why she'd smiled. Twenty-six on a mattress above the laundromat, with the blinds down and her arm in a beige sleeve, sixteen days after a stairwell in Ohio, watching the minute go past on the clock radio and feeling nothing at all.
+
+Today she was at Nestor's.
+
+A ska band from Hoboken with seven horn players, which was too many horn players for Room One, which was too small for a ska band. Nestor was in heaven. He'd put down his salsa trombone twenty years ago and never stopped mourning it, and he spent the whole afternoon on a stool by the door of the live room, conducting the brass section with a pencil and saying *no, no, mijo, from the chest*, while Pearl rode the faders and tried to find a place in the mix to put seven horns where they wouldn't fight.
+
+At seven-thirty they took a break. The horn players went out to the sidewalk to smoke. Nestor went to the bodega.
+
+Pearl stayed at the board.
+
+At twenty to eight she looked up at the clock over the control room door. A cheap round one, with a crack across the glass and a bakery's name on the face, from when the building was a bakery.
+
+She watched the minute go past.
+
+*At this hour, you came.*
+
+Then the horn section came back in, smelling of smoke and loud with it, and she pressed the talkback button and said, "From the top of the second chorus," and went on.
+
+---
+
+She got home at twenty to eleven. The laundromat was dark. Halina's lights were off upstairs, which was unusual for a Saturday; Halina was usually up until midnight with the radio and the books.
+
+There was a light on in Pearl's window.
+
+She stopped on the sidewalk and looked at it.
+
+Gerard was in San Diego. He'd been in San Diego since Wednesday, at the comic convention, at the publisher's booth, signing. He'd called her Thursday night from a hotel room with the sound of a party through the wall, sounding tired and happy and a little lost, and said he'd be back Monday.
+
+She went up the stairs.
+
+The door was unlocked. She opened it.
+
+He was standing at the hot plate in the corner, in his socks, with his back to the door and a wooden spoon in his hand, in the steam, and the whole room smelled of broth. Ginger and scallion and something underneath, something she hadn't smelled in eighteen years, that went into her so fast and so deep that she had to put her hand on the doorframe.
+
+He turned around.
+
+"Hi," he said. "Halina let me in. She said she'd be at her sister's tonight. She was very — she winked. She doesn't usually wink." He looked down at the spoon. "Are you hungry?"
+
+"You're in San Diego."
+
+"I left this morning. First flight." He looked at the pot. "I wasn't going to miss it."
+
+"Miss *what*?"
+
+He didn't answer. He picked up a saucer from the windowsill, where it had been sitting next to the paper moon, and held it out to her.
+
+On it were two eggs.
+
+They were red. Not the red of the ones in the lane, which had been a deep, dull, lacquer red, the color of 外婆's good chopsticks. These were bright. Too bright. Fire-engine red, unevenly, with streaks, the way eggs come out when someone who has never done it before follows instructions off a library computer and uses an entire bottle of food coloring from the ShopRite. His fingers were pink. All ten of them. Up to the second knuckle.
+
+Pearl stood in the doorway and looked at the eggs.
+
+She didn't decide to cry. It didn't feel like crying. It felt like something very old, at the bottom of her, coming loose from where it had been tied down, and rising, all at once, without asking.
+
+"How," she said. It came out with no voice at all.
+
+"The form," said Gerard. "Last August. At Halina's table. The enrollment form." He was still holding out the saucer. His hand wasn't steady. "You wrote it in the box without looking at it. I was sitting next to you." He swallowed. "I looked up what you're supposed to do. I don't know if it's right. The lady at the grocery in Fort Lee said you're not allowed to cut them. The noodles. She made me promise. She was very serious about it. She said if I cut them she'd know."
+
+Pearl came into the room. She closed the door behind her. She took the saucer out of his pink hands.
+
+"It's right," she said. "It's right. You're not allowed to cut them."
+
+---
+
+*Gerard.*
+
+He'd carried the date for eleven months.
+
+He'd seen it on the form, at Halina's steel table, in her small careful handwriting, upside down from where he was sitting and then not upside down, because he'd leaned. *07/26/1981.* And he'd done the arithmetic right there on the bench, before she turned the page and stopped at the box at the bottom and turned to him and said his name and everything else happened.
+
+July twenty-sixth. Sixteen days after Columbus.
+
+She'd turned twenty-six alone. On the mattress. With the blinds down. While he was on a bus somewhere in the middle of the country, drawing a cat on a postcard. He'd gone back afterward and found the night in his sketchbook, by the date. It was a cat on a Ferris wheel, at a state fair, alone at the top, looking down. He'd mailed it from a gas station. It had gotten to her three days after.
+
+He hadn't said anything. Not that night, not ever. He'd put the date away the way you'd put away something that wasn't yours to hand back yet. In the fall he'd asked Mikey, carefully, sideways, whether Pearl had ever, in seven years, on a bus or in a van, had a birthday.
+
+Mikey had thought about it for a long time.
+
+"No," he'd said. "I don't think she has one."
+
+"Everybody has one."
+
+"I know." Mikey had looked at him over his glasses. "If you're going to do something, don't make her be looked at. That's the whole thing. Don't make her stand in the middle."
+
+So: no party. No cake in a room full of people singing at her. He'd sat at a library computer in Belleville in June, for an hour, reading about how you were supposed to do it, if you were from where she was from. And he'd gone to a Chinese grocery in Fort Lee and stood in the noodle aisle for twenty minutes, lost, until a small old woman in a cardigan who was stocking shelves had asked him what he was looking for. He'd told her. And she'd looked at him for a long time and then gone into the back and come out with a bag of fresh noodles, hand-pulled, in a twist of paper, and told him how. *Don't cut. Don't you cut. One noodle, one life, long.*
+
+He watched her eat it now.
+
+She sat cross-legged on the mattress with the bowl in her lap, in the light from the clip-on lamp and the paper moon, and she ate it the way you were supposed to. Without biting. One noodle, the whole length of it, slowly, with her chopsticks in her right hand and her left hand cupped under the bowl. Her face was wet, and she didn't wipe it, and she didn't stop. It took a long time. It was a very long noodle. The lady in Fort Lee had made sure.
+
+When she got to the end, she put the bowl down on the floor beside the mattress.
+
+"My grandmother made it," she said. "Every year. Until I was nine." She looked at the red eggs on the saucer. "And she'd look at the clock. At twenty to eight. That's when I was born. Seven-forty in the evening." Her voice was very quiet. "And she'd say, *at this hour, you came*. Every year. That was the whole — that was all she said. *At this hour, you came.*"
+
+She told him the rest. The hospital. The hallway. The bench, and the thermos of tea, and her father at the window at the end of it, smoking, and the nurse coming out. The cigarette going out on the sill. The coat. The stairs.
+
+She told him that since she was nine, every year, on this day, at twenty to eight, wherever she was, she'd looked at a clock and watched the minute go past. Alone. A kitchen. A band room. A van. A riser in the desert. A mattress. Tonight, a cracked clock over a door on Newark Avenue, with seven horn players smoking on the sidewalk.
+
+"Nobody knew," she said. "I never told anybody. Not because it was a secret. There just wasn't anybody to tell."
+
+Gerard sat on the floor beside the mattress, with his back against the wall, and couldn't say anything for a while.
+
+Then he heard what she'd said. The time.
+
+"Seven-forty," he said.
+
+"Yes."
+
+"In the evening."
+
+"Yes."
+
+He started to laugh. He couldn't help it. It came out of him like the noodle had come out of the bowl, one long unbroken thing, helpless, with his pink hands over his face.
+
+"What," said Pearl. "*What*."
+
+"Pearl." He took his hands away. "Seven-forty in the evening. That's when we went on. Half the nights. For five years. Every club, every opener, every Warped Tour stage, every theater on the first tour where we were second on the bill. Doors at seven, us at seven-forty." He was laughing and he could feel his eyes going too. "You've been counting us in at the minute you were born. For five *years*. In front of thousands of people. Every single time I turned around to see if you were there, you were sitting at the exact —"
+
+He stopped.
+
+She was staring at him.
+
+He watched her not know it. He watched it go into her, all of it, the five years, the riser, *one, two, three, four*, the clocks on the backs of a hundred venues. She'd been counting everything since she was five years old, every pill and every stitch and every day and every clipping, and she'd never once put this together. He'd done it in two seconds, on a floor, with pink hands.
+
+"I didn't know," she said.
+
+"I know."
+
+"I counted *everything*." She sounded almost angry. She sounded amazed. "How did I not —"
+
+"Because you were busy," said Gerard. "Keeping time. For everybody else."
+
+She put her face in her hands.
+
+He got up off the floor and sat down on the mattress beside her, beside, not behind, and put his arm around her, and she turned into him and put her wet face into his neck, and they sat there a long time under the paper moon with the red eggs on the windowsill and the broth going cold in the pot.
+
+"Next year," he said into her hair, "I'll be there at seven-forty."
+
+"You'll be on tour."
+
+"Then I'll call. Seven-forty, wherever you are. Your time." He felt her breath catch against his throat. "And the year after that. And the one after that. Every year, I'll call you at seven-forty and say *at this hour, you came*." He stopped. "I don't know how to say it. The way she said it. You'll have to teach me."
+
+She was quiet against him for a long time.
+
+Then, very softly, in a language he didn't know, in a voice he'd never heard her use, younger, from a long way off, she said it. Into his neck. So he could feel the shape of it.
+
+*迭个辰光，侬来了。*
+
+He said it back. Badly. She laughed, wet, and corrected him. He said it again.
+
+They did it eleven times before he got it right.
+
+---
+
+On Sunday, at Nestor's, at twenty to eight in the evening, the door of the control room opened.
+
+Frank came in first, walking very carefully, holding a cake out in front of him with both hands like a bomb. It was a gas-station cake, a supermarket sheet cake from the Exxon on Route 21, white frosting with a blue border, and on it, in shaky red gel letters that sloped downhill: *HAPPY BIRTHDAY PEARL.*
+
+And underneath, smaller, squeezed in at the bottom where he'd run out of room: *(ASKED GERARD)*
+
+Ray was behind him, with paper plates. Mikey was behind Ray, with a can of Coke, which he walked over and put on the edge of the console, by her left hand, where her floor tom would have been, without a word.
+
+And Nestor, who'd been told, apparently, by somebody, at some point that afternoon, stood up off his stool by the live-room door, and picked up the battered trombone case he'd kept under the couch for twenty years and never once opened in front of anyone, and took the trombone out, and put it to his mouth.
+
+He played *Happy Birthday*. Slowly. Mournfully. Like a bolero. With vibrato.
+
+Pearl sat at the board with her hands flat on the console.
+
+She didn't go to the back. That was what Gerard watched for, from the couch, under Tito Puente. Every birthday on every bus for seven years, she'd stood at the back, clapping. Behind everybody. Out of the frame.
+
+She sat in the middle of the room, at the board, with the cake in front of her and a trombone crying in the doorway and four men singing badly, and let them look at her.
+
+Frank had tears running down his face. He didn't wipe them. He sang louder.
+
+When it was over, Pearl looked at the cake. At the downhill letters. At the bottom line.
+
+"*Asked Gerard*," she said.
+
+"A year and a half ago," said Frank, "I had to write *ask Brian* in a box. In a hospital. On your form. Because none of us knew." His voice cracked all the way through. "I'm never writing *ask Brian* in a box again, Pearl. Never. I'm getting it tattooed somewhere. I've got room."
+
+"Don't get it tattooed."
+
+"I'm getting it tattooed."
+
+She cut the cake. Five pieces, then seven, because Benny had come in from the parking lot, holding a bottle of wine with a bow on it, saying *I was in the neighborhood*, which he was not, and then the singer from the ska band, who had left his phone, and stayed.
+
+At the end of the night, when everyone had gone, Gerard stood in the doorway with her bag on his shoulder and watched her stand alone in the empty control room and look up at the clock over the door. The cracked one, with the bakery's name on it.
+
+It was a little after ten. Nobody's minute. Just a Sunday.
+
+She looked at it anyway, for a long moment, with her head tilted, the way she listened. Then she turned off the lights and came and took his hand.
 
 ---
 
@@ -387,6 +607,128 @@ She was quiet for a while. Then she reached over, and turned off the little lamp
 He made the whole record over again, that winter, the way she'd told him. Every guitar once. The drums in front. His voice in the middle, where it belonged. He never put her name on it, because she asked him not to. But on the inside of the CD tray, under the plastic, where you'd only see it if you took the disc out, there was a line of small type that nobody ever understood:
 
 *For the somebody standing at the back.*
+
+---
+
+*Gerard.*
+
+*Jersey City. October 2008.*
+
+The singer's name was Cole, and he brought her coffee.
+
+That was the first thing. Third Sunday of October, a band from Hoboken called the Lantern Choir, four boys in their early twenties with good haircuts and a fiddle player, booked for three Sundays in a row to make an EP. Cole was the singer. He was twenty-three and tall, with a jaw like something off a coin and a voice that was genuinely, annoyingly good, and on the first Sunday he walked into the control room at ten in the morning with two cups from the place by the PATH and put one down on the console by her right hand.
+
+"Black," he said. "Right? You look like a black coffee person."
+
+Pearl looked at the cup.
+
+Gerard, on the couch at the back under Tito Puente, looked at the cup in his own hand, which was the other one from the place by the PATH, which was black, which he'd brought in at nine-thirty and put down by her right hand, and which she'd already drunk half of.
+
+"Thank you," said Pearl, and moved Cole's cup six inches to the left, onto the windowsill, and didn't touch it again.
+
+That should have been the end of it. It wasn't.
+
+Cole was the kind of guy who had never in his life been told no in a way he understood. Not a bad guy. Gerard could see that, even through the red haze, sitting at the back with his sketchbook. He was polite to Nestor. He said thank you to Kevin, the kid from Pearl's class who came in on Sundays now to run the second machine. He was just very, very used to rooms turning toward him. And this room didn't. This room was turned toward the board. And he couldn't figure out why, and he kept trying.
+
+He leaned on the console while she was mixing. He asked her where she'd learned to do this, and she said "Bergen Community," and he laughed like she'd made a joke. He asked her if she'd ever played in a band, and Kevin, at the second machine, went bright red and stared very hard at a meter. He sang the second verse of their best song directly at the control room glass, at her, on every take, and Pearl pressed the talkback and said, "You're flat on the third line. You're singing at the window instead of the microphone. Sing at the microphone." And he grinned, like she was flirting.
+
+Gerard drew the same page of the comic eleven times. He couldn't have told you what was on it.
+
+He had no right. He'd gone over it, the way he'd gone over it in a tent in England three years ago, watching a Swede play her ride cymbal. He'd asked to sit at the back. She'd said *at the back, not in the frame*, and he'd said *I'm the guy who brings coffee*, and that was the deal. He wasn't anybody's boyfriend. They didn't use the word. It was hers to use, when she wanted to, and she hadn't wanted to. He slept at her place three nights out of seven, and held her wrist every morning while she stretched her fingers, and knew the sound she made when she — and none of that was a word. None of that gave him the right to stand up off Nestor's couch and walk across the control room and stand between a twenty-three-year-old with a jaw and the back of her chair.
+
+He sat on the couch and held the pen so hard it went through the paper.
+
+---
+
+On the third Sunday, at the end of the last session, Cole asked her out.
+
+He did it in front of everyone. That was the part. Not mean. Just certain. He waited until the rest of the band had carried the gear out to the van, and then he came back into the control room, where Pearl was at the board printing the mixes to disc, and Kevin was coiling cables, and Nestor was on his stool by the door doing the invoice, and Gerard was on the couch, furniture, under Tito Puente. And he leaned on the end of the console with his good haircut, and said:
+
+"So. Pearl. When this is done. Can I take you to dinner? There's a Portuguese place in the Ironbound. I'll even let you tell me I'm flat."
+
+The room went very quiet.
+
+Kevin stopped coiling. Nestor stopped writing. Somebody's cable hit the floor.
+
+Gerard didn't move. He didn't breathe. He looked at the hole in the page in his lap, where the pen had gone through, and waited, and his heart was going so hard he could feel it in his teeth.
+
+Pearl didn't turn around from the board. She didn't stop what she was doing. Her right hand was on the faders. Her left was flat on the console, the fingers spread.
+
+"No, thank you," she said. "I'm seeing someone."
+
+Cole laughed, easy. "Yeah?" He looked around the room. At Kevin, who was nineteen and crimson. At Nestor, who was fifty-six and had a mustache. "Who?"
+
+Pearl still didn't turn around.
+
+She lifted her chin, very slightly, without looking, toward the back of the room. Toward the couch.
+
+"The guy who brings the coffee," she said.
+
+Then she pressed eject, and took the disc out of the drive, and wrote on it in Sharpie, *LANTERN CHOIR — EP — MIXES V3*, and held it out over her shoulder to Cole without looking at him either.
+
+"Your pitch is fine on the last take," she said. "I fixed the third line. Don't sing at the window."
+
+Cole took the disc. He looked at the couch.
+
+Gerard looked back at him. He didn't do the boring face. He couldn't find it. He didn't know what his face was doing. He just sat there on Nestor's couch with a hole through his sketchbook and his heart coming out of his ears.
+
+Cole looked at him for a long second. Then — Gerard saw it happen — he *recognized* him. His eyes went wide. He looked from Gerard to the back of Pearl's head and back again, and his mouth opened, and nothing came out, and he turned around and walked out of the control room holding his disc, and they heard him, out on the sidewalk, say something to his bandmates in a voice that went very high at the end.
+
+Nestor went back to his invoice.
+
+"Good mix," he said, to the invoice. "Too many guitars. But good."
+
+---
+
+He didn't say anything until they were on the PATH.
+
+It was almost midnight. The train was empty except for a man asleep at the far end with a bag of groceries between his feet. They sat side by side, the way they always did now, her on the window side, and the tunnel went by black outside, and he held it in for three stops. Then he couldn't.
+
+"Did you mean it?"
+
+She was looking at the window. At their reflection in it, the two of them, gray and sliding.
+
+"I don't say things I don't mean," she said. "You know that."
+
+"You said *seeing someone*."
+
+"Was it wrong?"
+
+"No." He shook his head. "No. It's — no." He looked at his hands. There was ink on them, from the pen going through. "I just didn't know you'd say it. Out loud. In a room."
+
+She was quiet for a stop.
+
+"It's not the word," she said finally. "The other word. That's for when I ask. That's still — that's mine, for when I'm ready, and I'm not, yet. You know that."
+
+"I know."
+
+"But it's not *nothing*." She turned from the window and looked at him. Not at his reflection. At him. "You sat on that couch for three Sundays with your pen going through the paper. I could hear it. I could hear you *breathing*, Gerard. Over seven horns. Over a fiddle." The corner of her mouth went up. "You did the face."
+
+"What face."
+
+"Frank told me about the face. Years ago. In England. The Swede." She looked at him steadily. "He said it's the one where you want to eat somebody."
+
+He felt his face go hot. He didn't look away.
+
+"I wanted to," he said, low. "I wanted to stand up and walk across that room and stand between him and your chair. The whole three weeks. I knew I didn't have the right. I sat there knowing it. I wanted to anyway."
+
+"I know," said Pearl. "I let you sit there."
+
+The train came up out of the tunnel into the lights of Harrison, and the man at the end woke up, and looked around, and went back to sleep.
+
+"Say it again," said Gerard.
+
+"Say what."
+
+"What you said. In the room."
+
+She looked at him for a long moment, in the swaying light, with the stations going by. Then she leaned over, close, and put her mouth by his ear, the way she'd once said *thunder* back to him in the dark, and said:
+
+"The guy who brings the coffee."
+
+He laughed. He couldn't help it. It came out of him cracked and helpless, and she was laughing too, against his shoulder, the two of them on an empty PATH train at midnight laughing like idiots, and then he turned his head and kissed her, hard, with his inky hand on her jaw, and she let him, and kissed him back like she meant it, the whole way to Newark.
+
+The man with the groceries slept through all of it.
 
 ---
 

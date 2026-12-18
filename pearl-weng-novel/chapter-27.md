@@ -1,12 +1,12 @@
 # Chapter Twenty-Seven — Loud
 
-*Hawthorne, New Jersey – Los Angeles – the road. 1992 – 2011.*
+*Hawthorne, New Jersey – Los Angeles – the road. 1993 – 2011.*
 
 ---
 
 *Pearl.*
 
-*Hawthorne Middle School. Spring 1992.*
+*Hawthorne Middle School. Spring 1993.*
 
 The band room had a boombox.
 
@@ -102,7 +102,7 @@ He didn't. Not that year. It took him a long time.
 
 She heard it from the television in the living room, through the floor, at eleven o'clock at night.
 
-She was thirteen. She was lying in bed in the dark with her Walkman on, which she wasn't supposed to have, with a tape in it that she'd copied off the band room boombox two years before, on a blank cassette, holding a borrowed tape recorder up to the speaker. The copy was terrible. You could hear the band room in it: the radiator, a door, a kid yelling in the hall. She played it every night anyway. Under the covers, on low. She'd learned every fill on it. Every hit. She could play the whole thing on her knees with two pencils without making a sound.
+She was twelve. She was lying in bed in the dark with her Walkman on, which she wasn't supposed to have, with a tape in it that she'd copied off the band room boombox the spring before, on a blank cassette, holding a borrowed tape recorder up to the speaker. The copy was terrible. You could hear the band room in it: the radiator, a door, a kid yelling in the hall. She played it every night anyway. Under the covers, on low. She'd learned every fill on it. Every hit. She could play the whole thing on her knees with two pencils without making a sound.
 
 She took the headphones off to turn the tape over. And through the floor, from downstairs, she heard the news.
 
@@ -342,7 +342,7 @@ The producer was looking at her. So was Ines. So was everybody on the couch.
 
 Nobody said anything.
 
-"Hawthorne Middle School," she said. "Spring 1992. Somebody left it in the boombox in the band room. I was eleven. I played along to it every day for a year. I learned every hit on the first side before I knew what a hi-hat was called." She looked at the turntable, at the label going around. "I never found out whose tape it was."
+"Hawthorne Middle School," she said. "Spring 1993. Somebody left it in the boombox in the band room. I was eleven. I played along to it every day for a year. I learned every hit on the first side before I knew what a hi-hat was called." She looked at the turntable, at the label going around. "I never found out whose tape it was."
 
 The producer took his reading glasses off his head.
 
@@ -382,7 +382,7 @@ Pearl didn't say anything. She was watching him. The way she watched a meter.
 
 "I didn't tell you," said Gerard. "Today. When you said that was the record you learned on." He shook his head slowly. "I couldn't. Because I was standing in a basement in Belleville, sixteen, listening to a DJ breathe into a microphone. And you were — eleven? In Hawthorne? Learning the drums off that same record." He laughed, a little, not really a laugh. "Ten miles away. And I didn't know you existed."
 
-"Thirteen," said Pearl. "In 1994. I was thirteen."
+"Twelve," said Pearl. "In 1994. I was twelve."
 
 He looked at her.
 
@@ -461,6 +461,196 @@ They sat like that on the floor of the living room for a long time, with the pea
 She smiled against him. The small one. Then, after a moment, the real one.
 
 "Here," she said.
+
+---
+
+*Pearl.*
+
+*Los Feliz. August 2010.*
+
+The picture was taken through her kitchen window.
+
+She worked that out later, from the angle. From somewhere up the hill across the street, from a parked car or a rented room, with a lens as long as her arm, through the open window over the sink, on a Sunday morning in early August when it was already ninety degrees at nine and she'd been standing at the counter in a tank top, barefoot, cutting a mango, with her hair tied up and her face bare.
+
+And her left arm bare. Wrist to shoulder.
+
+She didn't wear the sleeve at home anymore. Not since April. Not since a man had rolled it down an inch at a time on a bed down the hall and asked her *can I*. At home, the arm was just her arm. She cut mangoes with it.
+
+The site ran it on a Tuesday. Not the bakery-steps site; a worse one. They'd cropped it close, and then closer, and then they'd run the closest one big, at the top, the inside of her forearm in the morning light from the window, the graft, the diamond mesh, the ridge at the edge where the new skin met the old. Every line of it. Bigger than life. Under a headline in red.
+
+*FIRST PHOTOS: PEARL WENG'S SHOCKING BURN SCARS*
+
+And under that, smaller, the part that took the air out of her:
+
+*The drummer has never spoken publicly about the 2006 on-set accident. A source close to the family says she has not been in contact with her parents "for many years" and "has always been very private about her pain."*
+
+She read it standing up, in the control room in Hollywood, on Frank's phone. Frank had his hand over his mouth. He hadn't wanted to show her. Ray had told him he had to; it was better from them than from a stranger in the lobby.
+
+She read it all the way through, twice, the way she read everything.
+
+Then she handed the phone back to Frank, and said, "Thank you for telling me," and went back to the board, and finished the mix she was on.
+
+She was fine.
+
+---
+
+Gerard was on the phone when she got home.
+
+She heard him from the courtyard. Through the open window, over the sound of the fountain. Not his singing voice and not his talking voice, but the other one, the one he'd used on a man in Newark through his teeth.
+
+"— I don't care what it costs. I don't care if it's *legal*, Brian, it's her *kitchen*, it's her — no. No. I want it down tonight. I want a statement. I want the band's name on it and mine on it and I want it to say — no, I'll write it, I'll write it right now —"
+
+She came up the stairs. She opened the door.
+
+He was standing in the middle of the living room with the phone to his ear and a legal pad in his other hand, covered in his handwriting, crossed out, written over. His face was white. There was a pen behind his ear and another one in his teeth.
+
+He saw her and took the pen out of his teeth.
+
+"Brian, hang on —"
+
+"Hang up," said Pearl.
+
+He looked at her.
+
+"Hang up the phone, please."
+
+He said, "I'll call you back," into it, and hung up. He stood there with the legal pad.
+
+"I'm writing a statement," he said. "Brian's calling the lawyers. Eli says there's a privacy thing in California, if it's your home, if they shot into your home, there's a — we can get it taken down. We can sue them into the ground. I want to find out who the *source* is. I want to know who in the world thinks they get to say *close to the family* about —" He stopped. His voice was shaking. "I want to go up that hill and find the car."
+
+"No," said Pearl.
+
+"Pearl —"
+
+"No statement. No lawyers. No hill." She put her bag down by the door. She took her shoes off. She did it all slowly and in order, the way she'd once packed a duffel bag in her parents' house at two in the morning. "It's fine."
+
+He stared at her.
+
+"*It's fine*," he said.
+
+"It's done. It's up. Everybody's seen it. A statement makes it a story for a week instead of a day." She walked past him into the kitchen. She closed the window over the sink, and pulled the blind down, and stood there with her hand on the cord. "I'm fine."
+
+Behind her there was a long silence.
+
+"That's the word," said Gerard.
+
+She didn't turn around.
+
+"That's the word, Pearl. I know that word. I learned it in a hospital. *I'm fine.* *It's fine.* *It's nothing.* You never break the promise. You just find every other word in the language that means the same thing." He came to the kitchen doorway. She could feel him there, at her back. "You're doing it right now. You're standing at the window going somewhere I can't come."
+
+"Then don't come."
+
+"*Pearl.*"
+
+She turned around.
+
+"It's my arm," she said. Quietly. "It's my kitchen. It's my family they're talking about. It's my pain they're saying I'm *private* about. All of it. Mine."
+
+"I know it's yours —"
+
+"Then why are you writing a statement about it?"
+
+"Because I was *there*." It came out of him loud, the loudest she'd heard him since a night in a beige apartment off Riverside Drive, with a chair against a door. "Because I was there! I had your wrist in my hand! I held it out away from your face while it was — I jumped off a *platform* —"
+
+"You were there," said Pearl. "It happened to me."
+
+He stopped.
+
+The kitchen was very quiet. The fountain in the courtyard. The refrigerator. A car going by on the hill, slowly, and both of them turned their heads at the sound of it, at the same time, and then looked at each other, and neither of them laughed.
+
+"You held it," she said. "You held it out. I know you did. I'll never forget that you did. But holding it doesn't make it yours. And when you go to war about it, you take it." Her voice didn't shake. She'd made sure. "You take it away from me and you make it about what *you* felt. About what you'd do to the man in the car. And then it's your story. And I'm back in somebody's caption. *The girlfriend.* *The burn.* *The one he defended.*"
+
+Gerard stood in the doorway with the legal pad hanging from his hand.
+
+"That's not —" he said. "I just — nobody gets to look at it like that. Nobody gets to put it on a screen and — it's —"
+
+He stopped. Right before the word. She saw him stop.
+
+She'd heard it anyway. She'd heard it in April, in a bed down the hall, whispered into her neck. *Mine.*
+
+"Say it," said Pearl.
+
+He shut his eyes.
+
+"It's mine too," he said. "Some of it. I'm sorry. I know it's not. I know you said. I know. I've held it every morning for three years. I've drawn it. I know where every line is. I know where you can feel it and where you can't. And somebody took a picture of it through a *window* and put it on the internet with a red headline and I wanted to —" His voice broke. "I wanted to stand in front of it. That's all. I wanted to stand between it and everybody."
+
+"I know you did."
+
+"It's what you did for me. For years. On a bathroom floor in Newburgh. In a parking lot in Burbank. It's what you always —"
+
+"I know," said Pearl. "And I hated it when people did it to me. Every single time. Every teacher who decided what I needed. Every reporter. Every man who stood in front of me and decided he was protecting me. You *know* that. You were the only one who never did." She took a breath. "Don't start now."
+
+He opened his eyes.
+
+She walked out of the kitchen past him, not touching him, and went down the hall into the bedroom and closed the door.
+
+She didn't lock it. She sat down on the floor with her back against it, the way she'd once sat against a hotel door in Hamburg, and put her left arm across her knees, bare, and looked at it in the dark.
+
+---
+
+*Gerard.*
+
+He sat on the living-room floor for four hours.
+
+He tore the statement off the legal pad, one page at a time, and folded the pages in half, and in half again, and didn't throw them away. He called Brian back and said *never mind*, and Brian said *thank God*, and then, *she's right, you know*, and Gerard said *I know* and hung up.
+
+He thought about a basement in Belleville. About her standing in front of all of them in a dressing room in Newark, with Frank and Ray and Mikey and him, saying *it's still mine*. About him saying *keep it*. He'd meant it. He'd meant it every day since.
+
+And the first time somebody else came for it, he'd grabbed it with both hands and tried to carry it up a hill.
+
+At two in the morning he went down the hall and knocked on the bedroom door. Not on the wood. On the frame. Very softly.
+
+"Pearl."
+
+Nothing. Then the floor creaked on the other side, low down, where she was sitting.
+
+"I'm not going to come in," he said. "I'm going to sit here. You don't have to open it." He sat down on the hallway floor with his back against the wall opposite. Six feet of hallway. Brown runner. He stretched his legs out until his socks were against the bottom of the door. "I'm sorry. You were right. I'm not writing a statement. I called Brian. I'm not going up the hill. I tore it up." He stopped. "I folded it up. I didn't tear it. I'm going to keep it in a drawer to remind me what an idiot looks like."
+
+Silence.
+
+"I don't know how to do it," he said. "The other thing. Not standing in front. I only ever knew how to do it from behind. You at my back. And then I learned it from beside. On a piano bench. On a bus seat. And I thought I had it. And then somebody put a picture of your arm on the internet and I went straight back to the front, like I'd never learned anything." He put his head back against the wall. "I can't fight it for you. I know that. I can't carry it. It's yours." He swallowed. "Tell me what I can do. Beside. Tell me, and I'll do that instead."
+
+The silence went on so long he thought she'd fallen asleep against the door.
+
+Then the door opened. Not all the way. A foot. She was sitting on the floor on the other side of it, where she'd been all along, with her knees up and her left arm bare across them, and her face in the light from the hall was swollen and dry, the way her face went when she'd cried all of it out hours ago and then sat with what was left.
+
+She looked at his socks against the door.
+
+"Tomorrow," she said, "I'm going to walk down the hill to the studio."
+
+"Okay."
+
+"In the sleeve. Because I want to. Not because of them. I'm going to take it off in public one day. On a stage, maybe. When I decide. Not when a man in a car decides. Not when you decide." She looked at him. "Not even for you."
+
+"Okay."
+
+"And you're going to hold my hand. In the middle of the street. In daylight. Like always." She held up her left hand, the sleeveless one, the fingers curled the way they curled at night. "This one."
+
+He looked at it. At the graft, running up from under her palm into the dark of the doorway. The diamond mesh. Every line he knew.
+
+"My arm is mine," said Pearl. "I told you in April. That hasn't changed. Nobody gets it. Not even you." She held her hand there between them, in the six feet of hallway, at the height of his face. "But which hand you hold walking down that hill — I get to decide that. Me. And tomorrow I decide it's this one." Her voice went very low. "That's what you can do. Beside. You hold the hand I give you. In front of everybody. And you don't say a word to any of them."
+
+Gerard sat on the floor of the hallway and looked at her held-out hand for a long time.
+
+Then he leaned forward, slowly, and put his mouth to the inside of her wrist. Just there. Where the graft began. Where he'd drawn that wrist a hundred times with his eyes shut. He held it there, his lips against the edge of the new skin, where she could feel it and where she couldn't, and he didn't say *mine*.
+
+He thought it. He couldn't help it. He'd never been able to help it.
+
+She let him think it.
+
+---
+
+They walked down the hill at nine the next morning, in the middle of the street, under the jacarandas, which had finished blooming and dropped their purple flowers all over the sidewalk like confetti nobody had swept up. Her in her black T-shirt and the beige sleeve. Him on her left. Her left hand in his right, fingers laced, curled the way they curled, his thumb moving slowly over the back of her knuckles.
+
+He didn't look up the hill. He didn't look for the car. He looked at her.
+
+The picture ran on Thursday. Same site. Smaller. No red.
+
+*PEARL WENG AND GERARD WAY WALK TO WORK.*
+
+She read it at the board, all the way through, twice. Then she laughed out loud, and handed Frank his phone back.
+
+"They're learning," she said.
 
 ---
 
@@ -676,7 +866,7 @@ He turned back to the microphone. He'd been going to talk for ten minutes. He'd 
 
 He threw them out. He did the thing she'd asked him for instead, the night before, on the floor of a motel room off the turnpike, with her arm in the ice bucket: *If there's a break where you don't know what to say — tell them about the band room. The tape. I want whoever it was to know. I can't say it out loud. You can.*
 
-"So," said Gerard, into the microphone, and his voice came out cracked and enormous over the PA, and he let it. "I've got about ten minutes. While she ices." He looked at the sticks. Hundreds of them. "I was going to tell you some stories. But I want to tell you about a band room instead. In Hawthorne. About an hour up the turnpike from here." He took a breath. "In 1992, an eleven-year-old girl found a drum kit under a tarp in the corner of the band room at Hawthorne Middle School. And a tape in a boombox that somebody left behind. And she taught herself to play the drums off that tape, every day after school, for a year, with nobody watching." He swallowed. "Nobody ever came for the tape. She never found out whose it was." He looked out at them. "So, if you're out there. If you were in eighth grade at Hawthorne Middle School in 1992, and you left a tape in the boombox in the band room. The one with the baby on the cover." His voice went. He let it. "Thank you. That's all. Thank you."
+"So," said Gerard, into the microphone, and his voice came out cracked and enormous over the PA, and he let it. "I've got about ten minutes. While she ices." He looked at the sticks. Hundreds of them. "I was going to tell you some stories. But I want to tell you about a band room instead. In Hawthorne. About an hour up the turnpike from here." He took a breath. "In 1993, an eleven-year-old girl found a drum kit under a tarp in the corner of the band room at Hawthorne Middle School. And a tape in a boombox that somebody left behind. And she taught herself to play the drums off that tape, every day after school, for a year, with nobody watching." He swallowed. "Nobody ever came for the tape. She never found out whose it was." He looked out at them. "So, if you're out there. If you were in eighth grade at Hawthorne Middle School in 1993, and you left a tape in the boombox in the band room. The one with the baby on the cover." His voice went. He let it. "Thank you. That's all. Thank you."
 
 The room was very quiet.
 
@@ -727,6 +917,96 @@ And then she raised the sticks over her head. Crossed.
 Two thousand pairs went up to meet them.
 
 He stood beside her, at the front of a stage in New Jersey, and didn't sing, and didn't talk, and didn't do anything at all except take her left hand in his, very carefully, the shaking one, and hold it.
+
+---
+
+*Gerard.*
+
+*The road. Spring 2011.*
+
+The sleeve came off in one place on tour, and only one.
+
+Not in the dressing room. There were always people in dressing rooms: a promoter, a photographer, a kid from the radio station with a lanyard, somebody's cousin. Not on stage; she'd said *when I decide*, on the floor of a hallway in Los Feliz, and she hadn't decided yet. Not in catering or the hotel lobby or the back of a van to the airport.
+
+In the back lounge of the bus, after the show, with the door slid shut.
+
+That was where Rosa's ten minutes happened.
+
+Rosa was the PT in Silver Lake, the tiny, fierce woman who'd trained with Deborah, with forearms like a baker's, who had looked at Pearl's left arm the first day and said *okay, mija, so we're going to make friends with this*. And who had, in October, before the first show back, looked at Gerard sitting in the corner of her treatment room with his sketchbook, and said, *You. Come here. Wash your hands. If you're going to be on a bus with her for nine months, you're going to learn this, because I can't come.*
+
+So he'd learned it.
+
+Long strokes, toward the heart, never against the grain of the graft. The heel of the hand on the forearm, the thumbs on the ridge at the edge where the new skin met the old, slow circles, to keep it from tightening. Cocoa butter, warmed first between his palms. Ten minutes. Every night. After the ice, after the shower, before sleep, when the arm had played three blocks of nineteen minutes and was hot and tight and aching down to the bone.
+
+He'd thought, in October, that it would be a job. Something to do with his hands.
+
+It wasn't a job.
+
+---
+
+Tonight it was a bus on a motorway in the north of England, two in the morning, rain on the roof like brushes on a snare. The others were asleep in their bunks. Hector was up front with the driver, talking about engines. The back lounge was dark except for the little reading light over the couch.
+
+She sat sideways on the couch with her back against the wall and her legs across his lap. Her eyes were shut. Her hair was still wet from the venue shower, and she was wearing his gray T-shirt, the old one with the hole in the shoulder, and the sleeve was on the little table beside them, folded small, the way she'd once folded a mask.
+
+Her arm lay along her thigh, palm up, in his hands.
+
+He worked it the way Rosa had shown him. The heel of his hand from the wrist up. The long stroke. The cocoa butter, warm. The skin under his hands was the skin he knew: the shiny candle-wax on the outside, smooth and hairless, and on the inside the graft, the diamond mesh, the hard ridge at the edge. He knew where she could feel him and where she couldn't. He knew the places where the nerves had come back too loud, *like a sound with the high end all the way up*, and he went lighter there, and he knew the places that were still nothing, just pressure, and he went slower there, so she'd know he was there anyway.
+
+He counted. Under his breath. He always counted. Rosa had said ten minutes, and he didn't trust himself not to stop early because she was falling asleep, or go on too long because he didn't want to stop.
+
+"Seventy-two," said Pearl, without opening her eyes.
+
+His hands stopped.
+
+"You're counting at seventy-two," she said. "I can feel it. In the strokes."
+
+"Am I?"
+
+"*Early Sunsets*." Her mouth moved at the corner. "The slow one."
+
+He hadn't known he was doing it. He'd been doing it for months, maybe. Since October. He started his hands again, and listened to himself, and she was right. Seventy-two beats a minute. The tempo of a zombie love song, written in a basement in 2001, that he'd once sung with a hole in his face.
+
+"You counted it for me," he said. "In Cornwall. In the chair. When the needle went in." He moved his thumbs in a slow circle on the ridge above her wrist. "I didn't know what you were doing. I just knew my heart did what you said."
+
+"I didn't know you remembered the tempo."
+
+"I remember every tempo you ever gave me."
+
+She opened her eyes then. She looked at him in the small yellow light, with the rain on the roof.
+
+And he knew what his face was doing. He couldn't stop it. He'd never been able to stop it. He sat there on a bus in the north of England with her bare arm in his hands, the only hands on the whole tour, on the whole planet, that she let do this, and he thought the word. The one he wasn't supposed to think. The one she'd told him, in April, and again in a hallway in August, wasn't true.
+
+*Mine.*
+
+He thought it about the ridge under his thumbs. About the wet hair. About his T-shirt on her. About the ten minutes, and the sliding door, and the fact that a whole field of people had chanted her name tonight and none of them, not one, would ever see this.
+
+She was watching him think it.
+
+"You're thinking it," she said.
+
+He didn't pretend. He'd stopped pretending with her in a church basement in Montclair, seven years ago.
+
+"Yes."
+
+"It isn't true."
+
+"I know."
+
+"My arm's mine."
+
+"I know it is."
+
+She looked at him a while longer. The rain. The motorway. The long slow stroke of his hands from her wrist toward her heart.
+
+"You can think it," said Pearl. "For ten minutes. In here." She shut her eyes again and let her head go back against the wall. "It's not true. But you can think it."
+
+He didn't say anything. He couldn't.
+
+He bent his head and kept going. Long strokes. Toward the heart. Seventy-two. And he thought it the whole ten minutes, every stroke, *mine, mine, mine*, the way you'd hum a song under your breath in an empty room, knowing it wasn't yours, knowing you'd only been lent it.
+
+At the end of the ten minutes he didn't stop.
+
+She didn't tell him to.
 
 ---
 
@@ -826,7 +1106,7 @@ Then it was just her, on the bottom step, with her sticks in her right hand and 
 
 And Dave Grohl.
 
-He looked at her. Up close, he was older than in her head. Of course he was. In her head he was always the drums on a cassette in 1992, twenty-two years old, kicking a door open. This was a man in his forties with gray in his beard and lines around his eyes, and mud to his knees, and the most open face she'd ever seen on anyone who wasn't Gerard.
+He looked at her. Up close, he was older than in her head. Of course he was. In her head he was always the drums on a cassette in 1993, twenty-two years old, kicking a door open. This was a man in his forties with gray in his beard and lines around his eyes, and mud to his knees, and the most open face she'd ever seen on anyone who wasn't Gerard.
 
 He didn't say *great set*.
 

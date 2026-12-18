@@ -318,7 +318,7 @@ She knew what he was asking. She didn't know how she knew.
 
 "Yes," she said.
 
-He put out his right hand, slowly. He didn't touch the graft. He touched the back of her hand, first. The knuckles. The way he'd touched her knuckles on the keys of a piano with three dead keys, on Christmas Eve, four years ago, before anything. Then her wrist. Then, very lightly, with two fingertips, the edge of the healed skin on the outside of her forearm, the shiny pink candle-wax skin that wasn't hers.
+He put out his right hand, slowly. He didn't touch the graft. He touched the back of her hand, first. The knuckles. The way he'd touched her knuckles on the keys of a piano with three dead keys, on Christmas Eve, four years ago, before anything. Then her wrist, his thumb resting on the inside of it, as if he knew exactly what it used to do. Then, very lightly, with two fingertips, the edge of the healed skin on the outside of her forearm, the shiny pink candle-wax skin that wasn't hers.
 
 She could feel it. Some of it. Not all. Where the nerves had come back, it was strange and bright and too much, like a sound with the high end turned all the way up. Where they hadn't, there was nothing, just a pressure, as if he were touching her through a glove.
 
@@ -556,7 +556,7 @@ Gerard sat down next to her.
 
 Not across the table. Not behind her, reading over her shoulder. Next to her, on the bench, close enough that their arms touched, so that he was looking at the form from the same side she was.
 
-She looked at it. Two pages. Name. Address. Date of birth. *Previous enrollment at this institution: Yes / No.* She checked *yes*. *Dates of previous enrollment.* She wrote *2000–2001* in her small careful handwriting, with her right hand. *Program of study.* She wrote *Sound Recording / Audio Production*. *Intended enrollment status.* She looked at it for a while. *Full-time / Part-time.*
+She looked at it. Two pages. Name. Address. Date of birth: she wrote *07/26/1981* without looking at it, the way you write a thing that has never meant anything. Beside her, Gerard's eyes stopped on it, and stayed a beat too long, and moved on. *Previous enrollment at this institution: Yes / No.* She checked *yes*. *Dates of previous enrollment.* She wrote *2000–2001* in her small careful handwriting, with her right hand. *Program of study.* She wrote *Sound Recording / Audio Production*. *Intended enrollment status.* She looked at it for a while. *Full-time / Part-time.*
 
 "I don't know if I can do full-time," she said. "Deborah's three days a week. Joan's two. I don't know if I can — I don't know what I can do yet."
 

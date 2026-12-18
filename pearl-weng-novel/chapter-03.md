@@ -278,4 +278,44 @@ For the first time in a very long time, she fell asleep before she'd finished be
 
 ---
 
+He didn't sleep.
+
+He lay with his arm over his eyes and listened to her breathing change. He'd learned her breathing by then, without meaning to: three months of vans and basements, of her behind him, counting in. Awake, it was short and light and careful, like somebody crossing a floor that might creak. Now it went long. It dropped down to the bottom of her chest and stayed there.
+
+He took his arm away from his eyes.
+
+She'd pulled the mask down in her sleep. It was bunched under her chin, black cotton with the silver heart-monitor line on it, and her face was turned toward him on the cushion, and the last candle, the Santa Claus one nobody would admit owning, was burning down on the floor between them.
+
+He'd never seen her whole face. None of them had. Not like this. Not with nothing on guard.
+
+He got his sketchbook from under the couch without sitting up. He found the pen by feel. He drew the line of her jaw, one stroke, and it was right, it was so right that it scared him, and he stopped.
+
+He lay there with the pen lifted off the page and his heart going.
+
+It felt like stealing. She'd come into this basement three months ago with her face covered and her hands in her pockets and a voice like a door with the chain still on, and every single thing she'd given them since, she'd given on purpose. Pots and chopsticks. Her grandmother's laugh. *Thunder.* She'd handed each one over like it cost her something. And here he was, with her asleep and the chain off for the first time, helping himself.
+
+He closed the sketchbook on the line of her jaw. He never opened it to that page again.
+
+But he couldn't sleep. And his hand still wanted to draw her so badly it ached.
+
+So he turned to the back of the book, and he drew her hands.
+
+Not here. Not asleep. He drew them from memory, the way he'd seen them every night for three months over his shoulder, on the snare. The right one was easy: the stick laid in the crook of the thumb, the first two fingers doing all the work, the knuckles small and hard as dice. He drew it six times and it was right by the third.
+
+The left one he couldn't get.
+
+There was something her left wrist did at the bottom of every stroke, a little turn, a snap, like somebody shaking water off their fingers, that made the stick come back up on its own. He'd seen it a thousand times. He could feel it in his own wrist when he thought about it. He couldn't make the pen do it. He drew it eleven times, twelve, by the light of a melting Santa Claus, and every time it came out stiff: a wrist that was holding on to something instead of letting it go.
+
+At four the candle went out.
+
+He sat in the dark with the sketchbook on his knees and listened to her breathe, and to the furnace, and to the snow, and to somebody turning over on the floor by the dryer.
+
+He didn't know yet that he'd keep doing it. That there would be a page of her hands in the back of every sketchbook he owned, for years, on buses and planes and in hotel rooms on three continents, the right one easy and the left one wrong, again and again, page after page. That he'd get the left wrist right, finally, one night in 2004, on a bus outside Cleveland, and sit there staring at it like he'd caught a bird.
+
+He didn't know that he'd still be able to draw that wrist with his eyes shut the winter it was wrapped to the elbow, in a hospital in Los Angeles, and nobody was allowed to touch it.
+
+He just knew he wanted to get it right.
+
+---
+
 *End of Chapter Three.*

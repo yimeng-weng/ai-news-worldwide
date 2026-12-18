@@ -316,7 +316,49 @@ Pearl liked her. That was the problem. Pearl liked her immediately and a lot.
 
 And Gerard liked her too. Pearl could see it. He laughed at everything she said. He stood next to her while she showed them the contact sheet, close, their shoulders touching. He drew her a cat on the back of her hand in ballpoint pen while she was talking, and Clara looked down and laughed her dropped-tray laugh and said, "Oh, he's a *cat* guy," and Gerard said, "I'm only a cat guy because Pearl said so," and Clara glanced at Pearl, curious and open and entirely without suspicion.
 
-Three weeks later Clara was coming to every show. Five weeks later she was sitting on the plaid couch in the basement during rehearsals with her Nikon in her lap. Seven weeks later, on the way back from a show in Baltimore, Pearl saw them through the windshield of Clara's car in the club parking lot, in the yellow light of the streetlamp, kissing.
+Three weeks later Clara was coming to every show. Five weeks later she was sitting on the plaid couch in the basement during rehearsals with her Nikon in her lap.
+
+Six weeks in, Clara asked Pearl what to get him for Christmas.
+
+They were in the bathroom of a club in Allentown, the only two women backstage, and Clara was fixing her eyeliner in a mirror with a crack across it, and Pearl was scrubbing silver pen off the side of her hand.
+
+"I can't figure him out," said Clara, to the mirror. "Everything I think of, he's already got, or he'd hate it, or it's too much. I don't want it to be too much. It's only been —" she counted on the eyeliner — "six weeks. Is that too early for Christmas? It's not too early. Is it?" She found Pearl's eyes in the glass. "You've known him longest. What does he actually want?"
+
+Pearl turned off the tap.
+
+She knew. That was the thing. She didn't even have to think. She knew it the way she knew the tempo of every song they played.
+
+"A brush pen," she said. "Japanese. Black barrel, soft tip, the kind that comes to a point. The art store on Bloomfield Avenue keeps them behind the counter; you have to ask. His ran dry in September. He's been licking the tip to make it work. He gets ink on his tongue and doesn't notice." She dried her hands on her jeans. "And a sketchbook with the black cover, not the brown. The paper in the brown one's too thin. The ink comes through, and he gets upset about the page behind it. He thinks he's ruined something that hasn't happened yet."
+
+Clara stared at her in the mirror.
+
+"*Wow*," she said. Not suspicious. Delighted. "You're like his — oh my God. You're like his *manager*." She laughed her dropped-tray laugh. "Okay. Brush pen. Black cover. Bloomfield Avenue. Thank you. Seriously." She capped the eyeliner. "Oh — he asked me for a print. Did he tell you? From the first contact sheet. The one of you looking over the top of the mask. He says the cat in his road case needs company." She smiled at Pearl, open and warm. "It's the best one I've ever taken. I'm glad somebody wants it."
+
+"That's nice," said Pearl.
+
+She went out to the van and sat on her kick drum case until it was time to load in.
+
+That night, in her bedroom in Hawthorne, with the light off and the practice pad on her knees, she did four hundred single strokes at sixty beats a minute, with the metronome turned down so low she had to lean in to hear it. Then four hundred more. She did them until her forearms burned and there was nothing in her head but the click.
+
+She was fine.
+
+---
+
+Gerard taped the print inside the lid of his road case, next to the scruffy cat with the raincloud, with two strips of gaffer tape torn with his teeth.
+
+He told himself it was for the band. It was the best picture anybody had ever taken of any of them. That was all.
+
+He didn't tell himself why, out of three frames of her on that contact sheet, he'd asked for that one. In the other two she was looking at her hi-hat, or at nothing, at the inside of the song. In this one she was looking up. Over the top of the mask. Straight ahead, past the camera, at the back of the singer's head.
+
+At him. Or at the space where he'd been standing. He couldn't tell. He looked at it every night before he closed the case, and he couldn't tell, and he didn't let himself decide.
+
+Clara gave him the brush pen on Christmas Eve, and a sketchbook with a black cover. They were exactly right. He told her so, and kissed her, and meant it.
+
+He didn't ask her how she'd known.
+
+---
+
+Seven weeks later, on the way back from a show in Baltimore, Pearl saw them through the windshield of Clara's car in the club parking lot, in the yellow light of the streetlamp, kissing.
 
 Pearl walked to the van and put her snare drum in its case, and her cymbals in their bag, and closed the latches one at a time, and was fine.
 
