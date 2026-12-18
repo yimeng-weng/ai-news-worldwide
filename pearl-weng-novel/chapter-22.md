@@ -258,6 +258,14 @@ The chair fit. Of course it fit. He'd measured.
 
 "Okay," she said.
 
+Then, before anything else, she reached into the back pocket of her jeans and took out something folded small. A two-dollar bill, old and soft, folded into quarters, the creases worn almost through. She opened it on the console and smoothed it flat with her right hand, just under the talkback button, and tore a strip of gaffer tape off the roll by the patch bay with her teeth, and taped it down. Four corners.
+
+The producer looked at it over his reading glasses.
+
+"Luck?" he said.
+
+"A loan," said Pearl. "From 2002."
+
 The producer sat down beside her. He put his coffee next to hers. He looked at the empty whiteboard, the songs not yet written in, the instruments across the top. *DRUMS. BASS. GTR 1. GTR 2. VOX. KEYS. ROOM.*
 
 "Okay," he agreed. "Now. Before the band comes. Ines is going to bring you the shelved record. All of it. Front to back. You're going to listen to it with me, and you're not going to say anything until the end. Ines says that's how you do it."
@@ -296,7 +304,7 @@ She was sitting at the console.
 
 Not at the back, on the couch, where people sat when they were visiting. Not standing behind the producer's chair, looking over his shoulder. She was in the middle of the console, in the second chair, at exactly the same height as the producer's, with her right hand flat on a row of faders and her left hand resting on the desk in front of her in its black sleeve. There was a legal pad at her elbow, covered in small handwriting. There were two coffees on the console, side by side. The producer was leaning toward her, listening. Ines was standing behind them both, with her arms folded, looking like a woman who had just won a very large bet.
 
-Ray was on the couch. Frank was sitting on the floor in front of the couch, cross-legged, like a kid at story time. Mikey was leaning against the wall by the door, with his hands in his pockets.
+Ray was on the couch. Frank was sitting on the floor in front of the couch, cross-legged, like a kid at story time, and he kept looking at something on the console: a small square of gaffer tape under the talkback button with something green underneath it. His mouth had gone strange, the way it went right before he cried at weddings. Gerard knew what was under the tape. He'd had it pressed into his palm once, in the back of a van on a river road, with his face full of novocaine. Mikey was leaning against the wall by the door, with his hands in his pockets.
 
 All of them were looking at her.
 

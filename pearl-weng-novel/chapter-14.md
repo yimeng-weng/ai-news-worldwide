@@ -204,6 +204,140 @@ She didn't say it now. She just sat there in the chair at the desk at two in the
 
 ---
 
+On the seventh night, at ten to three, somebody knocked on the door of the sewing room.
+
+Three knocks. Then a pause. Then one more, very small, as if whoever it was had lost their nerve halfway through.
+
+She was awake. She was always awake at ten to three. She opened the door, and Frank was standing in the dark hallway in a Misfits T-shirt and plaid pajama pants and one sock, holding a flashlight in one hand and a little silver handheld tape recorder in the other, the kind reporters used, with the red light already on.
+
+"I need a witness," said Frank.
+
+Pearl looked at the tape recorder.
+
+"Where did you get that."
+
+"RadioShack. On Sunset. Yesterday. Twenty-nine ninety-nine." He held it up between them like a crucifix. "Something's walking around on the second floor. Every night. Three a.m. Walking. Like, *footsteps*, Pearl. Slow ones. And there's a voice in the chimney in my room that goes *ooooo*, and I know you're gonna say it's a reverb tail, and I need you to say it on *tape*, so when I'm dead and the ghost has eaten me there's a *record*."
+
+She thought about closing the door.
+
+She thought about seven nights of Frank's face at breakfast, gray under the eyes, jumping every time the house ticked. Frank, who'd known every vending machine in a Newburgh emergency room. Frank, who'd held his hand out behind the amps every day of a whole summer for tape it didn't need.
+
+She went back in, and put on her shoes, and took a pair of sticks out of her bag.
+
+"What are those for?" said Frank.
+
+"Measuring," said Pearl.
+
+---
+
+They did the whole house.
+
+Every room. Frank went first with the flashlight, because it was his ghost, and Pearl went second with her sticks, and the tape recorder stayed on the whole time, its little red light going down the dark hallways ahead of them like an eye.
+
+In the upstairs hall, where the footsteps were, she stood still in the dark for four minutes without saying anything, until Frank was vibrating beside her. Then they came. A creak. A long pause. Another creak, a little farther along. Another.
+
+"*There*," hissed Frank. "There. *Footsteps.* Tell me those aren't —"
+
+"Count," said Pearl.
+
+"What?"
+
+"Count between them."
+
+He counted, under his breath, into the recorder. Between the first and the second, twenty-two. The second and the third, twenty-two. The third and the fourth, twenty-two.
+
+"Nobody walks like that," said Pearl. "Not even a ghost. Twenty-two seconds, every time, exactly. It's the floor. The joists are old wood. The house heats up all day in the sun and cools off all night, and every time a joist cools enough, it moves a little bit and the next one takes the weight." She tapped the floor with the butt of a stick, once, by the wall. The creak came back from the far end, a long time later. "It's walking because it's cooling. In order. From the south side, where the sun was."
+
+Frank stared at the floor.
+
+"Say that again," he said. "Slower. For the tape."
+
+She said it again, slower, for the tape.
+
+In his room, the voice in the chimney was there when they came in. Low and breathy and sad, rising and falling. *Oooooo.* Frank grabbed her sleeve. She stood in front of the fireplace with her head on one side and listened to it for a long time. Then she hummed. One note.
+
+The chimney hummed the same note back.
+
+"B flat," said Pearl. "A little flat. It's the wind coming up from the canyon across the top of the chimney. Like blowing across a bottle." She hummed it again, and the chimney matched her again, and Frank let go of her sleeve, very slowly. "When the wind goes up, it'll go sharp. Listen."
+
+The wind went up. The chimney went sharp.
+
+"Okay, that's — okay, that's a little bit cool," said Frank. "I'm not saying I'm not still scared. I'm saying that's a little bit cool."
+
+The pipes in the second-floor bathroom, knocking: hot water from the boiler in the basement, which was on a timer, cutting off at three-ten; she showed him the timer. The scratching in the wall of the library: one mouse, definitely alive, which Frank named Lars. The door at the end of the hall that opened by itself: off-level hinges and the draft from the stairwell; she put a matchbook under it and it stayed shut.
+
+And then, last, at four in the morning, the ballroom.
+
+They stood in the doorway in the dark. The kit was in the middle of the floor under the dead chandelier, with the room mics on their tall stands around it like people at a wake. Frank's flashlight made a small yellow circle on the parquet and didn't reach anything.
+
+Pearl walked out into the middle of the floor and clapped. Once. Hard.
+
+The sound went up into the dark, and around, and came back from everywhere at once, softer and doubled and strange, from the balcony and the far corners and the high plaster ceiling, like a crowd of people who weren't there answering her in a whisper. It went on for a long time. Longer than you'd think. Then it was gone.
+
+"That's the ghost," said Pearl.
+
+Frank didn't say anything.
+
+"That's all a ghost is." She was looking up at the ceiling. "Something happens in a room. A sound. And it's over. And the room keeps ringing with it after. For a while. You can't see what made it anymore. But you can still hear it, if you listen." She was quiet. "Two and a half seconds in here. Maybe three."
+
+The red light on the tape recorder glowed in the dark.
+
+"That's the most haunted thing anybody's ever said to me," said Frank. His voice was very small.
+
+She looked over at him. He was standing in the yellow circle of his own flashlight with his one sock and his pajama pants, and his face had gone strange.
+
+"This whole record," he said. "It's all about dying. Every song. Somebody dying in a hospital, and everybody they ever knew walking past. I play it all day and then I lie down at night in this house and listen to it ring. And I keep thinking about the people I've had to stand next to in hospitals. And I keep thinking it's catching." He laughed, not very well. "That's dumb. I know that's dumb."
+
+Pearl walked back across the floor and stood next to him in the circle of light.
+
+"It's not catching," she said. "It's a reverb tail. Something happened, and the room's still ringing with it. That's all." She thought about a lane kitchen in Shanghai, an old woman at the stove who didn't turn around, a finger tapping on a headboard in the dark. "It doesn't hurt you. It just means somebody was there."
+
+Frank looked at her for a long time.
+
+"Do you believe in anything?" he said. "Anything you can't hear?"
+
+"No," said Pearl.
+
+She thought about it.
+
+"I don't know," she said.
+
+Frank nodded slowly, like that was the better answer. Then he reached over and turned the tape recorder off.
+
+---
+
+They went back up the stairs at four-thirty, in the gray. At her door, he stopped.
+
+"Thanks, angel," he said. "For real."
+
+"Go to sleep, Frank."
+
+He went. She heard his door close, and then, after a moment, open again, and the little click of the tape recorder in the hall.
+
+"*For the record*," said Frank's voice, at full volume, to the whole sleeping house, "*I still believe in the ghost*." Click.
+
+She shut her door.
+
+He labeled the tape the next morning, at breakfast, with a Sharpie, in enormous capitals: *GHOST HUNT — APRIL 06 — PEARL SAYS NO*. He played it for everybody. He played it for the producer, who listened to the whole thing with his reading glasses on his head and then said, "She's right about the joists," and went back to his toast. He played it in the van for years. He played it at a party in 2010 for a room full of people who didn't know who Lars the mouse was.
+
+And there was a thing on it, at the very end — after *thanks, angel* and *go to sleep, Frank*, in the twenty seconds before Frank's thumb found the button — that neither of them ever explained.
+
+A note. Very faint. Low. A piano, a long way off, in another part of the house, one note, held, and then gone.
+
+It was four-thirty in the morning. Pearl had been standing in a hallway two floors up.
+
+"*Hinge*," she said, the first time he played it for her, at breakfast.
+
+"That's not a hinge."
+
+"It's a hinge."
+
+But that night she went down to the parlor at three, for the first time, and stood in the doorway in the dark, looking at the old grand piano in the corner with its lid closed, for a long time.
+
+She didn't touch it. Not yet.
+
+---
+
 *Gerard.*
 
 On the eleventh night, Frank woke the whole house up at three in the morning, screaming that the ghost was playing the piano.

@@ -288,6 +288,108 @@ He wanted to draw her the way she looked when she wasn't looking at anyone at al
 
 ---
 
+*Frank.*
+
+*Jersey City. Saturday, August 16, 2008.*
+
+He brought it to her ten months later, in a padded envelope, at ten o'clock at night, after the last band had gone.
+
+Nestor let him in through the alley door. Nestor took one look at him — the hair, the tattoos, the guitar case, the envelope held against his chest like it might go off — and said, "Guitars. I hate guitars," and went to get the plantains out of the fridge before Frank could eat them.
+
+Pearl was in the control room at the old board, with the little lamp on, writing on a legal pad. She looked up when he came in. She didn't look surprised.
+
+"You can hear it," she said.
+
+"No." He held out the envelope. "I still can't hear it. That's why I'm here."
+
+Inside was a CD-R with *FI DEMO 08* on it in Sharpie, and nine songs. He'd recorded them in his parents' basement in Belleville and in a friend's garage and on the bus, over a year and a half, with a drum machine and then with a kid from Hackensack who played like a car accident, and he'd played every instrument he could and screamed every word until his throat bled, and he'd mixed it himself on a laptop at four in the morning in hotels in eleven countries.
+
+She put it in the machine. She put her hand flat on the console. She tilted her head.
+
+And she listened to the whole thing, all nine songs, twenty-six minutes, without moving and without saying one word.
+
+It was the worst twenty-six minutes of Frank's life. He'd stood in front of sixty thousand people and he'd stood in hospital doorways and he'd signed a form at a bedside with the pen going off the line, and none of it was as bad as sitting on Nestor's couch under a picture of Tito Puente watching Pearl Weng listen to his songs with no expression on her face at all.
+
+When it ended, she pressed stop. She sat there.
+
+"Okay," said Frank. His voice came out an octave high. "Okay. You can — just say it. It's bad. I know it's bad. You can say it's —"
+
+"The guitars are fighting your voice," said Pearl.
+
+He stopped.
+
+"They're in the same place. Right in the middle, both of them, the same frequencies, all the time, like two people trying to go through one door." She didn't turn around. She was writing on the legal pad, fast, in that small square hand. "You doubled every guitar part. Some of them you tripled. You did it because you didn't trust one take. So now nothing has any edges. It's a wall. A wall's not loud. A wall's just big."
+
+Frank sat very still on the couch.
+
+"And the drums are wrong. Not the playing — the kid's good, he's just scared of you. He's playing behind the beat on every song because he's waiting to see what you're going to do. You can hear it." She tapped the pad. "And your voice."
+
+"What about my voice." Very small.
+
+She turned around in the chair, then. She looked at him.
+
+"You wrote these songs angry," said Pearl. "And you recorded them scared. You put your voice under everything. You buried it. On every single song you're standing behind the guitars, screaming at the back of them, so nobody can see you." She was quiet for a moment. "You've been standing next to Gerard for seven years. Off to the side. Making it bigger. You're the best person I know at making somebody else bigger." She put the pen down. "There's no Gerard on this. There's nobody to stand next to. You have to stand in the middle. You have to scream like it's yours."
+
+The control room was very quiet. Out in the room, the radiator ticked. Somewhere in the back, Nestor was eating plantains.
+
+Frank looked at the floor for a long time.
+
+"That's the meanest thing anybody's ever said to me," he said finally.
+
+"I know."
+
+"That's — Pearl. That was *so* mean."
+
+"You said bring it when you could hear it. You can't hear it. So I told you what I hear." She held his eyes. "Do you want me to stop?"
+
+He looked up at her.
+
+"No," said Frank. "Do it again. All of it. Slower. I want to write it down."
+
+---
+
+They did one song again that night.
+
+Just one. The fourth, the shortest, a minute fifty, the one he'd written on a napkin in the back lounge of a bus somewhere in Ohio, the spring she wasn't there. She sent him out into Room One with his guitar and one amp turned up to six, because Nestor was listening, and no doubling, and no drum machine, and no kid from Hackensack. Just him. One take. Close mic on the amp. Close mic on his mouth.
+
+And the room mics.
+
+She went out into the room herself, with her right arm full of cable, and set them up where she always set them up: not by the amp, not by him. At the back. By the alley door. As far away as the room would let them go.
+
+"Why are they all the way back there?" said Frank.
+
+"Because that's where somebody's going to be standing," said Pearl.
+
+He didn't know what that meant. He found out about forty seconds into the take.
+
+He was standing in the middle of Room One, in a bakery in Jersey City at midnight, with one guitar and nobody next to him. No Gerard. No Ray. Nobody to make bigger. And he looked up through the smudged window into the control room and saw her at the board in the little lamplight, with her left hand flat on the console and her head tilted, listening, and he understood that the room mics weren't for the room.
+
+They were for her. She was the somebody standing at the back. She'd been the somebody standing at the back of every room he'd ever played, for seven years. Listening for whether he meant it.
+
+He screamed the second verse like it was his.
+
+When it was over he stood in the middle of the room with the feedback dying and his throat on fire, and through the glass she reached over and pressed the talkback.
+
+"That's the take," said Pearl.
+
+He came back into the control room and sat down on Nestor's couch and put his face in his hands. She played it back. It was a minute fifty. It was the loudest thing he'd ever heard, and he'd been in a band with her.
+
+"You're a producer," he said, through his hands. "You know that, right? Like a real one. Not an engineer. A *producer*."
+
+"Here, I'm the engineer."
+
+"Pearl."
+
+She was quiet for a while. Then she reached over, and turned off the little lamp on the console, so that the room was dark except for the meters.
+
+"I know," she said.
+
+He made the whole record over again, that winter, the way she'd told him. Every guitar once. The drums in front. His voice in the middle, where it belonged. He never put her name on it, because she asked him not to. But on the inside of the CD tray, under the plastic, where you'd only see it if you took the disc out, there was a line of small type that nobody ever understood:
+
+*For the somebody standing at the back.*
+
+---
+
 *Pearl.*
 
 *Kearny. Autumn 2008 – Spring 2009.*

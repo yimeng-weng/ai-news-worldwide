@@ -202,6 +202,114 @@ She laughed. Out loud, alone, in a basement in Paramus. It surprised her so much
 
 ---
 
+*Frank.*
+
+*Kearny – Newark. September 2007.*
+
+On the first Monday after Labor Day, at eight-forty in the morning, Frank was parked outside the laundromat on Kearny Avenue in a green 1997 Civic with a dented fender and a tape deck, honking.
+
+She came down the stairs and out onto the sidewalk with her bag over her right shoulder and her left arm in its beige sleeve, and stood there, looking at the car.
+
+"I'm driving you," said Frank, through the open window.
+
+"I take the bus."
+
+"I know you take the bus. Halina told me. The eight-fifty-two. Two transfers. An hour and ten minutes." He leaned across and shoved the passenger door open from the inside. "It's twenty minutes in a car. Get in."
+
+"Frank. You've been home for a week. You should be —"
+
+"I know hospitals," said Frank.
+
+She looked at him for a long moment, the one beat longer.
+
+Then she got in.
+
+---
+
+He drove her every Monday, Wednesday, and Friday, all through September and into October. Newark, to the rehab place on the second floor of a medical building by the hospital, with a parking garage that smelled like wet concrete and a waiting room with a fish tank that had one fish in it. Frank named the fish Lars II.
+
+He knew the rules. He'd learned them at nine years old and again at twenty in Newburgh. He knew you brought something from the machine. He knew you didn't ask *how did it go* when they came out, because they'd tell you if they wanted to, and if they didn't want to, asking made it worse. He knew you had the radio on, or something on, when they got back in the car, so there was a sound that wasn't the inside of their own head.
+
+What he didn't know — what nobody had told him, what he learned in that Civic in Newark in the fall of 2007 — was how hard it was to not *help*.
+
+The first Wednesday, in the parking garage, she tried to open the car door with her left hand.
+
+He watched her do it. She stood by the passenger side and put her left hand on the handle, the fingers that didn't straighten anymore, and tried to curl them under it and pull. And they wouldn't. They slid off. She tried again. Slid off. She stood there in the gray garage with her jaw set and her left hand on the handle of his stupid car and tried a third time, and a fourth, and Frank's whole body was screaming at him to lean across and pop it open from the inside like he had on Monday. *Just open it. Just open the door for her, you idiot. Open it.*
+
+He put both his hands on the steering wheel and held on.
+
+*Not at the window*, he thought. A parking lot in Middletown. *It's useful. Just not at the window.*
+
+He held on to the wheel and looked straight ahead at a concrete pillar with a number painted on it, and didn't help, and it was the hardest thing he had ever done in his whole life, harder than the stage, harder than a hospital, harder than signing a form at a bedside with the pen going off the line.
+
+On the fifth try, the handle came up. The door opened.
+
+She got in. She shut it with her right hand. She sat there for a second, breathing.
+
+"You didn't open it," she said.
+
+"Nope."
+
+She looked at him sideways. He kept looking at the pillar.
+
+"Thank you, Frankie," said Pearl.
+
+He started the car very fast so she wouldn't see his face, and stalled it, and had to start it again.
+
+---
+
+On the second Friday, he put a tape in the deck.
+
+He didn't say anything. He just pushed it in on the way out of the garage, and turned it up, and drove.
+
+It took her about four bars. He watched her know it. Her head came up off the headrest, and she turned and looked at the tape deck like it had spoken to her, and then she reached out and pressed eject with her right hand, and the tape slid out, and she took it.
+
+A TDK. The label on the cassette gone gray with handling, the J-card in the case so soft and worn at the folds it was almost cloth. *FRANK*, across the top, in her own handwriting. From the summer of 2002. The handwriting of a twenty-one-year-old girl behind a record store counter on Kearny Avenue, six blocks from where they were going to be in twenty minutes, who'd still had two good hands.
+
+She held it in her right hand and looked at it for a long time.
+
+"You kept this," she said.
+
+"It's been in every car I've had. Four cars." He kept his eyes on the road. "It's been all the way around the world. Twice. It got left in a tour bus in Germany and I made the driver go back for it. Forty kilometers." He shrugged. "Ray says I play the last one too much."
+
+She didn't say anything. She put the tape back in the deck, and pressed play, and leaned her head against the window. And they drove home to Kearny along the Passaic, in the September sun, through Side A — the Misfits, and Maiden, and the old blues guys — and Side B. And when the last track came on, the woman's voice, high and soft and old-fashioned, singing through the hiss like something coming through a wall from another apartment, Pearl closed her eyes.
+
+He didn't look at her. He'd learned that much.
+
+But at the light on Harrison Avenue, out of the corner of his eye, he saw her left hand move. In her lap, in the sleeve. The fingers that didn't straighten. Very slightly, against her knee, keeping time.
+
+He drove the long way home, so the song would last.
+
+---
+
+In October, on the last Friday, she asked him something in the parking garage, before she got out.
+
+"What are you writing?"
+
+He looked at her. "What?"
+
+"On the bus. This year. You've been writing something." She was looking at him with the producer face, the one he'd only started to recognize, the one that went level and quiet and missed nothing. "Gerard said. You sit in the back lounge with headphones on and you don't come out. You write things on napkins."
+
+Frank opened his mouth to say *nothing*. He'd been saying *nothing* about it for a year.
+
+"It's loud," he said instead. "It's really loud. It's not — it's not us. It's not for anything. It's just loud. It's just a lot of screaming, honestly. It's bad."
+
+"Is it bad?"
+
+"I don't know." He looked at his hands on the wheel. "I don't know if it's bad. I can't hear it. I'm too close."
+
+Pearl nodded slowly, like she knew exactly what that meant, because she did.
+
+"When you can hear it," she said, "bring it to me."
+
+She got out of the car. She opened the door with her right hand. Then she stopped, and bent down, and looked back in at him through the open door.
+
+"Not when it's good," she said. "When it's done. I'll tell you if it's good."
+
+---
+
+*Pearl.*
+
 *Newark. October 2007.*
 
 "Show me," said Deborah, "what a fader is."

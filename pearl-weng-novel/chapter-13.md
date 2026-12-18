@@ -490,6 +490,14 @@ Mikey locked to her kick drum so tight it was like they had one heart.
 
 Frank, between songs, walked back to the drum riser, which he never did, and put his hand flat on her floor tom for a second, next to the Coke, and looked at her, and walked back to his mic without saying anything.
 
+When he took his hand away there was something on the floor tom, under the edge of the Coke can. A two-dollar bill, old and soft, folded into quarters.
+
+She looked at it for one bar. Then she looked at Frank, at his back, at his mic, and he didn't turn around. He just lifted his right hand off the neck of the guitar for a second, in the air, without looking, the way you'd wave to somebody across a parking lot.
+
+*He needs it more*, he'd said once, in a motel room outside Newburgh, with everybody's money on the bed.
+
+Between songs she put it in her back pocket. She played the rest of the show with it there.
+
 And Gerard turned around. Every song. Not every two minutes. Every song, every verse, every chorus. He turned around so many times that kids in the front rows started turning around with him, craning to see what he was looking at, and she sat behind the kit with an open red line through her eye and nodded at him, again and again, small. The crash on the downbeat. *Here. Here. Here.*
 
 She didn't look for the two seats. She didn't know where they were. She didn't need to.

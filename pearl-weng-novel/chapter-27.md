@@ -564,6 +564,22 @@ Pearl was beside him in the wings.
 
 Not behind. Beside. In her black jeans and a black T-shirt, barefaced, her hair tied back, sticks in her right hand, her left arm in its sleeve. She was standing very still, with her head on one side, listening.
 
+And Frank came up on her other side. He was bouncing on his toes, the way he had before every show for nine years, and he didn't say anything. He just held out his hand, palm up.
+
+Pearl looked at it. Then she reached into her back pocket and took out the two-dollar bill. It had been taped under the talkback button in Hollywood from the first morning in January to the last day of mixing in June, and in her back pocket ever since. She put it in his palm.
+
+Frank tore a strip of silver gaffer tape off the roll on his belt loop, and walked out onto the dark stage, past Hector, to the kit, and knelt by the throne. Gerard watched him tip it back and tape the bill to the underside of the seat, four corners, under the old silver tape, where nobody would ever see it. Then he patted it twice, like a dog, and came back.
+
+"Lives there now," said Frank.
+
+"It's yours," said Pearl.
+
+"Nope." He was bouncing again. "It goes where it's needed. Tonight it's needed under you." He looked at her then with the face he almost never used, the serious one, the cat standing still. "Angel."
+
+Pearl didn't say *don't*. She'd stopped saying it years ago.
+
+She turned back toward the stage and tilted her head again.
+
 "What do you hear?" he said.
 
 "The room," said Pearl. "It's a good room. Brick. It's going to be loud." She listened some more. "And them."

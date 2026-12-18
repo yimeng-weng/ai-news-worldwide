@@ -90,6 +90,98 @@ She played the next night's show with Alicia's sticks. They were too light and s
 
 ---
 
+Frank started coming to the record store in August.
+
+He didn't decide to. That was what he'd say, later, if anybody asked, and nobody did. He was just in the neighborhood. On a Tuesday. At ten in the morning, which was a time of day Frank Iero had not personally witnessed since high school. And then he was in the neighborhood again on Thursday. And the Tuesday after that.
+
+It was a narrow store on Kearny Avenue between a dry cleaner and a check-cashing place, with a bell on the door and a floor that sloped toward the back, so that if you dropped a pick it rolled under the used vinyl and was gone forever. The owner was an old punk named Dave, with gray hair down his back, who came in at noon and went to sleep in the back by one. Mornings, it was Pearl.
+
+She was behind the counter the first time, pricing a box of used CDs with a sticker gun, and she looked up when the bell went, and saw him, and didn't look surprised. Pearl never looked surprised. She just looked at him for one beat longer than she'd have looked at a customer.
+
+"We don't have it," she said.
+
+"I didn't ask for anything."
+
+"You were going to ask for the Japanese pressing of *Walk Among Us* with the bonus track." She went back to the sticker gun. *Click. Click.* "Everybody asks. Nobody has it. It might not exist."
+
+Frank stood there in the doorway with his mouth open.
+
+"I was *totally* going to ask for that," he said.
+
+"I know."
+
+So he didn't buy anything. He walked up and down the aisles for an hour and talked. He talked about the Misfits bins, and the punk bins, and why the jazz section was bigger than the punk section, which was an outrage. He talked about his mom's car, which was making a sound. He talked about a dream he'd had where his teeth were guitar picks. He talked the way Frank talked, which was the way other people breathed, constantly and without noticing. And Pearl priced CDs and said almost nothing, *click, click*, and every now and then said one thing, quietly, without looking up, that was so exactly right that he had to stop in the middle of the aisle and laugh.
+
+He noticed, after a while, that she was playing.
+
+Not on purpose. On the counter. Her left hand, while her right hand worked the sticker gun: fingertips on the glass, very light, a pattern going under everything, under his talking and the radio and the traffic out on the street. He'd seen her do it before, in the van, on her knees. He'd never watched it. He stood by the punk bin and watched it now, and figured out after a minute that she was playing along to him. To his talking. Finding the rhythm in it, the way you'd find the rhythm in a song, and playing under it.
+
+"You never stop," he said. "Do you."
+
+She looked down at her hand, as if it belonged to somebody else. Then she looked at him. At his knee, which was bouncing. It had been bouncing since he walked in.
+
+"Neither do you," said Pearl.
+
+Frank looked down at his own knee. He hadn't known.
+
+He laughed so hard he had to sit down on a milk crate of used *Rolling Stones*.
+
+---
+
+He came twice a week, after that. He never bought anything. He brought her coffee from the deli across the street, and she drank it, and he took that as a win. Dave woke up at one and shuffled out of the back and looked at Frank sitting on the counter and said, "Is he paying rent?" and Pearl said, "He's quality control," and Dave went back to sleep.
+
+There were things he noticed, those mornings. He didn't say them. Frank wasn't stupid, whatever people thought about the hair.
+
+He noticed that every time the bell over the door went, her hand stopped on the counter. Just for a second. Just long enough to see who it was. And that if it was a man — any man, a big guy, an old guy, a guy in a suit asking for directions — her shoulders came up, very slightly, and stayed up until he left.
+
+He noticed that she never talked about home. Not once. Not even the stuff everybody talked about, the dumb stuff, *my mom's on my case*, *my dad wants me to get a real job*. Nothing. It was like there was a room in her house with the door shut, and the door had a whole wall built in front of it, and the wall had been painted to look like nothing was there.
+
+He noticed, once, a mark on the inside of her wrist. Old and yellow. The size of a thumb.
+
+He didn't say anything. He bounced his knee. He kept coming.
+
+---
+
+On the last Tuesday in August, she handed him a tape.
+
+A cassette. A plain one, a TDK, the kind you bought in three-packs at the drugstore, in a clear case with a J-card folded inside. On the card, in that small square handwriting, it said *FRANK* across the top, and underneath, two columns, *SIDE A* and *SIDE B*, every song listed, every one numbered.
+
+He stared at it.
+
+"What is this."
+
+"You talk about music for an hour twice a week," said Pearl. She was pricing again. *Click.* "Half of what you talk about, you're wrong. So."
+
+He turned the case over in his hands. Side A was the Misfits and Black Flag and early Maiden — *Killers*, she'd underlined it — and a bunch of stuff he'd never heard of, old blues guys, a jazz drummer whose name he couldn't pronounce, things with years next to them in parentheses, *(1956)*, *(1961)*. Side B was louder, and then stranger, and then the last track didn't have a name at all.
+
+Just a line. And a note in parentheses: *(radio, Shanghai, 1988).*
+
+"What's the last one?"
+
+She didn't look up for a while. *Click. Click.*
+
+"My grandmother had a radio," she said finally. "In the kitchen. In the lane where we lived. The whole building shared the kitchen. She had it on the shelf over the stove, and she played this singer every night. Everybody in China loved her. Everybody's grandmother." *Click.* "I taped it off a cassette in Chinatown. It's not very good quality."
+
+Frank looked at the blank line on the J-card.
+
+"Nobody's ever made me a tape," he said.
+
+It came out strange. He hadn't meant it to come out strange.
+
+She stopped pricing. She looked at him, the one beat longer.
+
+"Well," said Pearl. "Now somebody has."
+
+He played it in his mom's car all the way home to Belleville, Side A and Side B, and when the last track came on — a woman's voice, soft and high and very old-fashioned, singing in a language he didn't know over a hiss of tape, with strings, like something coming through a wall from another apartment — he pulled over on Washington Avenue and sat there with the engine running until it was over.
+
+He didn't know why. It was just a song. He couldn't understand a word.
+
+But he understood that somebody had a room in her house with the door shut, and the wall built in front of it, and the wall painted over. And that she'd just handed him the one thing she'd kept from the other side of it. On a TDK. With a J-card.
+
+He kept that tape for the rest of his life. It wore thin in the car decks of four different cars. It went on tour with him to every country they ever played. He'd play the last track at four in the morning on the bus sometimes, when he couldn't sleep, very quietly, and never tell anybody why.
+
+---
+
 The rival was named Kyle Brennan, and he played drums for a band called Cold Iron Union, and he had been saying things.
 
 He'd been saying them for months, apparently. Pearl only heard about it secondhand, the way you hear about everything in a scene that small: from Danny Russo, who heard it from a bass player, who heard it at a party in Rutherford. Kyle Brennan thought My Chemical Romance was a gimmick. Kyle Brennan thought the singer was a theater kid who'd wandered into the wrong building. And Kyle Brennan thought, specifically, at volume, after four beers, that the drummer was *pretty good — for a girl*, and that the only reason anyone paid attention to her was *because she's a girl*, and that *chicks don't have the endurance for a forty-minute set, it's physiology, look it up*.

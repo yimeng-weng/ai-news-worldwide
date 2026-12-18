@@ -702,7 +702,7 @@ He packed Pearl's kit the way he'd set it up for six years. Carefully. In order.
 
 The throne last.
 
-The duct-taped one. The silver tape, gone gray at the edges. He stood with it in his hands in the middle of the storage unit for a moment, looking at it. Then he took a rag out of his back pocket and wiped down the seat, slowly, all the way around, the way he'd done before every show for six years, whether anybody was watching or not.
+The duct-taped one. The silver tape, gone gray at the edges. He stood with it in his hands in the middle of the storage unit for a moment, looking at it. Then he took a rag out of his back pocket and wiped down the seat, slowly, all the way around, the way he'd done before every show for six years, whether anybody was watching or not. Underneath, where nobody ever looked, a two-dollar bill was still taped to the bottom of the seat under a strip of silver, gone soft as cloth. He didn't touch it. It went where it was needed.
 
 He put it in its case and latched it.
 

@@ -352,6 +352,118 @@ That was all. She didn't know what else to give them.
 
 ---
 
+*Frank.*
+
+Frank split his hand open in Ohio on the last Saturday in July.
+
+It was his own fault. He'd been told. Everybody had told him: Ray, and Brian, and the stage manager, and his mother on the phone from Jersey. *Stop throwing yourself into things.* But there was a moment in the second-to-last song, every single day, when the whole parking lot came up off the ground at once, ten thousand kids, and Frank had never in his life been able to stand still when something came up off the ground. So he went with it. He went sideways, at full speed, guitar first, into the cymbal stand at the edge of Pearl's riser.
+
+He felt it go. The edge of the crash, right across the backs of his fingers, his fretting hand, like a paper cut made by a truck.
+
+He finished the song. Obviously. He finished the set. There was blood on the neck of his guitar and blood on his strings and blood on the white stripe on his pants by the end, and the kids in the front row thought it was part of the show and screamed louder, and he decided that counted as a win.
+
+Then he came off behind the amps and looked at his hand and sat down on a road case very suddenly.
+
+"Okay," he said, to nobody. "Okay. That's a lot of hand."
+
+Pearl was in front of him before anybody else had turned around.
+
+She was still dripping from the set. The red line through her eye was running, a little, in the heat, so it looked like the scar was crying. She didn't say anything. She took his wrist — firm, not gentle, the way you'd take a drumstick — and turned his hand over in the light, and looked at it the way she looked at a drumhead. Four knuckles, split across the back. Deep on two.
+
+"Not stitches," she said. "Close. Not quite."
+
+"How do you *know* that?"
+
+"Auntie Zhou." She was already reaching for her stick bag. "Water. A clean towel. The white tape, not the black tape. The black tape's got glue that'll make it worse."
+
+Mikey went for water. Ray went for a towel. Nobody asked who Auntie Zhou was.
+
+She cleaned it with a whole bottle of water, crouched on the hot asphalt behind the amps, with his hand on her knee. It hurt like hell. He told her so, at length, in detail, with sound effects. She ignored him. Then she taped it, and he stopped talking, because he'd never seen anybody tape a hand like that.
+
+Not wrapped. Built. Strips of white athletic tape, laid across each knuckle one at a time, pulling the split edges closed, then a figure eight around each finger joint so it could still bend, then a long strip down the back of his hand to hold the whole thing together like a splint. Fast and flat and exact. Her own hands did it like they'd done it a thousand times, because they had: on her own sticks, on her own blistered palms, every day of the tour, in the bathroom of the bus where nobody could see.
+
+"Make a fist," said Pearl.
+
+He made a fist. The tape held.
+
+"Make a chord."
+
+He made a chord, on an invisible neck in the air. The tape held.
+
+She sat back on her heels and looked at it. Then at him.
+
+"You tape like my dad," said Frank.
+
+It came out of nowhere. He hadn't meant to say it. But his dad had taped his hands like that once, for a gig, after a fight with a car door. Fast and flat, like he was building something.
+
+Pearl didn't say anything. But something went across her face — fast, and gone — and then she did a thing he'd never seen her do. She put her hand flat on top of his taped one, for one second, the way she'd put her hand flat on a cymbal to stop it ringing.
+
+"Stop throwing yourself into things," she said.
+
+"No," said Frank.
+
+"I know." She stood up. "So I'll tape it."
+
+She did. Every day for the rest of the tour, before every set, he'd sit on a road case behind the amps and hold out his hand, and she'd tape it, fast and flat, without a word, and give him a nod when she was done. Even after it healed. Even after there was nothing left to tape but pink new skin. He kept holding his hand out, and she kept taping it, and neither of them ever mentioned that it was finished.
+
+It wasn't for the hand anymore. They both knew that.
+
+---
+
+On the last day of the tour, in a racetrack parking lot out west, Frank tried to get her to stage-dive.
+
+He'd been trying for weeks. He'd started it as a joke, the way everything started with Frank, and then it had stopped being a joke somewhere around Colorado. He'd watched her every day for two months walk out from behind the amps with the red line on her face and nothing over her mouth and sit down in front of ten thousand people and *let them see her*, when every single cell in her body was telling her not to. He'd watched what it cost. He'd watched the girls in the crowd with the red lines on their faces.
+
+"One time," he said, behind the amps, before the last set. "One. Last day. Last song. I'll go with you. I'll be right there."
+
+"No."
+
+"Why not?"
+
+"Because ten thousand strangers would be holding me up," said Pearl. She was taping her sticks. She didn't look at him. "I don't let anybody hold me up."
+
+He thought about that. All through the set, he thought about it. About a girl who'd unrolled her sleeping bag across the front of a motel door. About a hand that stopped on a glass counter every time a bell rang. About a mark on the inside of a wrist the size of a thumb.
+
+In the last song, in the last chorus, on the last day, he walked back to the riser, which he never did, and stood by her floor tom, and didn't say anything. He just held out his taped hand.
+
+She looked at it. She kept playing. She looked at him.
+
+Then she looked past him, at the crowd. At the front rows. At the girls. Dozens of them, right there at the barrier, pressed up against it, with red lines drawn over their left eyes in lipstick and eyeliner and merch-table marker, with their arms up, screaming her name.
+
+She hit the last crash with both hands.
+
+And she stood up from the kit, and took his hand, and walked to the edge of the stage with him, and stood there for one second at the very edge, looking down.
+
+Then she let go of his hand and went.
+
+She didn't dive. She fell. Straight back, arms out, eyes open, the way you'd fall into water you'd decided to trust. And the girls caught her. Of course they caught her. A hundred hands, two hundred, girls with red scars on their faces, holding her up over their heads in the white sun, passing her back and back and back over the crowd like something precious, carrying her.
+
+Frank went in after her. He was supposed to. He'd promised. But he got caught up thirty feet behind and ended up sideways on top of a kid in a gas mask, and from there, upside down, he could see her.
+
+She was on her back on a sea of hands, with her arms spread and her eyes closed and her face turned up to the sky. And she was laughing. Out loud. With her head back.
+
+He'd heard her laugh maybe four times in three years.
+
+He'd never seen her let go.
+
+They brought her back. Hands passing her forward, slowly, gently, all the way to the barrier, where security lifted her down, and she walked back up the side stairs with her T-shirt torn at the shoulder and her hair everywhere and the red line smeared all the way down to her jaw.
+
+He was waiting at the top of the stairs.
+
+"Well?" said Frank. "How was it?"
+
+Pearl stood on the top step and looked back at the crowd, at the girls still at the barrier, still with their arms up. She was breathing hard.
+
+"They held on," she said.
+
+That was all. She didn't explain. She went past him to the kit to get her sticks.
+
+But Frank stood at the top of the stairs for a long time afterward, with his taped hand on the rail, and thought that it was the best thing anybody had ever said to him, even though she hadn't said it to him at all.
+
+---
+
+*Pearl.*
+
 The interviews started in the second half of July.
 
 They'd done interviews before. Zines, college radio, a few local papers. But now it was magazines with glossy covers, websites, a television crew from a music channel. Brian built a schedule for each day: twenty minutes here, fifteen minutes there, in the bus, in a tent, on folding chairs behind the stage. The publicist from the label sat in on every one.
