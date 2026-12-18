@@ -384,6 +384,128 @@ The paramedics came in through the loading dock, at a run, with a stretcher.
 
 ---
 
+*Frank.*
+
+Afterward, the thing Frank couldn't stop seeing wasn't the fire.
+
+It was her arm going up.
+
+He'd been ten feet away, in his black uniform, with his guitar on, at the end of the floor bar, miming the bridge. He'd heard the crack. He'd heard the hiss. He'd looked over in time to see the wall of it come sideways across the riser, and he'd seen her left arm come up across her face, palm out, the stick still in her hand, so fast, so exactly the way it had gone up in a dressing room in Newark that his brain showed him both at once, the cinderblock and the fire, one on top of the other.
+
+In Newark, he'd moved. He hadn't even decided to. One second he'd been by the couch and the next he'd been standing in front of her with his back to her and his face a foot from her father's, five-foot-six and shaking, *don't touch her*. He'd gotten there first. He'd been proud of that for a year and a half, quietly, the way you're proud of a thing you'd never say out loud.
+
+This time he stood there.
+
+That was the part. That was the part he'd carry. Ray had gone for the water jugs. Gerard had come off a four-foot platform onto a foot that folded under him and kept going anyway. Mikey had his phone out before the fire was even out. The man in the silver suit had the extinguisher. Hector had gone down on his knees on the carpet for her sticks. And Frank Iero had stood at the edge of the riser with his hands on top of his head and said *oh God oh God oh God* in a voice he hadn't used since he was nine years old in a hospital bed, and not moved one single inch.
+
+Four and a half years ago, on a motel walkway outside Newburgh, he'd told her what she was. The angel in the church window. The one with the sword, who stands between you and the bad thing.
+
+He'd thought, after Newark, that maybe he got to be that for her too. Once in a while. When it counted.
+
+It had counted. And he'd stood there.
+
+---
+
+The ambulance took her and Gerard both. Gerard hadn't wanted to go in it; he'd wanted to stand. The medic with the gray hair had looked at his ankle and said, "Sit down before I sit you down," and he'd sat. The rest of them followed in the van. Ray drove. Nobody talked. Mikey sat in the passenger seat with his phone in his lap, still lit, like he was waiting for it to tell him something else.
+
+Frank sat in the back.
+
+On the floor of the van, by his feet, was her stick bag. Hector had handed it to him at the loading dock without a word: her stick bag, and her sticks, both of them, still warm from Hector's hands, pushed into Frank's chest. *Take these to her.* And Frank had held them all the way to the hospital, and somewhere on the freeway, for something to do with his hands, he'd opened the inside pocket to put the sticks away.
+
+It was all in there. The things she kept. He'd never looked before. You didn't look in Pearl's stuff. Her old black mask, folded small, the silver-pen marks on it worn almost away. A track listing in her handwriting, gone furry at the creases. Sheet music, written out by hand, piano, soft as cloth. A drawing of a vulture in a vintage shirt that he remembered from the back of a bus in Ohio.
+
+And a two-dollar bill. Folded into quarters.
+
+He took it out and looked at it under the passing streetlights. He'd left it under her Coke on her floor tom in Newark, the night he'd stood between her and her father. She'd kept it. Of course she'd kept it. She kept everything.
+
+He put it back. He zipped the pocket. He held the bag on his lap the rest of the way, both arms around it.
+
+---
+
+The emergency room was bright and loud and full, the way they always were. The TV in the corner was stuck on a cooking show. The chairs were bolted together in rows.
+
+They'd taken her straight through. They'd taken Gerard through another door, on a wheelchair, arguing. And the three of them stood in the middle of the waiting room in their black marching-band uniforms with extinguisher powder in their hair, looking at each other, and a woman at the window said, "Are you with the burn patient? I need someone to do her paperwork."
+
+Ray looked at the window. Then at Frank.
+
+He held out his hand for the clipboard, and when the woman gave it to him, he didn't keep it. He turned around and put it in Frank's hands.
+
+"You do it," said Ray. "You know how."
+
+Frank looked at the clipboard.
+
+He did know how. He'd watched her do it. In Newburgh, at two-forty in the morning, with a pen on a chain. *Forms are easy. They all ask the same things. People just get scared of them.*
+
+He went to the end of the row of chairs, by the wall, and sat down with her stick bag on the floor between his feet, and did it.
+
+*Name.* He wrote it in capitals. PEARL WENG. *Address.* The hotel in Burbank. Ray knew the room number. *Insurance.* The label's group plan; Mikey had the card in his wallet, because Mikey had everybody's everything in his wallet. *Allergies.* He didn't know. He stopped. Nobody knew. He wrote *UNKNOWN — ASK HER*, and underlined it.
+
+*Date of birth.*
+
+He sat there with the pen over the box.
+
+He didn't know it.
+
+Five years. Five years in vans and buses and basements and a mansion in the hills, and he didn't know her birthday. None of them did. He tried to remember a single cake, a single card, a single time anybody had ever said *happy birthday, Pearl*, and there wasn't one. She'd never said. Every one of the rest of them had had a birthday on the road, every year, with a cake from a gas station and a crowd singing, and she'd stood at the back of every single one, clapping, and never once said *mine's in* — anything.
+
+When he was a kid, the nurses had known *his* birthday. They'd brought him a cake.
+
+He looked across at Ray. Ray shook his head slowly. Mikey, by the window, shook his.
+
+Frank wrote *ASK BRIAN* in the box. Then he sat there and looked at it for a long time with his eyes burning.
+
+*Emergency contact. Next of kin. Relationship to patient.*
+
+He knew about the father. He'd stood a foot from the father's face. A man in a good suit with supermarket flowers in cellophane, and her back flat against a cinderblock wall, and her hand up.
+
+He didn't write the father.
+
+He wrote four names. RAY TORO. MIKEY WAY. GERARD WAY. FRANK IERO. Four phone numbers, from memory. And in the box that said *Relationship to patient*, he wrote *BAND*.
+
+He looked at it. It wasn't the right word.
+
+He crossed it out. He didn't know what to write instead. He sat there with the pen.
+
+He took the clipboard back to the window. The woman looked it over, quickly, the way people who did it all day looked at things. She stopped at the crossed-out box.
+
+"Relationship?" she said. "Are you family?"
+
+Frank opened his mouth.
+
+"Yes," said Ray, behind him. Before Frank could say anything. Steady and warm and completely certain, the way Ray said things when he'd decided them a long time ago. "We are."
+
+The woman looked at the three of them, in their uniforms, in their powder. She wrote something in the box herself. She didn't show them what.
+
+"Okay," she said. "Fourth floor. Burn unit. They'll come get you."
+
+Frank didn't move for a second.
+
+He was thinking about a window in Middletown. About a woman behind a counter who'd decided they were nobody. About Pearl putting both her hands flat on that counter and saying, very politely, *We are asking you for the name of one dentist.* About her saying, in the parking lot, *If you get loud, they win.*
+
+He hadn't been loud. He'd done the form. He'd done it right.
+
+He'd done one thing right.
+
+---
+
+They went up to the fourth floor.
+
+He did the rest of what he knew. He couldn't help it; it was the only thing he had. He found the vending machines at the end of the corridor and figured out which one ate your dollar. He bought peanut butter crackers from the other one, and got two on the third try, and gave them out, and nobody ate them, and that was fine, that wasn't the point. He went to the nurses' station and asked, very nicely, not fake nice, for a blanket, and when they brought him a thin one he asked for another, and they gave it to him, because he'd been nice. When they brought Gerard up after the X-rays, in his black boot, gray and shaking and refusing to lie down, Frank put a pillow under the boot on the second chair and tucked the blanket around his leg the way his mom used to, and Gerard let him, and didn't even notice.
+
+And then there was nothing left to do.
+
+He sat down next to Ray. He put her stick bag on his lap. He put both arms around it.
+
+The double doors stayed closed. Somewhere behind them, they were doing things to her arm. He didn't let himself think about what. He thought about a parking lot in Ohio instead, behind the amps, on a day so hot the cymbals burned your fingers. About her crouched on the asphalt with his split hand on her knee, building tape across his knuckles one strip at a time. *Make a fist. Make a chord.* About her keeping on doing it, every day, for weeks, after it had healed. After there was nothing left to tape.
+
+She'd taped his hand for a whole summer.
+
+He hadn't even been able to move.
+
+At three in the morning he fell asleep sitting up, against Ray's shoulder, with her stick bag in his arms and powder still in his hair. The last thing he saw was Mikey at the window, standing, looking out at the parking lot, with his phone still in his hand.
+
+---
+
 *Gerard.*
 
 The burn unit was on the fourth floor of a big hospital in the city, at the end of a long corridor with a set of heavy double doors that you had to be buzzed through and a sign that said VISITORS MUST WASH HANDS AND GOWN. It smelled of disinfectant and something sweet underneath, like the inside of a new plastic toy.
@@ -547,6 +669,200 @@ Pearl looked at the clipboard.
 "Okay," said Rommel. "Eight. Thank you. Now I can help you." And he did something to the IV, and after a while the white sound in her arm got quieter, and she slept.
 
 The band came every day.
+
+They came in shifts, without discussing it, the way they'd always divided things up in the van. She figured out the schedule by the third day. Nobody told her. Nobody had to.
+
+Ray came at nine in the morning, with a legal pad.
+
+She'd read every contract the band had ever signed. Every lease, every rider, every insurance form. For five years, Ray had handed her the envelopes and said *Pearl?* and gone to sit in the van. Now there was an insurance claim, and an incident report from the production company, and a letter from the label's lawyers, and a stack of things from the hospital's billing office with words in them like *subrogation*. And Ray sat in the chair by her bed with a pencil behind his ear and a paperback dictionary from the hospital gift shop, and read every page. Twice. Out loud, quietly, to himself, the way she did.
+
+He brought her questions. Three or four a day, written on the legal pad in his careful capitals. She answered them with her eyes closed. *Don't sign that one. Ask Eli about paragraph six. That's fine, that's standard.*
+
+On the fifth day he didn't bring any questions.
+
+"I figured out subrogation," he said.
+
+She opened her eyes and looked at him, with the pencil behind his ear and the dictionary in his lap.
+
+And she laughed. Out loud. The first time since the fire. It hurt; it went straight down into her arm like a struck cymbal, and she gasped, and Ray half came out of the chair, and she held up her right hand, the one with the IV, and shook her head, still laughing, with her eyes wet.
+
+"Okay," she said. "Okay. Tell me what it means."
+
+He told her. He had it right.
+
+He fed her, too. She hadn't planned on letting him. The IV was in the back of her right hand and her left was wrapped to the elbow on its pillow, and the first time the tray came with a chicken breast and a plastic knife, she looked at it for a long time, and then picked up the fork with her right hand and tried to cut the chicken with the side of it, and it slid off the plate.
+
+Ray took the knife and fork out of her hand without a word. He cut the chicken into small pieces. Then he held out the fork.
+
+"I can do it," said Pearl.
+
+"I know," said Ray. "Do it tomorrow."
+
+She looked at the fork. At Ray's big hand holding it. At the lion she'd drawn him in a van in Pennsylvania five years ago, with a guitar in one paw and a sandwich in the other, because he was the one who always made sure everyone ate.
+
+She opened her mouth.
+
+He fed her the whole thing, one piece at a time, and didn't say anything, and didn't look at her while she chewed, so she wouldn't have to be looked at. When it was gone he wiped the fork on a napkin and put it back on the tray, very neatly, and picked up the legal pad again.
+
+---
+
+Mikey came at four in the afternoon.
+
+He didn't bring anything to read. He didn't talk. He sat down in the chair by her right side, and took his iPod out of his jacket pocket, and untangled the earbuds, and put one in her right ear, very carefully, and the other in his own left. The way they'd done on the roof of the mansion that spring, and in the back of Ray's car in Newark, and in the back lounge of every bus for five years, at three in the morning, sharing.
+
+Then he pressed play.
+
+It was the Smiths, mostly. Sometimes it was something she didn't know. They listened to the whole record every afternoon, start to finish, side by side, connected by a white wire, without saying one word. Mikey looked out the window. Pearl looked at the cat-shaped stain on the ceiling. Sometimes she fell asleep, and when she woke up the earbud was still in, and the record was still going, and Mikey was still there.
+
+On the third afternoon, in the gap between two songs, he said something.
+
+"He's not sleeping."
+
+She knew who he meant. "I know."
+
+"Ray's making him. At the hotel. Ray sits on him." Mikey looked out the window. "He draws all night. The same thing. Over and over. He won't let me see."
+
+The next song started. Pearl looked at the ceiling.
+
+"Okay," she said.
+
+Mikey didn't say anything else. When the record ended, he took the earbud out of her ear, gently, and wound the cord around the iPod, and put it back in his pocket, and stood up.
+
+"Tomorrow," he said.
+
+He came every day.
+
+---
+
+Hector came once.
+
+On the fifth day, in the evening, in a clean shirt, ironed, with his hair wet and combed. He stood in the doorway in a yellow paper gown that was much too small for him, with his big arms sticking out of it, and didn't come in.
+
+"Kit's clean," he said. "I did it myself. Took the soot off. Every drum." He stopped. "The throne's in its case."
+
+Pearl looked at him from the bed.
+
+"Nobody touches it," said Hector.
+
+Then he nodded once, and went away, and didn't come back. She understood later that he couldn't. Hector could carry a floor tom up four flights of stairs with one hand. He couldn't carry this up one more time.
+
+---
+
+*Frank.*
+
+*Thursday, December 21, 2006.*
+
+Frank came last. In the afternoon, on the day before they all flew home, alone.
+
+He'd been in every day, with the others. But he'd come in groups. With Ray in the morning, or with Mikey at four, or crowded along the wall with everybody under the window. He'd done the jokes. He'd told her about the nurse at the station who had a red line drawn over the eye of a smiley face on her binder, and asked him to sign it, and how he'd signed it *Frank Iero, rhythm guitar, emotional support*. He'd done Gerard's voice on crutches. He'd made her not-laugh, which was almost as good.
+
+He hadn't been alone with her. He'd made sure of it.
+
+Because he knew that if he was alone with her, he'd have to say it.
+
+He came through the double doors in his paper gown at two in the afternoon, with her stick bag over his shoulder and a paper bag from a music store on Sunset in his hand, and stood at the end of her bed.
+
+She was awake. She turned her head.
+
+"Hi, Frankie."
+
+"Hi."
+
+He put the stick bag down on the chair. "Hector gave me this. The night of. I've had it. I didn't —" He stopped. "I didn't look in it. Much. I put your sticks in it."
+
+"Okay."
+
+He stood there. He'd practiced a lot of things to say on the way over. He didn't say any of them.
+
+"I froze," he said instead.
+
+She looked at him.
+
+"At the riser. When it —" He made himself keep looking at her. "Ray had the water. Gee jumped. Gee *jumped*, Pearl, off the thing, on his — and Mikey had the phone and Hector got your sticks and the guy had the extinguisher, and I just —" His voice was going. He let it. "I just stood there. Ten feet away. With my hands on my head. Going *oh God* like a fucking — like a little kid. I didn't do *anything*. In Newark I — I got there. I got there first. I thought that meant something. I thought, okay, sometimes I get to be the one. And then it actually — and I just stood there and watched it."
+
+He'd said it. He stood at the end of the bed with his hands hanging at his sides and waited for whatever came next.
+
+Pearl looked at him for a long time. The one beat longer, and longer than that.
+
+"I heard you," she said.
+
+He didn't understand.
+
+"I heard you," said Pearl. "The whole time. *Oh God, oh God.*" She was looking at the ceiling now. Her voice was very quiet and very clear. "Everybody else was being brave. Gerard was counting. The medic was shouting for water. Mikey was on the phone saying *second-degree, maybe third* like he was reading the weather. Ray just poured, and kept his hands steady, and let his face do whatever it wanted where he thought I couldn't see. Everybody was being calm for me. Everybody was holding it together so I wouldn't see how bad it was." She turned her head on the pillow and looked at him. "You were the only one in that room saying what it was."
+
+Frank stared at her.
+
+"*Oh God*," said Pearl. "That's what it was. That's exactly what it was. You were the only true sound in the room." She was quiet. "I needed one."
+
+He opened his mouth. She wasn't finished.
+
+"And Newark," she said, "isn't a score, Frankie. You don't have to win it back. You stood in front of me once. That doesn't come off the board because you didn't do it twice."
+
+He sat down on the edge of the chair, on top of her stick bag, very suddenly, the way he'd sat down on a road case in Ohio with his hand split open.
+
+He put his face in his hands for a while.
+
+When he took them away, she was still looking at him. Waiting. Not asking for anything. She never asked for anything.
+
+He picked up the paper bag from the music store.
+
+Inside it were a pair of brushes. Wire brushes, the kind with the retractable handles, the cheap ones, from the drum aisle at a store on Sunset where a kid with a red line drawn through his left eye in eyeliner had rung him up, and looked at him twice, and then, kindly, said nothing. He'd bought them that morning. He'd called his dad at four in the morning Jersey time from the hotel bathroom so he wouldn't wake Ray, and his dad had picked up on the second ring, the way dads do, and Frank had said *Dad, how do you play the tray table*, and there'd been a long silence on the line.
+
+*Slow*, his dad had said finally. *Slower than you think. And soft. You're not playing for you. You're playing so she's got somewhere to put it.*
+
+Frank pulled the tray table across the bed. He took her water cup off it and put it on the nightstand. He pulled the brushes out to full length, the way he'd seen his dad do it a thousand times, in a hundred bars, at the end of the bed in a hospital in Jersey at one in the morning, still in his suit.
+
+He wasn't a drummer. His whole family were drummers and he'd come out a guitar player, and he'd spent five years ten feet in front of the best drummer he'd ever heard, and he knew exactly how far from that he was.
+
+He started anyway.
+
+A shuffle. Slow, slower than he thought, swung, with room in it. The wires on the hard plastic, *shh — ka — shh — ka*, the sound of somebody sweeping a floor in another room. Not good. A little uneven. He lost it once and found it again.
+
+Pearl turned her head on the pillow and looked at the brushes.
+
+He watched her know it. The same way she'd known her own tape in his car deck. A plastic chair arm in Poughkeepsie. Her own fingertips, swung, soft, a pattern with room in it, for a man with his face swollen shut, so he'd have something to listen to that wasn't the pain.
+
+She'd given it to Gee. Now he was giving it back to her.
+
+He didn't stop. He didn't look at her. He'd learned that much. He looked at the brushes on the tray table and kept the shuffle going, *shh — ka*, and out of the corner of his eye he saw her face, bare, gray, the face nobody saw, and he saw the tears start.
+
+She didn't make a sound. She didn't wipe them. She couldn't; her right hand had the IV in it and her left was a white bundle on a pillow. They just came, out of the corners of her eyes, and ran down sideways into her hair and her ears, the way tears do when you're lying on your back, and she let them. She lay there and looked at the ceiling and cried without a sound, and didn't say a number, and didn't say *fine*, and didn't say anything at all.
+
+He didn't ask. He kept playing.
+
+After a while his wrists got tired, because he wasn't a drummer, and the shuffle slowed and went ragged, and he thought maybe it was enough, and he started to stop.
+
+"Don't stop," said Pearl.
+
+He froze.
+
+She was still looking at the ceiling. Her face was wet.
+
+"Please," she said. "Don't stop."
+
+Five years. Five years of vans and basements, and a motel outside Newburgh, and a record store on Kearny Avenue, and a parking lot in Ohio, and a ghost in a hallway. He'd never once heard her ask anybody for anything. Not once. Not even for a dentist; she'd asked for a dentist for somebody else.
+
+He picked the brushes back up.
+
+He played until the nurse came to say visiting hours were over. Two hours and ten minutes. His wrists were on fire. He didn't care. Somewhere in the second hour she fell asleep, really asleep, he could tell, her breathing slow and down at the bottom of her chest, her face turned toward the sound, and he kept playing anyway, softer and softer, until it was barely a sound at all. Just the wires, whispering on the plastic. So she'd have somewhere to put it, even asleep.
+
+When the nurse came, he stopped. He sat there a second in the quiet.
+
+Then he unzipped the inside pocket of her stick bag. He took out the two-dollar bill, folded in quarters, and put it on the tray table, by her right hand, and put the water cup back on top of it, so she'd find it when she reached for the water.
+
+It went where it was needed. That was the rule. His grandpa's rule. Gee had needed it in a dentist's chair. Frank had needed her to have it in Newark.
+
+She needed it now.
+
+He left the brushes on the tray table too. He didn't know why. He just did.
+
+---
+
+*Pearl.*
+
+That night, at four in the morning, when the dressing change went wrong and the gauze stuck, she found the bill under the water cup, and held it in her right hand, folded in quarters, while a nurse named Rommel soaked the gauze off inch by inch. And when he asked, she told him the truth about a number for the first time in her life.
+
+She never told Frank that. He'd have cried for a week.
 
 They had to fly home for Christmas. Their families were in New Jersey. She made them go. She made them go on the twenty-second, and they went, all of them except Gerard, who said he wasn't going anywhere, who sat in the chair by her bed in his boot and his paper gown on Christmas Eve and Christmas Day and the day after, drawing in his sketchbook, not talking much, just there. She let him. She didn't have the strength not to.
 
